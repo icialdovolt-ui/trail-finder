@@ -38,6 +38,12 @@
     return d > 0 ? `J+${d}` : `J${d}`;
   }
 
+  function statusBadge(ev) {
+    if (!ev.status || ev.status === 'confirmé') return '';
+    return `<span class="status status-${ev.status === 'annoncé' ? 'pending' : 'off'}">${esc(ev.status)}</span>`;
+  }
+  const fmtDay = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   /* ---------- Carte ---------- */
@@ -116,7 +122,7 @@
         <button type="button" class="event-card${ev.id === state.selectedId ? ' selected' : ''}" data-id="${esc(ev.id)}">
           <div class="event-top">
             <span class="event-date">${esc(formatRange(ev))}</span>
-            <span class="rel">${esc(relative(ev, f.date))}</span>
+            <span>${statusBadge(ev)}<span class="rel">${esc(relative(ev, f.date))}</span></span>
           </div>
           <h2>${esc(ev.name)}</h2>
           <p class="muted">${FLAGS[ev.country] || '🏳️'} ${esc(ev.city)} · ${esc(ev.region)}, ${esc(ev.country)}</p>
@@ -226,15 +232,17 @@
     el.detail.innerHTML = `
       <div class="sheet-handle" aria-hidden="true"></div>
       <button type="button" class="close" aria-label="Fermer">×</button>
-      <p class="event-date">${esc(formatRange(ev))}${ev.demo ? ' · <span class="demo-tag">démo</span>' : ''}</p>
+      <p class="event-date">${esc(formatRange(ev))}${ev.demo ? ' · <span class="demo-tag">démo</span>' : ''} ${statusBadge(ev)}</p>
       <h2>${esc(ev.name)}</h2>
       <p class="muted">${FLAGS[ev.country] || ''} ${esc(ev.city)} · ${esc(ev.region)}, ${esc(ev.country)}</p>
+      ${ev.coordsApprox ? '<p class="muted small">Position du départ approximative (village).</p>' : ''}
       <ul class="races">${rows}</ul>
       <div class="actions">
         <button type="button" class="zoom">Centrer les tracés</button>
         <a class="nav" href="https://www.google.com/maps/dir/?api=1&destination=${ev.lat},${ev.lng}" target="_blank" rel="noopener">Itinéraire</a>
-        ${ev.website ? `<a class="nav" href="${esc(ev.website)}" target="_blank" rel="noopener">Site officiel</a>` : ''}
-      </div>`;
+        ${/^https?:\/\//.test(ev.website || '') ? `<a class="nav" href="${esc(ev.website)}" target="_blank" rel="noopener">Site officiel</a>` : ''}
+      </div>
+      ${/^https?:\/\//.test(ev.source || '') ? `<p class="muted small source">Source : <a href="${esc(ev.source)}" target="_blank" rel="noopener">${esc(new URL(ev.source).hostname)}</a>${ev.lastVerified ? ` · vérifié le ${esc(fmtDay.format(parseISO(ev.lastVerified)))}` : ''}</p>` : ''}`;
     el.detail.hidden = false;
     el.layout.classList.add('has-detail');
     el.detail.querySelector('.close').onclick = closeDetail;
@@ -310,6 +318,7 @@
       const data = await res.json();
       state.events = data.events;
       el.demoBanner.hidden = !data.demo;
+      if (data.updated) document.querySelector('.brand').title = `Données mises à jour le ${fmtDay.format(parseISO(data.updated))}`;
     } catch (err) {
       el.list.innerHTML = `<li class="error">Impossible de charger les données (${esc(err.message)}).</li>`;
       return;

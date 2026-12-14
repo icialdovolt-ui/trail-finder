@@ -71,6 +71,17 @@ Il n'existe pas d'API ouverte et gratuite qui couvre tous les trails d'Europe av
 2. **Calendriers en ligne** (ITRA, calendriers fédéraux FFA, agrégateurs de courses…) : vérifiez leurs conditions d'utilisation avant toute extraction automatique. Le mieux est de demander un accès ou une API aux éditeurs.
 3. **Backend** : quand le volume grandit, remplacez le fichier JSON par une petite API (Supabase, Firebase ou un serveur Node) qui renvoie le même format. Il suffit de changer `DATA_URL` dans `app.js`.
 
+## Mise à jour automatique
+
+Une tâche planifiée hebdomadaire lance une session Claude qui suit `UPDATE_PROCESS.md`. Elle :
+- recherche les courses à venir (France à chaque passage, plus un groupe de pays européens par semaine, en rotation) ;
+- vérifie chaque course sur le site de l'organisateur ;
+- télécharge les GPX officiels avec `tools/fetch-gpx.js` ;
+- contrôle la base avec `tools/validate-data.js --fix` ;
+- publie les changements sur GitHub.
+
+Le suivi se trouve dans `data/update-state.json` (rotation des pays) et dans `data/update-log.md` (journal de chaque passage).
+
 ## Structure
 
 ```
@@ -82,7 +93,8 @@ sw.js                 service worker (hors ligne, cache des tuiles déjà vues)
 manifest.webmanifest  manifest PWA (nom, icônes, couleurs)
 vendor/leaflet/       bibliothèque de carte Leaflet 1.9.4 (incluse localement)
 data/                 trails.json + gpx/
-tools/                générateur des données de démonstration
+tools/                données de démo, validation de la base, téléchargement des GPX
+UPDATE_PROCESS.md     consigne suivie par la mise à jour automatique
 ```
 
 ## Pistes d'évolution
