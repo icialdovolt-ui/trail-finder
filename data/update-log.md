@@ -18,6 +18,7 @@ Les entrées les plus récentes sont en haut.
   - Grand Raid des Pyrénées (dates 2026 et 2027 mélangées sur la page, ville non indiquée) ;
   - SaintéLyon 2027 (aucune info) ;
   - Mação Trail (pas de site officiel trouvé).
+- La procédure a été modifiée pendant ce passage (Suisse, Belgique et Italie désormais prioritaires) : ces pays n'ont pas été traités cette fois-ci, ils le seront au prochain passage.
 - **À vérifier à la main :**
   - Festival des Templiers : les distances et D+ affichés pourraient être ceux de 2026 ; les dates par course sont déduites des jours de la semaine.
   - Maxi-Race : le site donne des fourchettes de distance, c'est la borne basse qui est enregistrée.
