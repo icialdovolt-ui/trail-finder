@@ -71,7 +71,9 @@ button, input, select { font: inherit; color: inherit; }
   .filters > .field > span { display: none; }
   .more .field > span { display: block; }
   .filters > .field.date { flex: 1 1 0; min-width: 0; }
-  .field.date input { min-width: 0; }
+  .field.date input { min-width: 0; width: 100%; display: block; -webkit-appearance: none; appearance: none; text-align: left; }
+  .filters > .field:not(.date) { flex: none; }
+  .filters > .field select#window { -webkit-appearance: none; appearance: none; padding-right: 10px; }
   .field select#window { width: 108px; }
   .more-btn { padding: 0 10px; }
   .layout[data-view="map"] ~ .demo-banner, body:has(.layout[data-view="map"]) .demo-banner { display: none; }
