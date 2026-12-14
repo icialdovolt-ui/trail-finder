@@ -74,7 +74,7 @@ Il n'existe pas d'API ouverte et gratuite qui couvre tous les trails d'Europe av
 ## Mise à jour automatique
 
 Une tâche planifiée hebdomadaire lance une session Claude qui suit `UPDATE_PROCESS.md`. Elle :
-- recherche les courses à venir (France à chaque passage, plus un groupe de pays européens par semaine, en rotation) ;
+- recherche les courses à venir (France, Suisse, Belgique et Italie à chaque passage, plus un groupe de pays européens par semaine, en rotation) ;
 - vérifie chaque course sur le site de l'organisateur ;
 - télécharge les GPX officiels avec `tools/fetch-gpx.js` ;
 - contrôle la base avec `tools/validate-data.js --fix` ;
