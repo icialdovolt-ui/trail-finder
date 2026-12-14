@@ -1,0 +1,498 @@
+{
+  "updated": "2026-12-14",
+  "demo": true,
+  "events": [
+    {
+      "id": "nocturne-lyon",
+      "name": "Trail Nocturne des Traboules",
+      "city": "Lyon",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "France",
+      "lat": 45.762,
+      "lng": 4.822,
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "nocturne-lyon-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 250,
+          "date": "2026-12-19",
+          "gpx": "data/gpx/nocturne-lyon-9k.gpx",
+          "_measuredKm": 9
+        },
+        {
+          "id": "nocturne-lyon-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 600,
+          "date": "2026-12-19",
+          "gpx": "data/gpx/nocturne-lyon-18k.gpx",
+          "_measuredKm": 18
+        }
+      ]
+    },
+    {
+      "id": "foret-bleau",
+      "name": "Trail de la Forêt des Rochers",
+      "city": "Fontainebleau",
+      "region": "Île-de-France",
+      "country": "France",
+      "lat": 48.404,
+      "lng": 2.701,
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "foret-bleau-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2026-12-20",
+          "gpx": "data/gpx/foret-bleau-10k.gpx",
+          "_measuredKm": 10
+        },
+        {
+          "id": "foret-bleau-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 450,
+          "date": "2026-12-20",
+          "gpx": "data/gpx/foret-bleau-20k.gpx",
+          "_measuredKm": 20
+        },
+        {
+          "id": "foret-bleau-40k",
+          "name": "40 km",
+          "distanceKm": 40,
+          "elevationGain": 900,
+          "date": "2026-12-20",
+          "gpx": "data/gpx/foret-bleau-40k.gpx",
+          "_measuredKm": 40
+        }
+      ]
+    },
+    {
+      "id": "jura-blanc",
+      "name": "Trail Blanc du Haut-Jura",
+      "city": "Les Rousses",
+      "region": "Bourgogne-Franche-Comté",
+      "country": "France",
+      "lat": 46.484,
+      "lng": 6.064,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "jura-blanc-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 400,
+          "date": "2027-01-16",
+          "gpx": "data/gpx/jura-blanc-12k.gpx",
+          "_measuredKm": 12
+        },
+        {
+          "id": "jura-blanc-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 850,
+          "date": "2027-01-16",
+          "gpx": "data/gpx/jura-blanc-24k.gpx",
+          "_measuredKm": 24
+        }
+      ]
+    },
+    {
+      "id": "monts-arree",
+      "name": "Trail des Monts d’Arrée",
+      "city": "Huelgoat",
+      "region": "Bretagne",
+      "country": "France",
+      "lat": 48.364,
+      "lng": -3.746,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-21",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "monts-arree-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 350,
+          "date": "2027-02-20",
+          "gpx": "data/gpx/monts-arree-13k.gpx",
+          "_measuredKm": 13
+        },
+        {
+          "id": "monts-arree-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": 800,
+          "date": "2027-02-20",
+          "gpx": "data/gpx/monts-arree-28k.gpx",
+          "_measuredKm": 28
+        },
+        {
+          "id": "monts-arree-58k",
+          "name": "58 km",
+          "distanceKm": 58,
+          "elevationGain": 1700,
+          "date": "2027-02-20",
+          "gpx": "data/gpx/monts-arree-58k.gpx",
+          "_measuredKm": 58
+        }
+      ]
+    },
+    {
+      "id": "calanques",
+      "name": "Ultra des Calanques",
+      "city": "Marseille",
+      "region": "Provence-Alpes-Côte d’Azur",
+      "country": "France",
+      "lat": 43.214,
+      "lng": 5.448,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "calanques-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 700,
+          "date": "2027-03-06",
+          "gpx": "data/gpx/calanques-15k.gpx",
+          "_measuredKm": 15
+        },
+        {
+          "id": "calanques-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": 1600,
+          "date": "2027-03-06",
+          "gpx": "data/gpx/calanques-32k.gpx",
+          "_measuredKm": 32
+        },
+        {
+          "id": "calanques-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": 3100,
+          "date": "2027-03-06",
+          "gpx": "data/gpx/calanques-60k.gpx",
+          "_measuredKm": 60
+        }
+      ]
+    },
+    {
+      "id": "cote-basque",
+      "name": "Trail de la Côte Basque",
+      "city": "Hendaye",
+      "region": "Nouvelle-Aquitaine",
+      "country": "France",
+      "lat": 43.373,
+      "lng": -1.774,
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "cote-basque-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 600,
+          "date": "2027-04-17",
+          "gpx": "data/gpx/cote-basque-14k.gpx",
+          "_measuredKm": 14
+        },
+        {
+          "id": "cote-basque-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 1500,
+          "date": "2027-04-17",
+          "gpx": "data/gpx/cote-basque-30k.gpx",
+          "_measuredKm": 30
+        }
+      ]
+    },
+    {
+      "id": "volcans",
+      "name": "Trail des Volcans",
+      "city": "Le Mont-Dore",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "France",
+      "lat": 45.575,
+      "lng": 2.809,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-23",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "volcans-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 450,
+          "date": "2027-05-22",
+          "gpx": "data/gpx/volcans-10k.gpx",
+          "_measuredKm": 10
+        },
+        {
+          "id": "volcans-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 1400,
+          "date": "2027-05-22",
+          "gpx": "data/gpx/volcans-27k.gpx",
+          "_measuredKm": 27
+        },
+        {
+          "id": "volcans-55k",
+          "name": "55 km",
+          "distanceKm": 55,
+          "elevationGain": 3000,
+          "date": "2027-05-22",
+          "gpx": "data/gpx/volcans-55k.gpx",
+          "_measuredKm": 55
+        }
+      ]
+    },
+    {
+      "id": "vercors",
+      "name": "Trail des Crêtes du Vercors",
+      "city": "Villard-de-Lans",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "France",
+      "lat": 45.071,
+      "lng": 5.553,
+      "startDate": "2027-06-12",
+      "endDate": "2027-06-13",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "vercors-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 600,
+          "date": "2027-06-12",
+          "gpx": "data/gpx/vercors-12k.gpx",
+          "_measuredKm": 12
+        },
+        {
+          "id": "vercors-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 1350,
+          "date": "2027-06-12",
+          "gpx": "data/gpx/vercors-25k.gpx",
+          "_measuredKm": 25
+        },
+        {
+          "id": "vercors-48k",
+          "name": "48 km",
+          "distanceKm": 48,
+          "elevationGain": 2700,
+          "date": "2027-06-12",
+          "gpx": "data/gpx/vercors-48k.gpx",
+          "_measuredKm": 48
+        }
+      ]
+    },
+    {
+      "id": "canigo",
+      "name": "Trail du Massif du Canigó",
+      "city": "Vernet-les-Bains",
+      "region": "Occitanie",
+      "country": "France",
+      "lat": 42.548,
+      "lng": 2.388,
+      "startDate": "2027-06-12",
+      "endDate": "2027-06-12",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "canigo-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 1300,
+          "date": "2027-06-12",
+          "gpx": "data/gpx/canigo-21k.gpx",
+          "_measuredKm": 21
+        },
+        {
+          "id": "canigo-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 2800,
+          "date": "2027-06-12",
+          "gpx": "data/gpx/canigo-42k.gpx",
+          "_measuredKm": 42
+        }
+      ]
+    },
+    {
+      "id": "picos",
+      "name": "Trail Picos de Europa",
+      "city": "Cangas de Onís",
+      "region": "Asturies",
+      "country": "Espagne",
+      "lat": 43.351,
+      "lng": -5.129,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-20",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "picos-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 900,
+          "date": "2027-06-19",
+          "gpx": "data/gpx/picos-16k.gpx",
+          "_measuredKm": 16
+        },
+        {
+          "id": "picos-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 2200,
+          "date": "2027-06-19",
+          "gpx": "data/gpx/picos-35k.gpx",
+          "_measuredKm": 35
+        },
+        {
+          "id": "picos-70k",
+          "name": "70 km",
+          "distanceKm": 70,
+          "elevationGain": 4500,
+          "date": "2027-06-19",
+          "gpx": "data/gpx/picos-70k.gpx",
+          "_measuredKm": 70
+        }
+      ]
+    },
+    {
+      "id": "dolomiti",
+      "name": "Dolomiti Sky Trail",
+      "city": "Corvara",
+      "region": "Trentin-Haut-Adige",
+      "country": "Italie",
+      "lat": 46.55,
+      "lng": 11.873,
+      "startDate": "2027-06-26",
+      "endDate": "2027-06-27",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "dolomiti-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 1500,
+          "date": "2027-06-26",
+          "gpx": "data/gpx/dolomiti-20k.gpx",
+          "_measuredKm": 20
+        },
+        {
+          "id": "dolomiti-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 3600,
+          "date": "2027-06-26",
+          "gpx": "data/gpx/dolomiti-50k.gpx",
+          "_measuredKm": 50
+        }
+      ]
+    },
+    {
+      "id": "mont-blanc",
+      "name": "Trail des Aiguilles",
+      "city": "Chamonix",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "France",
+      "lat": 45.923,
+      "lng": 6.869,
+      "startDate": "2027-07-03",
+      "endDate": "2027-07-04",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "mont-blanc-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 1200,
+          "date": "2027-07-03",
+          "gpx": "data/gpx/mont-blanc-18k.gpx",
+          "_measuredKm": 18
+        },
+        {
+          "id": "mont-blanc-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 2900,
+          "date": "2027-07-03",
+          "gpx": "data/gpx/mont-blanc-42k.gpx",
+          "_measuredKm": 42
+        },
+        {
+          "id": "mont-blanc-85k",
+          "name": "85 km",
+          "distanceKm": 85,
+          "elevationGain": 5600,
+          "date": "2027-07-03",
+          "gpx": "data/gpx/mont-blanc-85k.gpx",
+          "_measuredKm": 85
+        }
+      ]
+    },
+    {
+      "id": "valais",
+      "name": "Trail des 4000 du Valais",
+      "city": "Zermatt",
+      "region": "Valais",
+      "country": "Suisse",
+      "lat": 46.02,
+      "lng": 7.749,
+      "startDate": "2027-07-10",
+      "endDate": "2027-07-10",
+      "website": null,
+      "demo": true,
+      "races": [
+        {
+          "id": "valais-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 1500,
+          "date": "2027-07-10",
+          "gpx": "data/gpx/valais-22k.gpx",
+          "_measuredKm": 22
+        },
+        {
+          "id": "valais-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": 3200,
+          "date": "2027-07-10",
+          "gpx": "data/gpx/valais-45k.gpx",
+          "_measuredKm": 45
+        }
+      ]
+    }
+  ]
+}

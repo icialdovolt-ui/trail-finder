@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Trail Finder</title>
+  <meta name="theme-color" content="#1f5f4a">
+  <meta name="description" content="Trouver les trails en France et en Europe pour une date donnée, avec carte et tracés.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <!-- iOS : installation sur l'écran d'accueil -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Trails">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20 9 7l4 7 3-4 6 10z"/></svg>
+      <span>Trail Finder</span>
+    </div>
+    <form class="filters" id="filters" onsubmit="return false">
+      <label class="field date">
+        <span>Date</span>
+        <input type="date" id="date" required>
+      </label>
+      <label class="field">
+        <span>Fenêtre</span>
+        <select id="window">
+          <option value="0">Ce jour</option>
+          <option value="1">± 1 jour</option>
+          <option value="3">± 3 jours</option>
+          <option value="7" selected>± 7 jours</option>
+          <option value="15">± 15 jours</option>
+          <option value="30">± 30 jours</option>
+        </select>
+      </label>
+      <button type="button" class="more-btn" id="moreBtn" aria-expanded="false" aria-controls="moreFilters">Filtres</button>
+      <div class="more" id="moreFilters" hidden>
+        <label class="field">
+          <span>Pays</span>
+          <select id="country"><option value="">Tous</option></select>
+        </label>
+        <label class="field">
+          <span>Distance</span>
+          <select id="distance">
+            <option value="">Toutes</option>
+            <option value="0-15">&lt; 15 km</option>
+            <option value="15-30">15 – 30 km</option>
+            <option value="30-50">30 – 50 km</option>
+            <option value="50-80">50 – 80 km</option>
+            <option value="80-9999">&gt; 80 km (ultra)</option>
+          </select>
+        </label>
+        <label class="field grow">
+          <span>Recherche</span>
+          <input type="search" id="search" placeholder="Nom, ville, région…">
+        </label>
+        <label class="field file">
+          <span>Mes GPX</span>
+          <input type="file" id="gpxImport" accept=".gpx,application/gpx+xml" multiple>
+        </label>
+      </div>
+    </form>
+  </header>
+
+  <div class="demo-banner" id="demoBanner" hidden>
+    Données de démonstration : les événements et les tracés sont <strong>fictifs</strong>. Voir le README pour brancher de vraies données.
+  </div>
+
+  <main class="layout" id="layout" data-view="list">
+    <section class="panel list-panel" aria-label="Liste des trails">
+      <div class="list-head">
+        <h1 id="resultTitle">Trails</h1>
+        <p id="resultCount" class="muted"></p>
+      </div>
+      <ul id="list" class="event-list"></ul>
+      <div id="empty" class="empty" hidden>
+        <p>Aucun trail trouvé pour cette période.</p>
+        <button type="button" id="widenBtn">Élargir à ± 30 jours</button>
+      </div>
+    </section>
+
+    <section class="panel map-panel" aria-label="Carte">
+      <div id="map"></div>
+      <div id="legend" class="legend" hidden></div>
+    </section>
+
+    <aside class="detail" id="detail" hidden aria-live="polite"></aside>
+  </main>
+
+  <nav class="tabbar" aria-label="Vues">
+    <button type="button" data-view="list" class="active">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Liste
+    </button>
+    <button type="button" data-view="map">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>Carte
+    </button>
+  </nav>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="gpx.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
