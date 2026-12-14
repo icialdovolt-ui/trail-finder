@@ -345,6 +345,59 @@
       ]
     },
     {
+      "id": "lavaredo-ultra-trail-2027",
+      "name": "La Sportiva Lavaredo Ultra Trail by UTMB",
+      "city": "Cortina d'Ampezzo",
+      "region": "Vénétie",
+      "country": "Italie",
+      "lat": 46.5405,
+      "lng": 12.1357,
+      "coordsApprox": true,
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-27",
+      "status": "confirmé",
+      "website": "https://lavaredo.utmb.world/",
+      "source": "https://lavaredo.utmb.world/",
+      "lastVerified": "2026-12-14",
+      "races": [
+        {
+          "id": "lavaredo-ultra-trail-2027-120k",
+          "name": "Lavaredo 120K",
+          "distanceKm": 120,
+          "elevationGain": 5800,
+          "date": "2027-06-25"
+        },
+        {
+          "id": "lavaredo-ultra-trail-2027-80k",
+          "name": "Lavaredo 80K",
+          "distanceKm": 80,
+          "elevationGain": 4600,
+          "date": "2027-06-26"
+        },
+        {
+          "id": "lavaredo-ultra-trail-2027-50k",
+          "name": "Lavaredo 50K",
+          "distanceKm": 50,
+          "elevationGain": 2600,
+          "date": "2027-06-25"
+        },
+        {
+          "id": "lavaredo-ultra-trail-2027-20k",
+          "name": "Lavaredo 20K",
+          "distanceKm": 20,
+          "elevationGain": 1000,
+          "date": "2027-06-24"
+        },
+        {
+          "id": "lavaredo-ultra-trail-2027-10k",
+          "name": "Lavaredo 10K",
+          "distanceKm": 10,
+          "elevationGain": 300,
+          "date": "2027-06-23"
+        }
+      ]
+    },
+    {
       "id": "marathon-du-mont-blanc-2027",
       "name": "Marathon du Mont-Blanc",
       "city": "Chamonix-Mont-Blanc",
@@ -495,6 +548,66 @@
           "name": "Vielha 10K",
           "distanceKm": 10,
           "elevationGain": 500
+        }
+      ]
+    },
+    {
+      "id": "eiger-ultra-trail-2027",
+      "name": "Eiger Ultra Trail by UTMB",
+      "city": "Grindelwald",
+      "region": "Berne",
+      "country": "Suisse",
+      "lat": 46.6242,
+      "lng": 8.0414,
+      "coordsApprox": true,
+      "startDate": "2027-07-14",
+      "endDate": "2027-07-18",
+      "status": "confirmé",
+      "website": "https://eiger.utmb.world/",
+      "source": "https://eiger.utmb.world/",
+      "lastVerified": "2026-12-14",
+      "races": [
+        {
+          "id": "eiger-ultra-trail-2027-e250",
+          "name": "E250 UNESCO Trail",
+          "distanceKm": 261,
+          "elevationGain": 18000,
+          "date": "2027-07-14"
+        },
+        {
+          "id": "eiger-ultra-trail-2027-e101",
+          "name": "E101 Ultra Trail",
+          "distanceKm": 101,
+          "elevationGain": 6700,
+          "date": "2027-07-17"
+        },
+        {
+          "id": "eiger-ultra-trail-2027-e51",
+          "name": "E51 Panorama Trail",
+          "distanceKm": 51,
+          "elevationGain": 3100,
+          "date": "2027-07-17"
+        },
+        {
+          "id": "eiger-ultra-trail-2027-e35",
+          "name": "E35 North Face Trail",
+          "distanceKm": 35,
+          "elevationGain": 2500,
+          "date": "2027-07-17"
+        },
+        {
+          "id": "eiger-ultra-trail-2027-e16",
+          "name": "E16 Pleasure Trail",
+          "distanceKm": 16,
+          "elevationGain": 950,
+          "date": "2027-07-16"
+        },
+        {
+          "id": "eiger-ultra-trail-2027-surprise",
+          "name": "Trail Surprise",
+          "distanceKm": 15,
+          "elevationGain": 800,
+          "date": "2027-07-16"
         }
       ]
     },

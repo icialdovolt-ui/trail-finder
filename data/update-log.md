@@ -5,7 +5,7 @@ Les entrées les plus récentes sont en haut.
 ## 2026-12-14 — groupe 0 : Espagne, Portugal, Andorre (+ France)
 
 - Premier passage : les 13 événements de démonstration et leurs 33 GPX ont été supprimés (`demo: false`).
-- **Ajouts : 14 événements** (France 8, Espagne 5, Andorre 1), 61 parcours. **Mises à jour : 0. Annulations : 0.**
+- **Ajouts : 16 événements** (France 8, Espagne 5, Andorre 1, Italie 1, Suisse 1), 72 parcours. **Mises à jour : 0. Annulations : 0.**
 - **GPX récupérés : 2** (Transgrancanaria Classic 2027 : 127,2 km mesurés pour 126 annoncés ; Marbella Epic Trail 2027 : 65,9 km pour 65,89).
 - Objectif de 30 à 40 non atteint : beaucoup d'organisateurs n'ont pas encore publié leurs infos 2027, et le budget d'environ 60 pages a été atteint.
 - Sites inaccessibles : madeira.utmb.world et saintjacques.utmb.world (HTTP 401), trailmenorca.com et ehunmilak.eus (HTTP 503), tenerifebluetrail.com (page anti-robot), miutmadeira.com/regulations-2027 (404). www.infernaltrail.fr et www.gtpenalara.com ne résolvent pas (domaines devinés, peut-être inexistants).
@@ -18,7 +18,7 @@ Les entrées les plus récentes sont en haut.
   - Grand Raid des Pyrénées (dates 2026 et 2027 mélangées sur la page, ville non indiquée) ;
   - SaintéLyon 2027 (aucune info) ;
   - Mação Trail (pas de site officiel trouvé).
-- La procédure a été modifiée pendant ce passage (Suisse, Belgique et Italie désormais prioritaires) : ces pays n'ont pas été traités cette fois-ci, ils le seront au prochain passage.
+- La procédure a été modifiée pendant ce passage (Suisse, Belgique et Italie désormais prioritaires). Seuls Lavaredo (Italie) et Eiger Ultra Trail (Suisse) ont pu être ajoutés : la limite de pages était presque atteinte, et www.sierrezinal.ch ne résout pas (peut-être hors des domaines autorisés par le réseau de la session). Aucune course belge n'a été ajoutée : seuls des agrégateurs ont été consultés. À reprendre au prochain passage.
 - **À vérifier à la main :**
   - Festival des Templiers : les distances et D+ affichés pourraient être ceux de 2026 ; les dates par course sont déduites des jours de la semaine.
   - Maxi-Race : le site donne des fourchettes de distance, c'est la borne basse qui est enregistrée.
