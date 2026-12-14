@@ -444,6 +444,48 @@
       ]
     },
     {
+      "id": "montagnhard-2027",
+      "name": "La Montagn'Hard",
+      "city": "Saint-Nicolas-de-Véroce",
+      "region": "Auvergne-Rhône-Alpes",
+      "country": "France",
+      "lat": 45.8572,
+      "lng": 6.7239,
+      "coordsApprox": true,
+      "startDate": "2027-07-03",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://www.montagnhard.com/",
+      "source": "https://www.montagnhard.com/",
+      "lastVerified": "2026-12-14",
+      "races": [
+        {
+          "id": "montagnhard-2027-100k",
+          "name": "La Montagn'Hard 100 km",
+          "distanceKm": 100,
+          "elevationGain": null
+        },
+        {
+          "id": "montagnhard-2027-70k",
+          "name": "La Moins'Hard 70 km",
+          "distanceKm": 70,
+          "elevationGain": null
+        },
+        {
+          "id": "montagnhard-2027-50k",
+          "name": "La Mi'Hard 50 km",
+          "distanceKm": 50,
+          "elevationGain": null
+        },
+        {
+          "id": "montagnhard-2027-20k",
+          "name": "La Mini'Hard 20 km",
+          "distanceKm": 20,
+          "elevationGain": null
+        }
+      ]
+    },
+    {
       "id": "restonica-trail-2027",
       "name": "Restonica Trail by UTMB",
       "city": "Corte",
