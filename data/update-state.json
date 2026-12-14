@@ -1,12 +1,68 @@
 {
-  "lastRun": null,
-  "nextGroup": 0,
+  "lastRun": "2026-12-14",
+  "nextGroup": 1,
   "groups": [
-    { "name": "Espagne, Portugal, Andorre", "countries": ["Espagne", "Portugal", "Andorre"] },
-    { "name": "Italie, Suisse, Autriche", "countries": ["Italie", "Suisse", "Autriche"] },
-    { "name": "Belgique, Luxembourg, Allemagne, Pays-Bas", "countries": ["Belgique", "Luxembourg", "Allemagne", "Pays-Bas"] },
-    { "name": "Royaume-Uni, Irlande, pays nordiques", "countries": ["Royaume-Uni", "Irlande", "Norvège", "Suède", "Finlande", "Danemark", "Islande"] },
-    { "name": "Europe centrale et de l'Est", "countries": ["Slovénie", "Croatie", "Tchéquie", "Slovaquie", "Pologne", "Roumanie", "Bulgarie", "Hongrie"] },
-    { "name": "Grèce et Méditerranée", "countries": ["Grèce", "Malte", "Chypre", "Monténégro", "Bosnie-Herzégovine", "Albanie", "Macédoine du Nord"] }
+    {
+      "name": "Espagne, Portugal, Andorre",
+      "countries": [
+        "Espagne",
+        "Portugal",
+        "Andorre"
+      ]
+    },
+    {
+      "name": "Italie, Suisse, Autriche",
+      "countries": [
+        "Italie",
+        "Suisse",
+        "Autriche"
+      ]
+    },
+    {
+      "name": "Belgique, Luxembourg, Allemagne, Pays-Bas",
+      "countries": [
+        "Belgique",
+        "Luxembourg",
+        "Allemagne",
+        "Pays-Bas"
+      ]
+    },
+    {
+      "name": "Royaume-Uni, Irlande, pays nordiques",
+      "countries": [
+        "Royaume-Uni",
+        "Irlande",
+        "Norvège",
+        "Suède",
+        "Finlande",
+        "Danemark",
+        "Islande"
+      ]
+    },
+    {
+      "name": "Europe centrale et de l'Est",
+      "countries": [
+        "Slovénie",
+        "Croatie",
+        "Tchéquie",
+        "Slovaquie",
+        "Pologne",
+        "Roumanie",
+        "Bulgarie",
+        "Hongrie"
+      ]
+    },
+    {
+      "name": "Grèce et Méditerranée",
+      "countries": [
+        "Grèce",
+        "Malte",
+        "Chypre",
+        "Monténégro",
+        "Bosnie-Herzégovine",
+        "Albanie",
+        "Macédoine du Nord"
+      ]
+    }
   ]
 }
