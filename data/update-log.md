@@ -2,6 +2,30 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-15 — France – Haute-Savoie et Savoie (zone 0)
+
+- Passage lancé à la main, un mardi : passage France seulement, pas de passage Europe.
+- Découverte : agenda u-Trail (départements 73 et 74), environ 140 candidats. Vérification sur les sites officiels, environ 130 pages consultées sur un plafond de 150.
+- **Ajouts : 28 événements** (Haute-Savoie 12, Savoie 16). **Mises à jour : 4** (champ `department` ajouté à Maxi-Race, Marathon du Mont-Blanc, La Montagn'Hard et La 6000D, revérifiées le 14/12). **Annulations : 0.**
+- **GPX récupérés : 2** (RunThrough Trails Morzine-Avoriaz : 100K, 100,6 km mesurés ; 10K, 10,4 km mesurés).
+- Statut « annoncé » (distances 2027 à confirmer) : UTMB Mont-Blanc, La Comblorane, Grand Raid 73 et Trail du Grand Duc (distances 2026), Trail du Petit Saint-Bernard, La Grésylienne.
+- Objectif de 50 à 80 non atteint : beaucoup de courses n'ont pas encore de date 2027 publiée par l'organisateur, et le budget de pages était épuisé.
+- Sites inaccessibles : traildusaleve.fr et tourdesglaciersdelavanoise.fr (HTTP 503). Pages njuko (Entrelacs, Grand Raid 3 Vallées) illisibles, car générées en JavaScript. Registration4all (Ultra Tour du Môle) redirige.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 non publiée ou introuvable sur une source officielle : Trail Blanc du Semnoz, Ultra Tour du Môle (le site n'indique que « mai 2027 »), Trail Blanc des Brasses, Trail du Salève (site en erreur 503), Trail du Tour des Fiz (date seulement sur la fiche de l'office de tourisme), Saint-Jeoire Trail Festival, Mésy'Trail, Trail Nivolet-Revard (pas de site officiel trouvé), Entrelacs Run and Trail (page illisible), Aravistrail (le site annonce l'ouverture des inscriptions 2027 au 16 janvier, mais pas la date de course).
+  - UTMB : TDS, MCC et ETC n'ont pas encore de date 2027 ; distances de la CCC et de la PTL non publiées (non ajoutées).
+  - Trail Galibier-Thabor (21 et 22 août 2027) : date officielle, mais les distances n'ont été trouvées que sur followmysport, qui signale ses propres incohérences.
+  - Trail des Dahus Sallanchards : date 2027 incohérente sur le site du club (« samedi 24 et dimanche 26 avril 2027 »).
+  - Les Arcs Star Trail (12 mars 2027) : organisateur non identifié clairement sur la page de la station.
+  - Non vérifiés faute de budget (environ 75) : notamment Ultra-Trail du Haut-Giffre, Trail des Hauts Forts, Trail des Aiguilles Rouges, Trail des Bauges, Trail de la Bambée, Méribel Trail, Tignes Trail, Trail EDF Val Cenis, Val Tho Summit Games, Trail du Granier, Trail du Fort de Tamié, Aix to Peak Trail, Grand Trail du Lac, La Chambérienne, et une cinquantaine de petits trails locaux.
+- **À vérifier à la main :**
+  - UTMB : la page indique un départ de l'UTMB et de la CCC le mercredi 25 août 2027 (inhabituel, semaine décalée par les Mondiaux UCI). Programme complet attendu en décembre.
+  - Organisateur à confirmer pour des pages de station ou d'office de tourisme : Dragonale Givrée, La Comblorane, Trail Blanc de La Rosière, Trail des Grottes, Tour des Glaciers de la Vanoise (SiBo), XTrail Courchevel.
+  - Distances peut-être encore celles de 2026 malgré une page 2027 : Megève Nature Trail, High Trail Vanoise, Trail du Bostet, Trail d'Annecy-Les Glaisins, Trail du Mont Grêle (URL et texte divergent), La Comblorane (XL 42 ou 38 km).
+  - Commune de départ incertaine : Ultra Tour du Beaufortain (arrivée à Queige, départ non lu), Trail du Petit Saint-Bernard (Séez ou Bourg-Saint-Maurice), Trail du Grand Duc (Les Échelles ou Entremont-le-Vieux).
+  - Pierra Menta Été : course par équipe en 3 étapes, 70 km au total.
+  - Coordonnées : approximatives (centre de la commune), sauf RunThrough Morzine-Avoriaz (départ tiré du GPX).
+
 ## 2026-12-14 — groupe 0 : Espagne, Portugal, Andorre (+ France)
 
 - Premier passage : les 13 événements de démonstration et leurs 33 GPX ont été supprimés (`demo: false`).
