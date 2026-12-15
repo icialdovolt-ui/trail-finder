@@ -1,5 +1,5 @@
 // Service worker : l'application fonctionne hors ligne (coque + données déjà consultées).
-const VERSION = 'trail-finder-v3';
+const VERSION = 'trail-finder-v4';
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'gpx.js', 'manifest.webmanifest',
   'vendor/leaflet/leaflet.css', 'vendor/leaflet/leaflet.js', 'icons/icon.svg', 'icons/icon-192.png',

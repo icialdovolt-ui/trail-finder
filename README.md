@@ -6,8 +6,6 @@ Web app (PWA) installable sur iPhone et Android : pour une **date donnée**, ell
 
 Autres fonctions : fenêtre de dates (± 1 à 30 jours), filtres pays / distance / texte, téléchargement des GPX, bouton itinéraire, import de vos propres fichiers GPX, URL partageable (`?date=2027-06-14&w=7&trail=vercors`) et fonctionnement hors ligne.
 
-> ⚠️ Les données fournies (`data/trails.json` et `data/gpx/`) sont **fictives**, générées par `tools/generate-demo-data.js` pour démontrer l'appli. Voir « Brancher de vraies données ».
-
 ## Lancer en local
 
 Aucune dépendance ni étape de compilation : c'est du HTML, du CSS et du JavaScript statiques.
@@ -39,7 +37,6 @@ Il faut une adresse **HTTPS** pour que l'appli soit installable et marche hors l
 ```json
 {
   "updated": "2026-12-14",
-  "demo": false,
   "events": [
     {
       "id": "mon-trail-2027",
@@ -61,7 +58,6 @@ Il faut une adresse **HTTPS** pour que l'appli soit installable et marche hors l
 
 - `lat` / `lng` : lieu de départ (position du marqueur).
 - `gpx` : chemin ou URL d'un fichier GPX (traces `<trkpt>` ou routes `<rtept>`). Peut être `null` si le tracé n'est pas publié. Une URL externe doit autoriser le CORS.
-- Mettre `"demo": false` fait disparaître le bandeau « données de démonstration ».
 
 ## Brancher de vraies données
 
@@ -94,7 +90,7 @@ sw.js                 service worker (hors ligne, cache des tuiles déjà vues)
 manifest.webmanifest  manifest PWA (nom, icônes, couleurs)
 vendor/leaflet/       bibliothèque de carte Leaflet 1.9.4 (incluse localement)
 data/                 trails.json + gpx/
-tools/                données de démo, validation de la base, téléchargement des GPX
+tools/                validation de la base, téléchargement des GPX
 UPDATE_PROCESS.md     consigne de mise à jour (Europe hors France)
 UPDATE_FRANCE.md      consigne de recensement des trails français, zone par zone
 ```

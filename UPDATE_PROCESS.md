@@ -14,25 +14,24 @@ Objectif : tenir `data/trails.json` à jour avec les trails (courses de trail ru
 ## Étapes
 
 1. **Lire l'état** dans `data/update-state.json` : quel groupe de pays traiter cette semaine (champ `nextGroup`). Les **pays prioritaires** (Suisse, Belgique, Italie) sont traités à chaque passage ; s'ils figurent aussi dans le groupe de la semaine, ne pas les traiter deux fois. **La France n'est pas traitée ici** : elle a sa propre procédure, `UPDATE_FRANCE.md`, région par région.
-2. **Premier passage uniquement** : si `trails.json` contient `"demo": true`, supprimer tous les événements `"demo": true` et leurs fichiers `data/gpx/*.gpx`, puis mettre `"demo": false`.
-3. **Revérifier** les événements existants hors France (la France est revérifiée par `UPDATE_FRANCE.md`) dont `startDate` tombe dans les 90 prochains jours et dont `lastVerified` date de plus de 30 jours (changement de date, annulation, nouveau GPX). Mettre à jour `lastVerified`.
-4. **Découvrir** de nouvelles courses pour les **pays prioritaires : Suisse, Belgique et Italie** (à chaque passage) **et le groupe de pays de la semaine**, sur les 12 prochains mois. Faire des recherches dans la langue locale, région par région ou mois par mois, par exemple :
+2. **Revérifier** les événements existants hors France (la France est revérifiée par `UPDATE_FRANCE.md`) dont `startDate` tombe dans les 90 prochains jours et dont `lastVerified` date de plus de 30 jours (changement de date, annulation, nouveau GPX). Mettre à jour `lastVerified`.
+3. **Découvrir** de nouvelles courses pour les **pays prioritaires : Suisse, Belgique et Italie** (à chaque passage) **et le groupe de pays de la semaine**, sur les 12 prochains mois. Faire des recherches dans la langue locale, région par région ou mois par mois, par exemple :
    - FR : « calendrier trail [région] [année] », « trail [mois] [année] [département] »
    - ES : « carreras por montaña [comunidad] [año] » · IT : « calendario trail [regione] [anno] »
    - BE : « calendrier trail Wallonie [année] », « trailrun kalender Vlaanderen [jaar] » · CH : « calendrier trail Suisse romande [année] », « Traillauf Schweiz [Jahr] »
    - DE/AT/CH : « Traillauf Kalender [Jahr] [Region] » · PT : « calendário trail [ano] »
    - EN : « trail race calendar [year] [country] »
    Viser **30 à 40 nouveaux événements** par exécution, en commençant par les plus proches dans le temps et les plus importants (nombre de participants, notoriété). Répartition indicative : la moitié pour la Suisse, la Belgique et l'Italie, la moitié pour le groupe de la semaine.
-5. **Pour chaque course retenue**, sur le site officiel :
+4. **Pour chaque course retenue**, sur le site officiel :
    - nom, ville, région, pays (nom français : France, Espagne, Italie, Suisse…), dates de début et de fin ;
    - chaque distance proposée : `distanceKm`, `elevationGain` (D+), `date` du départ si différente ;
    - coordonnées du **départ** : premier point du GPX officiel si disponible ; sinon les coordonnées du village de départ, avec `"coordsApprox": true` ;
    - GPX : `node tools/fetch-gpx.js <url> <race-id>`. Le script affiche la distance mesurée : si elle s'écarte de plus de 15 % de la distance annoncée, vérifier qu'il s'agit du bon fichier ; sinon ne pas l'utiliser.
    - Fichiers KML ou ZIP : ne pas les convertir à la main ; noter `gpx: null` et l'URL dans `gpxSource`.
-6. **Valider** : `node tools/validate-data.js --fix`. Ce script trie les événements, retire les doublons et archive ceux terminés depuis plus de 7 jours. Corriger toutes les erreurs signalées avant d'aller plus loin. On ne publie jamais une base qui ne passe pas la validation.
-7. **Mettre à jour l'état** : passer `nextGroup` au groupe suivant (en revenant au premier après le dernier), renseigner `lastRun`.
-8. **Journal** : ajouter en haut de `data/update-log.md` une entrée datée : groupe traité, nombre d'ajouts, de mises à jour et d'annulations, sites inaccessibles, points à vérifier à la main.
-9. **Publier** : un commit (`Données : +N événements, M mis à jour (groupe X)`), puis un push sur `main`. GitHub Pages republie l'appli automatiquement.
+5. **Valider** : `node tools/validate-data.js --fix`. Ce script trie les événements, retire les doublons et archive ceux terminés depuis plus de 7 jours. Corriger toutes les erreurs signalées avant d'aller plus loin. On ne publie jamais une base qui ne passe pas la validation.
+6. **Mettre à jour l'état** : passer `nextGroup` au groupe suivant (en revenant au premier après le dernier), renseigner `lastRun`.
+7. **Journal** : ajouter en haut de `data/update-log.md` une entrée datée : groupe traité, nombre d'ajouts, de mises à jour et d'annulations, sites inaccessibles, points à vérifier à la main.
+8. **Publier** : un commit (`Données : +N événements, M mis à jour (groupe X)`), puis un push sur `main`. GitHub Pages republie l'appli automatiquement.
 
 ## Format d'un événement
 

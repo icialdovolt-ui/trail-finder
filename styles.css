@@ -51,10 +51,6 @@ button, input, select { font: inherit; color: inherit; }
 .more { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
 .more[hidden] { display: none; }
 
-.demo-banner {
-  background: #fff4d6; color: #6b4e00; font-size: 13px; padding: 7px 14px; border-bottom: 1px solid #f0dfa8;
-}
-
 /* ---------- Mise en page ---------- */
 .layout { position: relative; flex: 1; min-height: 0; display: flex; }
 .panel { min-height: 0; }
@@ -76,7 +72,6 @@ button, input, select { font: inherit; color: inherit; }
   .filters > .field select#window { -webkit-appearance: none; appearance: none; padding-right: 10px; }
   .field select#window { width: 108px; }
   .more-btn { padding: 0 10px; }
-  .layout[data-view="map"] ~ .demo-banner, body:has(.layout[data-view="map"]) .demo-banner { display: none; }
   .layout.has-detail .legend { display: none; }  /* la fiche détail sert déjà de légende */
   .layout[data-view="list"] .map-panel { visibility: hidden; position: absolute; inset: 0; }
   .layout[data-view="map"] .list-panel { display: none; }
@@ -158,7 +153,6 @@ button, input, select { font: inherit; color: inherit; }
   border: 0; background: #f0efeb; font-size: 20px; line-height: 1; cursor: pointer;
 }
 .sheet-handle { width: 40px; height: 5px; border-radius: 3px; background: #d5d2c8; margin: 0 auto 8px; }
-.demo-tag { background: #fff4d6; color: #6b4e00; padding: 1px 6px; border-radius: 6px; font-size: 11px; text-transform: uppercase; }
 .races { list-style: none; padding: 0; margin: 10px 0; display: flex; flex-direction: column; gap: 8px; }
 .races li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; }
 .race-toggle { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; }

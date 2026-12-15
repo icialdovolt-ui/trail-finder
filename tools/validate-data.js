@@ -52,7 +52,7 @@ for (const ev of kept) {
     && (inEurope(ev.lat, ev.lng) || ev.country === 'France'); // France : Outre-mer accepté
   if (!okPlace) err(id, `coordonnées hors d'Europe ou invalides (${ev.lat}, ${ev.lng})`);
   if (ev.distancesEdition != null && !(Number.isInteger(ev.distancesEdition) && ev.distancesEdition >= 2015 && ev.distancesEdition <= Number(ev.startDate.slice(0, 4)))) err(id, 'distancesEdition doit être une année antérieure ou égale à celle de l’événement');
-  if (!data.demo && !ev.demo) {
+  {
     if (!/^https?:\/\//.test(ev.source || '')) err(id, 'source manquante : URL de la page où les infos ont été vérifiées');
     if (!ISO.test(ev.lastVerified || '')) err(id, 'lastVerified manquant');
     else if (ev.lastVerified < new Date(Date.now() - 120 * 864e5).toISOString().slice(0, 10)) warn(id, `non revérifié depuis le ${ev.lastVerified}`);

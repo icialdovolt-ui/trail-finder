@@ -13,7 +13,6 @@
     search: $('#search'), gpxImport: $('#gpxImport'), moreBtn: $('#moreBtn'), more: $('#moreFilters'),
     list: $('#list'), empty: $('#empty'), widenBtn: $('#widenBtn'), resultTitle: $('#resultTitle'),
     resultCount: $('#resultCount'), layout: $('#layout'), detail: $('#detail'), legend: $('#legend'),
-    demoBanner: $('#demoBanner'),
   };
 
   const state = { events: [], filtered: [], selectedId: null, hidden: new Set(), importedLayers: [] };
@@ -232,7 +231,7 @@
     el.detail.innerHTML = `
       <div class="sheet-handle" aria-hidden="true"></div>
       <button type="button" class="close" aria-label="Fermer">×</button>
-      <p class="event-date">${esc(formatRange(ev))}${ev.demo ? ' · <span class="demo-tag">démo</span>' : ''} ${statusBadge(ev)}</p>
+      <p class="event-date">${esc(formatRange(ev))}${statusBadge(ev)}</p>
       <h2>${esc(ev.name)}</h2>
       <p class="muted">${FLAGS[ev.country] || ''} ${esc(ev.city)} · ${ev.department ? `${esc(ev.department)}, ` : ''}${esc(ev.region)}, ${esc(ev.country)}</p>
       ${ev.coordsApprox ? '<p class="muted small">Position du départ approximative (village).</p>' : ''}
@@ -318,7 +317,6 @@
       const res = await fetch(DATA_URL, { cache: 'no-cache' });
       const data = await res.json();
       state.events = data.events;
-      el.demoBanner.hidden = !data.demo;
       if (data.updated) document.querySelector('.brand').title = `Données mises à jour le ${fmtDay.format(parseISO(data.updated))}`;
     } catch (err) {
       el.list.innerHTML = `<li class="error">Impossible de charger les données (${esc(err.message)}).</li>`;
