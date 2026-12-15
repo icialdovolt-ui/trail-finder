@@ -64,5 +64,197 @@
         "Macédoine du Nord"
       ]
     }
-  ]
+  ],
+  "france": {
+    "lastRun": null,
+    "nextZone": 0,
+    "zones": [
+      {
+        "name": "Haute-Savoie et Savoie",
+        "departments": [
+          "Haute-Savoie",
+          "Savoie"
+        ]
+      },
+      {
+        "name": "Isère, Drôme et Ardèche",
+        "departments": [
+          "Isère",
+          "Drôme",
+          "Ardèche"
+        ]
+      },
+      {
+        "name": "Rhône, Loire, Ain et Massif central auvergnat",
+        "departments": [
+          "Rhône",
+          "Loire",
+          "Ain",
+          "Puy-de-Dôme",
+          "Cantal",
+          "Allier",
+          "Haute-Loire"
+        ]
+      },
+      {
+        "name": "Alpes du Sud et Côte d'Azur",
+        "departments": [
+          "Hautes-Alpes",
+          "Alpes-de-Haute-Provence",
+          "Alpes-Maritimes"
+        ]
+      },
+      {
+        "name": "Provence",
+        "departments": [
+          "Var",
+          "Bouches-du-Rhône",
+          "Vaucluse"
+        ]
+      },
+      {
+        "name": "Pyrénées (Occitanie)",
+        "departments": [
+          "Pyrénées-Orientales",
+          "Aude",
+          "Ariège",
+          "Haute-Garonne",
+          "Hautes-Pyrénées"
+        ]
+      },
+      {
+        "name": "Occitanie hors Pyrénées",
+        "departments": [
+          "Hérault",
+          "Gard",
+          "Lozère",
+          "Aveyron",
+          "Tarn",
+          "Lot",
+          "Gers",
+          "Tarn-et-Garonne"
+        ]
+      },
+      {
+        "name": "Nouvelle-Aquitaine sud",
+        "departments": [
+          "Pyrénées-Atlantiques",
+          "Landes",
+          "Gironde",
+          "Lot-et-Garonne",
+          "Dordogne"
+        ]
+      },
+      {
+        "name": "Nouvelle-Aquitaine nord",
+        "departments": [
+          "Corrèze",
+          "Creuse",
+          "Haute-Vienne",
+          "Charente",
+          "Charente-Maritime",
+          "Deux-Sèvres",
+          "Vienne"
+        ]
+      },
+      {
+        "name": "Bretagne",
+        "departments": [
+          "Finistère",
+          "Côtes-d'Armor",
+          "Morbihan",
+          "Ille-et-Vilaine"
+        ]
+      },
+      {
+        "name": "Pays de la Loire et Centre-Val de Loire",
+        "departments": [
+          "Loire-Atlantique",
+          "Maine-et-Loire",
+          "Mayenne",
+          "Sarthe",
+          "Vendée",
+          "Cher",
+          "Eure-et-Loir",
+          "Indre",
+          "Indre-et-Loire",
+          "Loir-et-Cher",
+          "Loiret"
+        ]
+      },
+      {
+        "name": "Normandie et Hauts-de-France",
+        "departments": [
+          "Calvados",
+          "Eure",
+          "Manche",
+          "Orne",
+          "Seine-Maritime",
+          "Aisne",
+          "Nord",
+          "Oise",
+          "Pas-de-Calais",
+          "Somme"
+        ]
+      },
+      {
+        "name": "Île-de-France",
+        "departments": [
+          "Paris",
+          "Seine-et-Marne",
+          "Yvelines",
+          "Essonne",
+          "Hauts-de-Seine",
+          "Seine-Saint-Denis",
+          "Val-de-Marne",
+          "Val-d'Oise"
+        ]
+      },
+      {
+        "name": "Grand Est",
+        "departments": [
+          "Vosges",
+          "Bas-Rhin",
+          "Haut-Rhin",
+          "Moselle",
+          "Meurthe-et-Moselle",
+          "Meuse",
+          "Marne",
+          "Ardennes",
+          "Aube",
+          "Haute-Marne"
+        ]
+      },
+      {
+        "name": "Bourgogne-Franche-Comté",
+        "departments": [
+          "Jura",
+          "Doubs",
+          "Haute-Saône",
+          "Territoire de Belfort",
+          "Côte-d'Or",
+          "Nièvre",
+          "Saône-et-Loire",
+          "Yonne"
+        ]
+      },
+      {
+        "name": "Corse",
+        "departments": [
+          "Corse-du-Sud",
+          "Haute-Corse"
+        ]
+      },
+      {
+        "name": "Outre-mer",
+        "departments": [
+          "La Réunion",
+          "Guadeloupe",
+          "Martinique",
+          "Guyane",
+          "Mayotte"
+        ]
+      }
+    ]
+  }
 }

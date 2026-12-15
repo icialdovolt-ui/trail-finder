@@ -48,7 +48,10 @@ for (const ev of kept) {
   if (!ISO.test(ev.startDate || '')) err(id, 'startDate invalide (AAAA-MM-JJ)');
   if (!ISO.test(ev.endDate || '')) err(id, 'endDate invalide (AAAA-MM-JJ)');
   if (ev.endDate < ev.startDate) err(id, 'endDate avant startDate');
-  if (typeof ev.lat !== 'number' || typeof ev.lng !== 'number' || !inEurope(ev.lat, ev.lng)) err(id, `coordonnées hors d'Europe ou invalides (${ev.lat}, ${ev.lng})`);
+  const okPlace = typeof ev.lat === 'number' && typeof ev.lng === 'number' && Math.abs(ev.lat) <= 90 && Math.abs(ev.lng) <= 180
+    && (inEurope(ev.lat, ev.lng) || ev.country === 'France'); // France : Outre-mer accepté
+  if (!okPlace) err(id, `coordonnées hors d'Europe ou invalides (${ev.lat}, ${ev.lng})`);
+  if (ev.distancesEdition != null && !(Number.isInteger(ev.distancesEdition) && ev.distancesEdition >= 2015 && ev.distancesEdition <= Number(ev.startDate.slice(0, 4)))) err(id, 'distancesEdition doit être une année antérieure ou égale à celle de l’événement');
   if (!data.demo && !ev.demo) {
     if (!/^https?:\/\//.test(ev.source || '')) err(id, 'source manquante : URL de la page où les infos ont été vérifiées');
     if (!ISO.test(ev.lastVerified || '')) err(id, 'lastVerified manquant');

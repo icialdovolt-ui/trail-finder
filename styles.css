@@ -200,3 +200,4 @@ button, input, select { font: inherit; color: inherit; }
 .small { font-size: 12px; }
 .source { margin: 12px 0 0; }
 .source a { color: var(--green-2); }
+.note { background: #f3f0ff; color: #4b3a8f; padding: 6px 9px; border-radius: 8px; margin: 8px 0 0; }

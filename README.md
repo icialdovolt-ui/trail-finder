@@ -73,8 +73,9 @@ Il n'existe pas d'API ouverte et gratuite qui couvre tous les trails d'Europe av
 
 ## Mise à jour automatique
 
-Une tâche planifiée hebdomadaire lance une session Claude qui suit `UPDATE_PROCESS.md`. Elle :
-- recherche les courses à venir (France, Suisse, Belgique et Italie à chaque passage, plus un groupe de pays européens par semaine, en rotation) ;
+Une tâche planifiée lance une session Claude qui :
+- **chaque jour** (jusqu'au 15 janvier 2027, puis chaque lundi) : recense les trails français d'une zone (17 zones en rotation, Outre-mer compris) en suivant `UPDATE_FRANCE.md` ;
+- **chaque lundi** : recherche aussi les courses à venir en Suisse, en Belgique et en Italie, plus un groupe de pays européens en rotation, en suivant `UPDATE_PROCESS.md` ;
 - vérifie chaque course sur le site de l'organisateur ;
 - télécharge les GPX officiels avec `tools/fetch-gpx.js` ;
 - contrôle la base avec `tools/validate-data.js --fix` ;
@@ -94,7 +95,8 @@ manifest.webmanifest  manifest PWA (nom, icônes, couleurs)
 vendor/leaflet/       bibliothèque de carte Leaflet 1.9.4 (incluse localement)
 data/                 trails.json + gpx/
 tools/                données de démo, validation de la base, téléchargement des GPX
-UPDATE_PROCESS.md     consigne suivie par la mise à jour automatique
+UPDATE_PROCESS.md     consigne de mise à jour (Europe hors France)
+UPDATE_FRANCE.md      consigne de recensement des trails français, zone par zone
 ```
 
 ## Pistes d'évolution

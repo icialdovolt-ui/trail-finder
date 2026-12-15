@@ -13,16 +13,16 @@ Objectif : tenir `data/trails.json` à jour avec les trails (courses de trail ru
 
 ## Étapes
 
-1. **Lire l'état** dans `data/update-state.json` : quel groupe de pays traiter cette semaine (champ `nextGroup`). Les **pays prioritaires** (France, Suisse, Belgique, Italie) sont traités à chaque passage ; s'ils figurent aussi dans le groupe de la semaine, ne pas les traiter deux fois.
+1. **Lire l'état** dans `data/update-state.json` : quel groupe de pays traiter cette semaine (champ `nextGroup`). Les **pays prioritaires** (Suisse, Belgique, Italie) sont traités à chaque passage ; s'ils figurent aussi dans le groupe de la semaine, ne pas les traiter deux fois. **La France n'est pas traitée ici** : elle a sa propre procédure, `UPDATE_FRANCE.md`, région par région.
 2. **Premier passage uniquement** : si `trails.json` contient `"demo": true`, supprimer tous les événements `"demo": true` et leurs fichiers `data/gpx/*.gpx`, puis mettre `"demo": false`.
-3. **Revérifier** les événements existants dont `startDate` tombe dans les 90 prochains jours et dont `lastVerified` date de plus de 30 jours (changement de date, annulation, nouveau GPX). Mettre à jour `lastVerified`.
-4. **Découvrir** de nouvelles courses pour les **pays prioritaires : France, Suisse, Belgique et Italie** (à chaque passage) **et le groupe de pays de la semaine**, sur les 12 prochains mois. Faire des recherches dans la langue locale, région par région ou mois par mois, par exemple :
+3. **Revérifier** les événements existants hors France (la France est revérifiée par `UPDATE_FRANCE.md`) dont `startDate` tombe dans les 90 prochains jours et dont `lastVerified` date de plus de 30 jours (changement de date, annulation, nouveau GPX). Mettre à jour `lastVerified`.
+4. **Découvrir** de nouvelles courses pour les **pays prioritaires : Suisse, Belgique et Italie** (à chaque passage) **et le groupe de pays de la semaine**, sur les 12 prochains mois. Faire des recherches dans la langue locale, région par région ou mois par mois, par exemple :
    - FR : « calendrier trail [région] [année] », « trail [mois] [année] [département] »
    - ES : « carreras por montaña [comunidad] [año] » · IT : « calendario trail [regione] [anno] »
    - BE : « calendrier trail Wallonie [année] », « trailrun kalender Vlaanderen [jaar] » · CH : « calendrier trail Suisse romande [année] », « Traillauf Schweiz [Jahr] »
    - DE/AT/CH : « Traillauf Kalender [Jahr] [Region] » · PT : « calendário trail [ano] »
    - EN : « trail race calendar [year] [country] »
-   Viser **30 à 40 nouveaux événements** par exécution, en commençant par les plus proches dans le temps et les plus importants (nombre de participants, notoriété). Répartition indicative : la moitié pour la France, un quart pour la Suisse, la Belgique et l'Italie, un quart pour le groupe de la semaine.
+   Viser **30 à 40 nouveaux événements** par exécution, en commençant par les plus proches dans le temps et les plus importants (nombre de participants, notoriété). Répartition indicative : la moitié pour la Suisse, la Belgique et l'Italie, la moitié pour le groupe de la semaine.
 5. **Pour chaque course retenue**, sur le site officiel :
    - nom, ville, région, pays (nom français : France, Espagne, Italie, Suisse…), dates de début et de fin ;
    - chaque distance proposée : `distanceKm`, `elevationGain` (D+), `date` du départ si différente ;
@@ -44,6 +44,7 @@ Objectif : tenir `data/trails.json` à jour avec les trails (courses de trail ru
   "lat": 45.0, "lng": 6.0, "coordsApprox": false,
   "startDate": "2027-06-12", "endDate": "2027-06-13",
   "status": "confirmé",
+  "distancesEdition": null,
   "website": "https://site-officiel…",
   "source": "https://site-officiel…/page-consultee",
   "lastVerified": "2026-12-14",
@@ -55,3 +56,5 @@ Objectif : tenir `data/trails.json` à jour avec les trails (courses de trail ru
 ```
 
 Les `id` incluent l'année de l'édition (`nom-court-2027`), en minuscules et avec des tirets.
+
+`distancesEdition` : année de l'édition dont proviennent les distances, quand celles de l'édition à venir ne sont pas encore publiées (voir `UPDATE_FRANCE.md`). Sinon, on omet ce champ.

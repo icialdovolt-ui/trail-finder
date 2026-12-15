@@ -90,7 +90,7 @@
       if (ev.endDate < from || ev.startDate > to) return false;
       if (f.country && ev.country !== f.country) return false;
       if (!ev.races.some((r) => raceMatches(r, f))) return false;
-      if (f.q && !`${ev.name} ${ev.city} ${ev.region} ${ev.country}`.toLowerCase().includes(f.q)) return false;
+      if (f.q && !`${ev.name} ${ev.city} ${ev.department || ''} ${ev.region} ${ev.country}`.toLowerCase().includes(f.q)) return false;
       return true;
     }).sort((a, b) => Math.abs(daysBetween(f.date, a.startDate)) - Math.abs(daysBetween(f.date, b.startDate)) || a.startDate.localeCompare(b.startDate) || a.name.localeCompare(b.name));
 
@@ -125,7 +125,7 @@
             <span>${statusBadge(ev)}<span class="rel">${esc(relative(ev, f.date))}</span></span>
           </div>
           <h2>${esc(ev.name)}</h2>
-          <p class="muted">${FLAGS[ev.country] || '🏳️'} ${esc(ev.city)} · ${esc(ev.region)}, ${esc(ev.country)}</p>
+          <p class="muted">${FLAGS[ev.country] || '🏳️'} ${esc(ev.city)} · ${ev.department ? `${esc(ev.department)}, ` : ''}${esc(ev.region)}, ${esc(ev.country)}</p>
           <div class="chips">${raceChips(ev, f)}</div>
         </button>
       </li>`).join('');
@@ -234,8 +234,9 @@
       <button type="button" class="close" aria-label="Fermer">×</button>
       <p class="event-date">${esc(formatRange(ev))}${ev.demo ? ' · <span class="demo-tag">démo</span>' : ''} ${statusBadge(ev)}</p>
       <h2>${esc(ev.name)}</h2>
-      <p class="muted">${FLAGS[ev.country] || ''} ${esc(ev.city)} · ${esc(ev.region)}, ${esc(ev.country)}</p>
+      <p class="muted">${FLAGS[ev.country] || ''} ${esc(ev.city)} · ${ev.department ? `${esc(ev.department)}, ` : ''}${esc(ev.region)}, ${esc(ev.country)}</p>
       ${ev.coordsApprox ? '<p class="muted small">Position du départ approximative (village).</p>' : ''}
+      ${ev.distancesEdition ? `<p class="small note">Distances de l'édition ${esc(ev.distancesEdition)} : celles de cette année ne sont pas encore publiées.</p>` : ''}
       <ul class="races">${rows}</ul>
       <div class="actions">
         <button type="button" class="zoom">Centrer les tracés</button>
