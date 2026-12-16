@@ -2,6 +2,30 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-16 — France – Isère, Drôme et Ardèche (zone 1)
+
+- Passage du mercredi (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 38, 26 et 07), 188 fiches dont 174 avec une date 2027 annoncée. Vérification sur les sites officiels (ou calendrier FFA, ou page d'inscription officielle), environ 145 pages consultées sur un plafond de 150.
+- **Ajouts : 40 événements**, 137 parcours (Isère 22, Drôme 9, Ardèche 9). **Mises à jour : 1** (champ `department` ajouté à L'Échappée Belle). **Annulations : 0.**
+- **GPX récupérés : 5** (La Beaumontoise 21 km : 21,2 mesurés, 14 km : 13,9, 7 km : 6,6 ; Trail du Gerbier 42 km : 42,0, 18 km : 18,6).
+- Statut « annoncé » : Trail du Circuit de la Sure (page des courses non datée), Challenge Vallée de la Drôme (distances non datées), Les Drayes du Vercors et Boulieu Trail (distances 2026).
+- Sites inaccessibles : Trail des Dolmens (503, u-Trail annonce le 11/01/2027, à revoir vite), Champos Festilac Trail (injoignable), GPX de La Vizilloise (503), page FFA de la Foulée du Saint Joseph (404), page Programme du Challenge Vallée de la Drôme (406).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Pas de date 2027 sur le site officiel : Glandass'Trail, Trail des Sapins, Trail des Champignons, UTMC (site arrêté à « édition 2024 annulée »).
+  - Pas de site officiel trouvé : Trail de Juliau, Taranis Arga Trail, Lamas Trail, Zeoff Diois, Trail du Maquis du Vercors, Trail de Nyons & Baronnies ; Lo San Farcio (seulement l'office de tourisme).
+  - Non vérifiés faute de budget (environ 100) : la plupart des courses dont la date u-Trail est « à confirmer » (Isère notamment : Trail des 7 Laux, Trail de l'Étendard, Oisans Trail Tour, Megavalanche Trail, Grand Duc Chartreuse, Trail des moines, Uriage Trail Belledonne, Trail du Tétras-Lyre, Trail des 3 Brasseries de Chartreuse, Raidlight Winter Trail, Trail Hivernal du Vercors…).
+- **À vérifier à la main :**
+  - Défi de la Muzelle : le site officiel donne le 16 au 20 août 2027 (u-Trail affichait 4 au 10 juillet) ; date officielle retenue.
+  - Ut4M : distances tirées du nom des courses (180, 100, 80, 50, 40, 20 km), D+ et jour de départ non publiés.
+  - Passerelles du Monteynard : deux distances différentes sur le site pour Mine Express et le Petit Train ; commune de départ (Treffort) à confirmer.
+  - Trail du Moucherotte : distances « provisoires » selon l'organisateur. Jarri'Hard : 16 km à la FFA pour 15 000 m.
+  - Trail de Mirmande : ancien bloc de distances encore affiché ; distances du programme 2027 retenues (45, 32, 14, 10 km).
+  - Challenge Vallée de la Drôme : 85 ou 86 km pour la grande course ; Skyrunning et Maquisards écartés faute de distance claire.
+  - Les Drayes du Vercors : distances 2026 du site (12/22/34/55 km) différentes de celles d'u-Trail.
+  - Trail du Dauphiné : départ à Meymans, coordonnées de Beauregard-Baret.
+  - Ardèche Trail La Voie Romaine : Rochebloine 20 ou 23 km (23 retenu). Trail de la Galette : titre de page encore 2026, texte 2027. La Chaussée des Géants : « ultime édition » et « 14e édition reprise par une nouvelle équipe » sur la même page. Boulieu Trail : répartition des courses entre vendredi et samedi à revoir.
+  - Coordonnées approximatives (commune de départ), sauf La Beaumontoise et Trail du Gerbier (départ tiré du GPX).
+
 ## 2026-12-15 — France – Haute-Savoie et Savoie (zone 0)
 
 - Passage lancé à la main, un mardi : passage France seulement, pas de passage Europe.

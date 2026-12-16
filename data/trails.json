@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
+    {
+      "id": "foulees-upiennes-hivernale-2027",
+      "name": "Les Foulées Upiennes – L'Hivernale",
+      "city": "Upie",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 44.8,
+      "lng": 4.98,
+      "coordsApprox": true,
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "status": "confirmé",
+      "website": "https://foulees-upiennes.com/",
+      "source": "https://foulees-upiennes.com/hivernale/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "foulees-upiennes-hivernale-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-01-03",
+          "gpx": null
+        },
+        {
+          "id": "foulees-upiennes-hivernale-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-01-03",
+          "gpx": null
+        },
+        {
+          "id": "foulees-upiennes-hivernale-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-01-03",
+          "gpx": null
+        }
+      ]
+    },
     {
       "id": "trail-de-l-inuit-2027",
       "name": "Trails de l'Inuit",
@@ -80,6 +123,57 @@
       ]
     },
     {
+      "id": "lumieres-de-la-muzelle-2027",
+      "name": "Les Lumières de la Muzelle",
+      "city": "Les Deux Alpes",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.007,
+      "lng": 6.122,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://www.leslumieresdelamuzelle.com/",
+      "source": "https://www.leslumieresdelamuzelle.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "lumieres-de-la-muzelle-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 275,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "lumieres-de-la-muzelle-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 500,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "lumieres-de-la-muzelle-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 750,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "lumieres-de-la-muzelle-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1650,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-hiver-les-gets-2027",
       "name": "Trail d'Hiver des Gets by Rossignol",
       "city": "Les Gets",
@@ -110,6 +204,76 @@
           "distanceKm": 20,
           "elevationGain": null,
           "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-galette-2027",
+      "name": "Trail de la Galette",
+      "city": "Labastide-de-Virac",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 44.35,
+      "lng": 4.41,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://aubenastriathlon.wixsite.com/traildelagalette",
+      "source": "https://aubenastriathlon.wixsite.com/traildelagalette",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-de-la-galette-2027-24k",
+          "name": "Trail 24 km",
+          "distanceKm": 24,
+          "elevationGain": 600,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-galette-2027-14k",
+          "name": "Trail 14 km (solo ou duo)",
+          "distanceKm": 14,
+          "elevationGain": 250,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-dauphine-2027",
+      "name": "Trail du Dauphiné",
+      "city": "Beauregard-Baret (Meymans)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 45,
+      "lng": 5.19,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://www.romanstriathlon26.fr/",
+      "source": "https://www.romanstriathlon26.fr/informations-pratiques-102.html",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-du-dauphine-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-dauphine-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-01-17",
           "gpx": null
         }
       ]
@@ -345,6 +509,41 @@
       ]
     },
     {
+      "id": "trail-pierre-sanglante-2027",
+      "name": "Trail de la Pierre Sanglante",
+      "city": "Grâne",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 44.73,
+      "lng": 4.93,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://trailpierresanglante.fr/",
+      "source": "https://trailpierresanglante.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-pierre-sanglante-2027-20k",
+          "name": "La Grâne Vadrouille",
+          "distanceKm": 20,
+          "elevationGain": 700,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-pierre-sanglante-2027-13k",
+          "name": "La Grenette",
+          "distanceKm": 13,
+          "elevationGain": 420,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-mont-grele-2027",
       "name": "Trail du Mont Grêle",
       "city": "Saint-Béron",
@@ -383,6 +582,49 @@
           "distanceKm": 13,
           "elevationGain": 650,
           "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "sacre-trail-des-collines-2027",
+      "name": "Sacré Trail des Collines",
+      "city": "Tullins",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.3,
+      "lng": 5.486,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://sacretrail.fr/",
+      "source": "https://sacretrail.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "sacre-trail-des-collines-2027-13k",
+          "name": "La colline express",
+          "distanceKm": 13,
+          "elevationGain": 650,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "sacre-trail-des-collines-2027-24k",
+          "name": "Les collines sacrées",
+          "distanceKm": 24,
+          "elevationGain": 1050,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "sacre-trail-des-collines-2027-42k",
+          "name": "Maratrail des collines",
+          "distanceKm": 42,
+          "elevationGain": 1700,
+          "date": "2027-03-14",
           "gpx": null
         }
       ]
@@ -455,6 +697,92 @@
       ]
     },
     {
+      "id": "ronde-des-chateaux-2027",
+      "name": "La Ronde des Châteaux",
+      "city": "Seyssuel",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.558,
+      "lng": 4.842,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://couriraseyssuel.fr/ronde-des-chateaux/",
+      "source": "https://couriraseyssuel.fr/ronde-des-chateaux/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "ronde-des-chateaux-2027-10k",
+          "name": "Course nature 10 km",
+          "distanceKm": 10,
+          "elevationGain": 180,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "ronde-des-chateaux-2027-17k",
+          "name": "Course nature 17 km",
+          "distanceKm": 17,
+          "elevationGain": 480,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-mirmande-2027",
+      "name": "Trail de Mirmande",
+      "city": "Mirmande",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 44.7,
+      "lng": 4.83,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://trail-mirmande.com/",
+      "source": "https://trail-mirmande.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-de-mirmande-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-mirmande-2027-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-mirmande-2027-14k",
+          "name": "Course de montagne 14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-mirmande-2027-10k",
+          "name": "La Noctambule 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ultra-sierra-nevada-2027",
       "name": "Unicaja Ultra Sierra Nevada",
       "city": "Grenade",
@@ -519,6 +847,76 @@
           "name": "12 km",
           "distanceKm": 12,
           "elevationGain": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-ayes-2027",
+      "name": "Trail des Ayes",
+      "city": "Toulaud",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 44.9,
+      "lng": 4.82,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://www.toulaudtrail.org/",
+      "source": "https://www.toulaudtrail.org/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-des-ayes-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-ayes-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "grenoble-vizille-2027",
+      "name": "Grenoble Vizille",
+      "city": "Eybens",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.148,
+      "lng": 5.75,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.grenoble-vizille.fr/",
+      "source": "https://www.grenoble-vizille.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "grenoble-vizille-2027-30k",
+          "name": "Trail Long 30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "grenoble-vizille-2027-20k",
+          "name": "Trail Court 20 km (solo ou relais)",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
         }
       ]
     },
@@ -640,6 +1038,312 @@
       ]
     },
     {
+      "id": "trail-du-st-joseph-2027",
+      "name": "Trail du Saint Joseph",
+      "city": "Sarras",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 45.19,
+      "lng": 4.8,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://trail-st-joseph.fr/",
+      "source": "https://trail-st-joseph.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-du-st-joseph-2027-25k",
+          "name": "La 25",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-st-joseph-2027-15k",
+          "name": "La 15",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-st-joseph-2027-7k",
+          "name": "La 7",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-drome-en-baronnies-2027",
+      "name": "Trail Drôme en Baronnies",
+      "city": "Buis-les-Baronnies",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 44.27,
+      "lng": 5.27,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.traildromebaronnies.com/",
+      "source": "https://www.traildromebaronnies.com/about-5",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-drome-en-baronnies-2027-38k",
+          "name": "Sur les traces des Barons",
+          "distanceKm": 38,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-drome-en-baronnies-2027-27k",
+          "name": "Beau village perché",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-drome-en-baronnies-2027-20k",
+          "name": "Autour du Saint-Julien",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-drome-en-baronnies-2027-10k",
+          "name": "Au milieu des oliviers",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-lac-de-paladru-2027",
+      "name": "Trail du Lac de Paladru",
+      "city": "Paladru",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.474,
+      "lng": 5.548,
+      "coordsApprox": true,
+      "startDate": "2027-04-16",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://www.traildulacdepaladru.fr/",
+      "source": "https://www.traildulacdepaladru.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-du-lac-de-paladru-2027-85k",
+          "name": "L'Ultra du Pays Voironnais",
+          "distanceKm": 85,
+          "elevationGain": 3200,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-lac-de-paladru-2027-55k",
+          "name": "Le Grand Tour du Lac",
+          "distanceKm": 55,
+          "elevationGain": 2000,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-lac-de-paladru-2027-32k",
+          "name": "Les Hauts du Lac",
+          "distanceKm": 32,
+          "elevationGain": 1000,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-lac-de-paladru-2027-17k",
+          "name": "La Semi-Nocturne",
+          "distanceKm": 17,
+          "elevationGain": 740,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-lac-de-paladru-2027-16k",
+          "name": "La Découverte",
+          "distanceKm": 16,
+          "elevationGain": 390,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-3-pucelles-2027",
+      "name": "Trail des 3 Pucelles",
+      "city": "Seyssins",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.164,
+      "lng": 5.687,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.letraildes3pucelles.com/",
+      "source": "https://www.letraildes3pucelles.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-des-3-pucelles-2027-12k",
+          "name": "Montée sèche Seyssins – Saint-Nizier",
+          "distanceKm": 12,
+          "elevationGain": 1130,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-pucelles-2027-15k",
+          "name": "La Tour sans Venin",
+          "distanceKm": 15,
+          "elevationGain": 680,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-pucelles-2027-23k",
+          "name": "Les 3 Pucelles",
+          "distanceKm": 23,
+          "elevationGain": 1100,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ardeche-trail-la-voie-romaine-2027",
+      "name": "Ardèche Trail La Voie Romaine",
+      "city": "Désaignes",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 45,
+      "lng": 4.52,
+      "coordsApprox": true,
+      "startDate": "2027-04-30",
+      "endDate": "2027-05-01",
+      "status": "confirmé",
+      "website": "https://ardeche-trail-la-voie-romaine.com/",
+      "source": "https://ardeche-trail-la-voie-romaine.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "ardeche-trail-la-voie-romaine-2027-61k",
+          "name": "La Virée des châteaux 61 km",
+          "distanceKm": 61,
+          "elevationGain": 2500,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "ardeche-trail-la-voie-romaine-2027-37k",
+          "name": "La Voie Romaine 37 km",
+          "distanceKm": 37,
+          "elevationGain": 1550,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "ardeche-trail-la-voie-romaine-2027-23k",
+          "name": "La Rochebloine 23 km",
+          "distanceKm": 23,
+          "elevationGain": 800,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "ardeche-trail-la-voie-romaine-2027-13k",
+          "name": "Le Grand Tour des Vignes 13 km",
+          "distanceKm": 13,
+          "elevationGain": 400,
+          "date": "2027-04-30",
+          "gpx": null
+        },
+        {
+          "id": "ardeche-trail-la-voie-romaine-2027-9k",
+          "name": "Le Petit Tour des Vignes 9 km",
+          "distanceKm": 9,
+          "elevationGain": 300,
+          "date": "2027-04-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "skyrace-des-matheysins-2027",
+      "name": "Skyrace des Matheysins",
+      "city": "Saint-Honoré",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 44.95,
+      "lng": 5.82,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-02",
+      "status": "confirmé",
+      "website": "https://www.skyrace-des-matheysins.com/",
+      "source": "https://www.skyrace-des-matheysins.com/programme",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "skyrace-des-matheysins-2027-43k",
+          "name": "43 km",
+          "distanceKm": 43,
+          "elevationGain": 3250,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "skyrace-des-matheysins-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 1350,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "skyrace-des-matheysins-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 400,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "skyrace-des-matheysins-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 1950,
+          "date": "2027-05-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "transvulcania-2027",
       "name": "Transvulcania",
       "city": "Fuencaliente de La Palma",
@@ -660,6 +1364,167 @@
           "name": "Ultramarathon 73 km (Fuencaliente → Los Llanos de Aridane)",
           "distanceKm": 73,
           "elevationGain": null
+        }
+      ]
+    },
+    {
+      "id": "challenge-vallee-de-la-drome-2027",
+      "name": "Challenge Vallée de la Drôme",
+      "city": "Crest",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 44.73,
+      "lng": 5.02,
+      "coordsApprox": true,
+      "startDate": "2027-05-07",
+      "endDate": "2027-05-09",
+      "status": "annoncé",
+      "website": "https://challengedrome.com/",
+      "source": "https://challengedrome.com/les-parcours/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "challenge-vallee-de-la-drome-2027-85k",
+          "name": "Les Aventuriers (ultra-skyrunning)",
+          "distanceKm": 85,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "challenge-vallee-de-la-drome-2027-43k",
+          "name": "Trail de la Crête",
+          "distanceKm": 43,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "challenge-vallee-de-la-drome-2027-21k",
+          "name": "Semi-marathon nature",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "challenge-vallee-de-la-drome-2027-12k",
+          "name": "Les Mousquetaires 12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "challenge-vallee-de-la-drome-2027-8k",
+          "name": "Les Mousquetaires 8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-monts-d-ardeche-2027",
+      "name": "Trail des Monts d'Ardèche",
+      "city": "Saint-Agrève",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 45.01,
+      "lng": 4.4,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://trailmontsardeche.wordpress.com/",
+      "source": "https://trailmontsardeche.wordpress.com/le-programme/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-des-monts-d-ardeche-2027-40k",
+          "name": "La Skyardèche 40 km",
+          "distanceKm": 40,
+          "elevationGain": 2100,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-monts-d-ardeche-2027-25k",
+          "name": "Lo Mountagnos 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1200,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-monts-d-ardeche-2027-15k",
+          "name": "Lo Pitio 15 km",
+          "distanceKm": 15,
+          "elevationGain": 600,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-gorges-de-l-ardeche-2027",
+      "name": "Trail des Gorges de l'Ardèche",
+      "city": "Saint-Martin-d'Ardèche",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 44.3,
+      "lng": 4.57,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.trailgorgesardeche.fr/",
+      "source": "https://forms.registration4all.com/EventRegistration/Register_Sport_Event.aspx?EventID=231432",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-des-gorges-de-l-ardeche-2027-65k",
+          "name": "L'Ultra des Gorges 65 km",
+          "distanceKm": 65,
+          "elevationGain": 2000,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-gorges-de-l-ardeche-2027-42k",
+          "name": "La Traversée 42 km",
+          "distanceKm": 42,
+          "elevationGain": 1150,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-gorges-de-l-ardeche-2027-27k",
+          "name": "Les Balcons 27 km",
+          "distanceKm": 27,
+          "elevationGain": 1080,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-gorges-de-l-ardeche-2027-16k",
+          "name": "La Grotte 16,5 km",
+          "distanceKm": 16.5,
+          "elevationGain": 600,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-gorges-de-l-ardeche-2027-8k",
+          "name": "L'Initiation 8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": 340,
+          "date": "2027-05-16",
+          "gpx": null
         }
       ]
     },
@@ -770,6 +1635,116 @@
       ]
     },
     {
+      "id": "raidlight-trail-festival-2027",
+      "name": "RaidLight Trail Festival",
+      "city": "Saint-Pierre-de-Chartreuse",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.343,
+      "lng": 5.814,
+      "coordsApprox": true,
+      "startDate": "2027-05-21",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://raidlight-trailfestival.com/",
+      "source": "https://raidlight-trailfestival.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "raidlight-trail-festival-2027-46k",
+          "name": "Maratour",
+          "distanceKm": 46,
+          "elevationGain": 2600,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "raidlight-trail-festival-2027-33k",
+          "name": "Trail Tour",
+          "distanceKm": 33,
+          "elevationGain": 2000,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "raidlight-trail-festival-2027-24k",
+          "name": "Semi Trail",
+          "distanceKm": 24,
+          "elevationGain": 1400,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "raidlight-trail-festival-2027-17k",
+          "name": "Festi'Trail",
+          "distanceKm": 17,
+          "elevationGain": 800,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "raidlight-trail-festival-2027-27k",
+          "name": "Sky Trail",
+          "distanceKm": 27,
+          "elevationGain": 2000,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-moucherotte-2027",
+      "name": "Trail du Moucherotte",
+      "city": "Lans-en-Vercors",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.128,
+      "lng": 5.588,
+      "coordsApprox": true,
+      "startDate": "2027-05-21",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://traildumoucherotte.com/",
+      "source": "https://traildumoucherotte.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-du-moucherotte-2027-8k",
+          "name": "8 km (Saint-Nizier-du-Moucherotte)",
+          "distanceKm": 8,
+          "elevationGain": 300,
+          "date": "2027-05-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-moucherotte-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 650,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-moucherotte-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 1200,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-moucherotte-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": 2400,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "maxi-race-annecy-2027",
       "name": "Maxi-Race Annecy",
       "city": "Annecy",
@@ -817,6 +1792,127 @@
         }
       ],
       "department": "Haute-Savoie"
+    },
+    {
+      "id": "course-des-cascades-2027",
+      "name": "Course des Cascades de l'Alloix",
+      "city": "Saint-Vincent-de-Mercuze",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.372,
+      "lng": 5.952,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "confirmé",
+      "website": "https://coursedescascades.fr/",
+      "source": "https://coursedescascades.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "course-des-cascades-2027-13k",
+          "name": "CDC 13",
+          "distanceKm": 13,
+          "elevationGain": 500,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "course-des-cascades-2027-20k",
+          "name": "CDC 20",
+          "distanceKm": 20,
+          "elevationGain": 1000,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "course-des-cascades-2027-40k",
+          "name": "CDC 40 (solo ou relais)",
+          "distanceKm": 40,
+          "elevationGain": 2000,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-vizilloise-2027",
+      "name": "La Vizilloise",
+      "city": "Vizille",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.078,
+      "lng": 5.771,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "confirmé",
+      "website": "https://www.lavizilloise.fr/",
+      "source": "https://www.lavizilloise.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "la-vizilloise-2027-18k",
+          "name": "Trail 18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "la-vizilloise-2027-8k",
+          "name": "Course 8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-chaussee-des-geants-2027",
+      "name": "La Chaussée des Géants",
+      "city": "Thueyts",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 44.68,
+      "lng": 4.22,
+      "coordsApprox": true,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-05",
+      "status": "confirmé",
+      "website": "https://www.lachausseedesgeants.com/",
+      "source": "https://www.lachausseedesgeants.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "la-chaussee-des-geants-2027-51k",
+          "name": "Les Trois Vallées 51 km",
+          "distanceKm": 51,
+          "elevationGain": 2900,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "la-chaussee-des-geants-2027-20k",
+          "name": "Le Ranc Qualiou 20 km",
+          "distanceKm": 20,
+          "elevationGain": 1050,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "la-chaussee-des-geants-2027-10k",
+          "name": "La Gravenne 10 km",
+          "distanceKm": 10,
+          "elevationGain": 490,
+          "date": "2027-06-05",
+          "gpx": null
+        }
+      ]
     },
     {
       "id": "megeve-nature-trail-2027",
@@ -900,6 +1996,49 @@
           "distanceKm": 11,
           "elevationGain": 750,
           "date": "2027-06-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-circuit-de-la-sure-2027",
+      "name": "Trail du Circuit de la Sure",
+      "city": "Voiron",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.364,
+      "lng": 5.589,
+      "coordsApprox": true,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "annoncé",
+      "website": "https://trailcircuitdelasure.fr/",
+      "source": "https://trailcircuitdelasure.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-du-circuit-de-la-sure-2027-59k",
+          "name": "L'Historique",
+          "distanceKm": 59,
+          "elevationGain": 3700,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-circuit-de-la-sure-2027-32k",
+          "name": "Les Balcons de la Sure",
+          "distanceKm": 32,
+          "elevationGain": 1600,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-circuit-de-la-sure-2027-12k",
+          "name": "Le Tour de Vouise",
+          "distanceKm": 12,
+          "elevationGain": 660,
+          "date": "2027-06-06",
           "gpx": null
         }
       ]
@@ -1000,6 +2139,122 @@
           "name": "La Comblorane S",
           "distanceKm": 7,
           "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-gerbier-2027",
+      "name": "Trail du Gerbier",
+      "city": "Le Gua (Prélenfrey)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.0154,
+      "lng": 5.6111,
+      "coordsApprox": false,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://traildugerbier-prelenfrey.fr/",
+      "source": "https://traildugerbier-prelenfrey.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-du-gerbier-2027-42k",
+          "name": "Maratrail",
+          "distanceKm": 42,
+          "elevationGain": 2000,
+          "date": "2027-06-13",
+          "gpx": "data/gpx/trail-du-gerbier-2027-42k.gpx",
+          "gpxSource": "https://traildugerbier-prelenfrey.fr/docs/maratrail.gpx"
+        },
+        {
+          "id": "trail-du-gerbier-2027-18k",
+          "name": "Trail court",
+          "distanceKm": 18,
+          "elevationGain": 850,
+          "date": "2027-06-13",
+          "gpx": "data/gpx/trail-du-gerbier-2027-18k.gpx",
+          "gpxSource": "https://traildugerbier-prelenfrey.fr/docs/trail.gpx"
+        }
+      ]
+    },
+    {
+      "id": "chartreuse-terminorum-2027",
+      "name": "Chartreuse Terminorum",
+      "city": "Saint-Pierre-de-Chartreuse",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.343,
+      "lng": 5.814,
+      "coordsApprox": true,
+      "startDate": "2027-06-18",
+      "endDate": "2027-06-21",
+      "status": "confirmé",
+      "website": "http://chartreuse-terminorum.fr/",
+      "source": "http://chartreuse-terminorum.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "chartreuse-terminorum-2027-300k",
+          "name": "300 km (5 boucles)",
+          "distanceKm": 300,
+          "elevationGain": 25000,
+          "date": "2027-06-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "drayes-du-vercors-2027",
+      "name": "Les Drayes du Vercors",
+      "city": "La Chapelle-en-Vercors",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 44.97,
+      "lng": 5.41,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-19",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://lesdrayesduvercors.fr/",
+      "source": "https://lesdrayesduvercors.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "drayes-du-vercors-2027-55k",
+          "name": "Les Drayes",
+          "distanceKm": 55,
+          "elevationGain": 2210,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "drayes-du-vercors-2027-34k",
+          "name": "La Vertaco",
+          "distanceKm": 34,
+          "elevationGain": null,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "drayes-du-vercors-2027-22k",
+          "name": "La Lyrette",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "drayes-du-vercors-2027-12k",
+          "name": "Réa Bicquet",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-06-19",
           "gpx": null
         }
       ]
@@ -1338,6 +2593,124 @@
       "department": "Haute-Savoie"
     },
     {
+      "id": "trail-des-passerelles-du-monteynard-2027",
+      "name": "Trail des Passerelles du Monteynard",
+      "city": "Treffort",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 44.91,
+      "lng": 5.66,
+      "coordsApprox": true,
+      "startDate": "2027-07-03",
+      "endDate": "2027-07-11",
+      "status": "confirmé",
+      "website": "https://trail-passerelles-monteynard.fr/",
+      "source": "https://trail-passerelles-monteynard.fr/bien-choisir-sa-course-pour-2027/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-des-passerelles-du-monteynard-2027-14k",
+          "name": "Trail du Drac",
+          "distanceKm": 14,
+          "elevationGain": 750,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-passerelles-du-monteynard-2027-13k",
+          "name": "Mine Express (duo)",
+          "distanceKm": 13,
+          "elevationGain": 700,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-passerelles-du-monteynard-2027-27k-petit-train",
+          "name": "Trail du Petit Train",
+          "distanceKm": 27,
+          "elevationGain": 1400,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-passerelles-du-monteynard-2027-16k-3e-poste",
+          "name": "Le 3e Poste",
+          "distanceKm": 16,
+          "elevationGain": 700,
+          "date": "2027-07-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-passerelles-du-monteynard-2027-27k-cote-rouge",
+          "name": "Trail de Côte Rouge",
+          "distanceKm": 27,
+          "elevationGain": 1300,
+          "date": "2027-07-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-passerelles-du-monteynard-2027-16k-ebron",
+          "name": "Trail de l'Ébron",
+          "distanceKm": 16,
+          "elevationGain": 750,
+          "date": "2027-07-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-passerelles-du-monteynard-2027-68k",
+          "name": "La Grande Course",
+          "distanceKm": 68,
+          "elevationGain": 3300,
+          "date": "2027-07-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-passerelles-du-monteynard-2027-44k",
+          "name": "Le Maratrail",
+          "distanceKm": 44,
+          "elevationGain": 2300,
+          "date": "2027-07-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "tour-des-6-vallees-de-l-oisans-2027",
+      "name": "Le Tour des 6 Vallées de l'Oisans",
+      "city": "Les Deux Alpes",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.007,
+      "lng": 6.122,
+      "coordsApprox": true,
+      "startDate": "2027-07-04",
+      "endDate": "2027-07-10",
+      "status": "confirmé",
+      "website": "https://www.6valleesoisans.com/",
+      "source": "https://www.6valleesoisans.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "tour-des-6-vallees-de-l-oisans-2027-200k",
+          "name": "Les 6 Vallées (6 étapes)",
+          "distanceKm": 200,
+          "elevationGain": 12500,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "tour-des-6-vallees-de-l-oisans-2027-100k",
+          "name": "Le Cœur de l'Oisans (6 étapes)",
+          "distanceKm": 100,
+          "elevationGain": 5300,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "restonica-trail-2027",
       "name": "Restonica Trail by UTMB",
       "city": "Corte",
@@ -1549,6 +2922,164 @@
           "distanceKm": 15,
           "elevationGain": 800,
           "date": "2027-07-16"
+        }
+      ]
+    },
+    {
+      "id": "trail-fleur-du-roy-2027",
+      "name": "Trail de la Fleur du Roy",
+      "city": "Corrençon-en-Vercors",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.032,
+      "lng": 5.525,
+      "coordsApprox": true,
+      "startDate": "2027-07-14",
+      "endDate": "2027-07-14",
+      "status": "confirmé",
+      "website": "https://trail-fleur-du-roy.com/",
+      "source": "https://trail-fleur-du-roy.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-fleur-du-roy-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-07-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-fleur-du-roy-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-07-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ut4m-2027",
+      "name": "Ut4M by KIPRUN",
+      "city": "Grenoble",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.188,
+      "lng": 5.724,
+      "coordsApprox": true,
+      "startDate": "2027-07-15",
+      "endDate": "2027-07-18",
+      "status": "confirmé",
+      "website": "https://ut4m.fr/fr",
+      "source": "https://ut4m.fr/fr/courses/les-14-courses",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "ut4m-2027-180k-xtrem",
+          "name": "Ut4M 180 Xtrem",
+          "distanceKm": 180,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-180k-challenge",
+          "name": "Ut4M 180 Challenge (4 étapes)",
+          "distanceKm": 180,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-100k-master-bc",
+          "name": "Ut4M 100 Master BC",
+          "distanceKm": 100,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-100k-master-vt",
+          "name": "Ut4M 100 Master VT",
+          "distanceKm": 100,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-80k-challenge",
+          "name": "Ut4M 80 Challenge",
+          "distanceKm": 80,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-50k-belledonne",
+          "name": "Ut4M 50 Belledonne",
+          "distanceKm": 50,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-50k-taillefer",
+          "name": "Ut4M 50 Taillefer",
+          "distanceKm": 50,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-40k-vercors",
+          "name": "Ut4M 40 Vercors",
+          "distanceKm": 40,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-40k-chartreuse",
+          "name": "Ut4M 40 Chartreuse",
+          "distanceKm": 40,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-20k-vercors",
+          "name": "Ut4M 20 Vercors",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-20k-taillefer",
+          "name": "Ut4M 20 Taillefer",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-20k-belledonne",
+          "name": "Ut4M 20 Belledonne",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ut4m-2027-20k-chartreuse",
+          "name": "Ut4M 20 Chartreuse",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
         }
       ]
     },
@@ -1774,6 +3305,41 @@
       "department": "Savoie"
     },
     {
+      "id": "defi-de-la-muzelle-2027",
+      "name": "Le Défi de la Muzelle",
+      "city": "Les Deux Alpes",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.007,
+      "lng": 6.122,
+      "coordsApprox": true,
+      "startDate": "2027-08-16",
+      "endDate": "2027-08-20",
+      "status": "confirmé",
+      "website": "https://www.ledefidelamuzelle.com/",
+      "source": "https://www.ledefidelamuzelle.com/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "defi-de-la-muzelle-2027-100k",
+          "name": "Le Grand Défi (4 étapes)",
+          "distanceKm": 100,
+          "elevationGain": 7100,
+          "date": "2027-08-16",
+          "gpx": null
+        },
+        {
+          "id": "defi-de-la-muzelle-2027-50k",
+          "name": "Le Petit Défi (4 étapes)",
+          "distanceKm": 50,
+          "elevationGain": 3100,
+          "date": "2027-08-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "echappee-belle-2027",
       "name": "L'Échappée Belle",
       "city": "Vizille",
@@ -1801,7 +3367,8 @@
           "distanceKm": 42,
           "elevationGain": null
         }
-      ]
+      ],
+      "department": "Isère"
     },
     {
       "id": "utmb-mont-blanc-2027",
@@ -1834,6 +3401,41 @@
           "distanceKm": 60,
           "elevationGain": 3500,
           "date": "2027-08-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-jarri-hard-2027",
+      "name": "La Jarri'Hard",
+      "city": "Jarrie",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.116,
+      "lng": 5.758,
+      "coordsApprox": true,
+      "startDate": "2027-09-04",
+      "endDate": "2027-09-04",
+      "status": "confirmé",
+      "website": "http://sibotrails.com/",
+      "source": "https://www.athle.fr/competitions/la-jarri-hard/355975",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "la-jarri-hard-2027-8k",
+          "name": "Course 8 km",
+          "distanceKm": 8,
+          "elevationGain": 430,
+          "date": "2027-09-04",
+          "gpx": null
+        },
+        {
+          "id": "la-jarri-hard-2027-16k",
+          "name": "Trail 16 km",
+          "distanceKm": 15,
+          "elevationGain": 770,
+          "date": "2027-09-04",
           "gpx": null
         }
       ]
@@ -1997,6 +3599,268 @@
           "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-09-26",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-neandertal-du-pont-d-arc-2027",
+      "name": "La Néandertal du Pont d'Arc",
+      "city": "Vallon-Pont-d'Arc",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 44.41,
+      "lng": 4.39,
+      "coordsApprox": true,
+      "startDate": "2027-09-26",
+      "endDate": "2027-09-26",
+      "status": "confirmé",
+      "website": "https://vcpaysvallonnais.wordpress.com/",
+      "source": "https://vcpaysvallonnais.wordpress.com/outdoor-pont-darc-2026/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "la-neandertal-du-pont-d-arc-2027-27k",
+          "name": "Le Grand Trail 27 km",
+          "distanceKm": 27,
+          "elevationGain": 1100,
+          "date": "2027-09-26",
+          "gpx": null
+        },
+        {
+          "id": "la-neandertal-du-pont-d-arc-2027-11k",
+          "name": "Le Trail Court 11 km",
+          "distanceKm": 11,
+          "elevationGain": 400,
+          "date": "2027-09-26",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-d-hostun-2027",
+      "name": "Trail d'Hostun",
+      "city": "Hostun",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 45.03,
+      "lng": 5.21,
+      "coordsApprox": true,
+      "startDate": "2027-09-26",
+      "endDate": "2027-09-26",
+      "status": "confirmé",
+      "website": "https://trailhostun.fr/",
+      "source": "https://trailhostun.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "trail-d-hostun-2027-30k",
+          "name": "Pré de Cinq Sous",
+          "distanceKm": 30,
+          "elevationGain": 1800,
+          "date": "2027-09-26",
+          "gpx": null
+        },
+        {
+          "id": "trail-d-hostun-2027-12k",
+          "name": "La Sophie",
+          "distanceKm": 12,
+          "elevationGain": 650,
+          "date": "2027-09-26",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "boulieu-trail-2027",
+      "name": "Boulieu Trail",
+      "city": "Boulieu-lès-Annonay",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "country": "France",
+      "lat": 45.27,
+      "lng": 4.67,
+      "coordsApprox": true,
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-02",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://www.boulieutrail.fr/",
+      "source": "https://www.boulieutrail.fr/",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "boulieu-trail-2027-50k",
+          "name": "La Chira'vissante 50 km",
+          "distanceKm": 50,
+          "elevationGain": 2170,
+          "date": "2027-10-02",
+          "gpx": null
+        },
+        {
+          "id": "boulieu-trail-2027-30k",
+          "name": "La Cécilienne 30 km",
+          "distanceKm": 30,
+          "elevationGain": 1150,
+          "date": "2027-10-02",
+          "gpx": null
+        },
+        {
+          "id": "boulieu-trail-2027-18k",
+          "name": "La Croix Chirol 18 km",
+          "distanceKm": 18,
+          "elevationGain": 660,
+          "date": "2027-10-02",
+          "gpx": null
+        },
+        {
+          "id": "boulieu-trail-2027-9k",
+          "name": "La Madone 9 km",
+          "distanceKm": 9,
+          "elevationGain": 320,
+          "date": "2027-10-02",
+          "gpx": null
+        },
+        {
+          "id": "boulieu-trail-2027-9k-nocturne",
+          "name": "La Madone nocturne 9 km",
+          "distanceKm": 9,
+          "elevationGain": 320,
+          "date": "2027-10-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulee-nature-de-crossey-2027",
+      "name": "La Foulée Nature de Crossey",
+      "city": "Saint-Étienne-de-Crossey",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.38,
+      "lng": 5.643,
+      "coordsApprox": true,
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-03",
+      "status": "confirmé",
+      "website": "https://www.facebook.com/fouleedecrossey",
+      "source": "https://www.athle.fr/competitions/la-foulee-nature-de-crossey-41eme-edition/352737",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "foulee-nature-de-crossey-2027-9k",
+          "name": "Trail 9 km",
+          "distanceKm": 9,
+          "elevationGain": 200,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "foulee-nature-de-crossey-2027-14k",
+          "name": "Trail 14 km",
+          "distanceKm": 14,
+          "elevationGain": 450,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "foulee-nature-de-crossey-2027-20k",
+          "name": "Trail 20 km",
+          "distanceKm": 20,
+          "elevationGain": 900,
+          "date": "2027-10-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-beaumontoise-2027",
+      "name": "La Beaumontoise",
+      "city": "Beaumont-lès-Valence",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "country": "France",
+      "lat": 44.8648,
+      "lng": 4.9405,
+      "coordsApprox": false,
+      "startDate": "2027-10-09",
+      "endDate": "2027-10-09",
+      "status": "confirmé",
+      "website": "https://www.labeaumontoise.fr/",
+      "source": "https://www.labeaumontoise.fr/parcours.html",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "la-beaumontoise-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-10-09",
+          "gpx": "data/gpx/la-beaumontoise-2027-21k.gpx",
+          "gpxSource": "https://www.labeaumontoise.fr/gpx/2027/LB2027_21km.gpx"
+        },
+        {
+          "id": "la-beaumontoise-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-10-09",
+          "gpx": "data/gpx/la-beaumontoise-2027-14k.gpx",
+          "gpxSource": "https://www.labeaumontoise.fr/gpx/2027/LB2027_14km.gpx"
+        },
+        {
+          "id": "la-beaumontoise-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-10-09",
+          "gpx": "data/gpx/la-beaumontoise-2027-7k.gpx",
+          "gpxSource": "https://www.labeaumontoise.fr/gpx/2027/LB2027_7km.gpx"
+        }
+      ]
+    },
+    {
+      "id": "run-cugnot-2027",
+      "name": "Run'Cugnot",
+      "city": "La Bâtie-Divisin",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "country": "France",
+      "lat": 45.52,
+      "lng": 5.6,
+      "coordsApprox": true,
+      "startDate": "2027-10-10",
+      "endDate": "2027-10-10",
+      "status": "confirmé",
+      "website": "https://www.runcugnot.fr",
+      "source": "https://www.athle.fr/competitions/run-cugnot-10eme-edition/355984",
+      "lastVerified": "2026-12-16",
+      "races": [
+        {
+          "id": "run-cugnot-2027-30k",
+          "name": "Trail court 30 km",
+          "distanceKm": 30,
+          "elevationGain": 500,
+          "date": "2027-10-10",
+          "gpx": null
+        },
+        {
+          "id": "run-cugnot-2027-20k",
+          "name": "Trail découverte 20 km",
+          "distanceKm": 20,
+          "elevationGain": 450,
+          "date": "2027-10-10",
+          "gpx": null
+        },
+        {
+          "id": "run-cugnot-2027-10k",
+          "name": "Course 10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-10-10",
           "gpx": null
         }
       ]
