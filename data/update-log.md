@@ -2,6 +2,29 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-17 — France – Rhône, Loire, Ain et Massif central auvergnat (zone 2)
+
+- Passage du jeudi (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 01, 03, 15, 42, 43, 63, 69), 259 fiches, et listes du calendrier FFA par département. Vérification sur les sites officiels, les pages d'inscription ou de chronométrage officielles (logicourse, chronopuces, altichrono) ou les fiches du calendrier FFA. Environ 145 pages consultées sur un plafond de 150.
+- **Ajouts : 58 événements**, 193 parcours (Rhône 19, Ain 12, Loire 8, Haute-Loire 7, Puy-de-Dôme 6, Cantal 4, Allier 2). **Mises à jour : 1** (champ `department` ajouté à Lyon Urban Trail, revérifié le 14/12). **Annulations : 0.**
+- **GPX récupérés : 0** : aucun lien .gpx direct publié sur les pages officielles consultées. Coordonnées toutes approximatives (commune de départ).
+- Statut « annoncé » : Trail des Lions Nocturne (page des parcours non datée).
+- Sites inaccessibles : beaujolaisvillagestrail.com (503), grandtrailstevenson.com et grandstrailsdauvergne.fr (domaines introuvables), trails-espritvolcans.fr (403), bases.athle.fr (503 ; les fiches athle.fr/competitions passent avec curl), sportips (page PILA27 en JavaScript).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Pas de date 2027 sur le site officiel : SaintéLyon (seules les préinscriptions 2027 sont ouvertes ; la FFA annonce le 03/12/2027), UTPMA / Grand Trail du Lioran, Trails du Sancy Mont-Dore (été), Trail du Haut Pilat, Grands Trails Esprit Volcans.
+  - Pas de site officiel trouvé : Nuit Blanche du Pilat, Ruée du Viaduc, Grand Trail Stevenson, Sancy Trail by Aupa, Trail des Côtes Matras, Trail Hivernal du Haut Cantal, Trail de l'Améthyste, Finishers Ultra Trail.
+  - Ultra Beaujolais Villages Trail (24/09/2027 à la FFA, site en 503, pas de distances). Grands Trails d'Auvergne (FFA : 08/10/2027, libellé « 2026 », sans épreuves).
+  - Exclus : Trail de France (défi GPS sans parcours fixe), Montée du Grand Colombier (route), USOL Trail Challenge et les backyards (formats en durée), Montée de Chambles (terrain non précisé).
+  - Datés au calendrier FFA ou chez un chronométreur mais non consultés faute de budget (environ 90) : par exemple Girl On Trail, Mont d'Or Trail, Goat Trail, Trail du Mont Brouilly, Les 9 Clochers, Trail de Pérouges, Veyziatrail, Ronde des Grangeons, Trail de la Côtière, Le Puy Urban Trail, Trail du Mézenc, Trail des Sucs, Trail de la Côte Roannaise, Kiné Trail du Pilat, 1231 Caldera Trail, Baquelliarde Ultra Cantal, Trail de Tazenat, Infinity Trail Volcanique, La Romagnatoise…
+- **À vérifier à la main :**
+  - Erreurs d'unités dans les fiches FFA (mètres déclarés pour des km) : Trail du Sanglier (D+ « 18 000 m », mis à null), Trail d'Avenas, Gi J'y Monte (30 km). Distances FFA retenues quand le nom diffère : Milotrail, UTGC (74/49/20 km), Tiger Balm Ultra 01 (67 km), Trace des Maquisards (43 et 18 km), Trail hivernal de Saint-Étienne-de-Maurs (27 et 14 km).
+  - Trail du Saint-Jacques by UTMB : « Les Chibottes - 20K » annoncé à 28 km ; départs 2027 (Le Puy, Saugues, Solignac ?) non confirmés.
+  - Pilatrail et Volvic Volcanic Experience : date 2027 publiée, mais distances peut-être encore celles de 2026 (VVX : cartes et URL divergent, 114/111 km, 17/15 km). Pilatrail : jour de départ du 92 km à préciser.
+  - Trail des Cabornis : 23 ou 25 km pour Le Canut. Défi Vellave : D+ du Monistrail 250 ou 350 m. Trail Beauzacois : 11 ou 12 km.
+  - Hivernal Trail du Crozet : 40 à 50 % de route. Trail des Pierres Dorées : FFA au 24/10/2027, u-Trail au 27/06 (deux épreuves différentes ?).
+  - Communes de départ : Trail du Haut-Forez (Montarcher), Trail des 6 Burons (Riom-ès-Montagnes), Odyssée Beaujolaise et UTGC (arrivées retenues, Fleurie et Culoz).
+  - Trail de Mozac (19/12/2026) : l'organisateur publie un téléchargement des tracés 2026, qui n'est pas un lien .gpx direct, donc pas récupéré.
+
 ## 2026-12-16 — France – Isère, Drôme et Ardèche (zone 1)
 
 - Passage du mercredi (phase d'amorçage) : passage France seulement.
