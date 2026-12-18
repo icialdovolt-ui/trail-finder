@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "id": "trail-de-mozac-2026",
@@ -618,6 +618,49 @@
       ]
     },
     {
+      "id": "cannes-urban-trail-2027",
+      "name": "Cannes Urban Trail",
+      "city": "Cannes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 43.5513,
+      "lng": 7.0128,
+      "coordsApprox": true,
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "status": "confirmé",
+      "website": "https://www.cannesurbantrail.fr/",
+      "source": "https://www.cannesurbantrail.fr/l-%C3%A9v%C3%A9nement/les-parcours/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "cannes-urban-trail-2027-27k",
+          "name": "Le Grand Cannois 27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "cannes-urban-trail-2027-16k",
+          "name": "Cannes Urban Trail 16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "cannes-urban-trail-2027-9k",
+          "name": "Le Petit Cannois 9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-neiges-saint-regis-2027",
       "name": "Trail des Neiges",
       "city": "Saint-Régis-du-Coin",
@@ -913,6 +956,49 @@
           "name": "L'Hivernal 28 km",
           "distanceKm": 28,
           "elevationGain": 850,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-d-eze-2027",
+      "name": "Trail d'Èze",
+      "city": "Èze",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 43.728,
+      "lng": 7.3617,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.riviera-trail-challenge.com/fr/trails/trail-deze",
+      "source": "https://www.riviera-trail-challenge.com/fr/trails/trail-deze/les-courses",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "trail-d-eze-2027-30k",
+          "name": "30K The Race",
+          "distanceKm": 30,
+          "elevationGain": 1500,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-d-eze-2027-19k",
+          "name": "19K Les 3 Corniches",
+          "distanceKm": 19,
+          "elevationGain": 1100,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-d-eze-2027-11k",
+          "name": "11K Lou Camin",
+          "distanceKm": 11,
+          "elevationGain": 600,
           "date": "2027-02-07",
           "gpx": null
         }
@@ -1261,6 +1347,57 @@
           "name": "La Vergone",
           "distanceKm": 9,
           "elevationGain": 330,
+          "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-peille-2027",
+      "name": "Trail de Peille",
+      "city": "Peille",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 43.8028,
+      "lng": 7.4028,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "status": "confirmé",
+      "website": "https://www.riviera-trail-challenge.com/fr/trails/trail-de-peille",
+      "source": "https://www.riviera-trail-challenge.com/fr/trails/trail-de-peille/les-courses",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "trail-de-peille-2027-46k",
+          "name": "46K Le Braus",
+          "distanceKm": 46,
+          "elevationGain": 2000,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-peille-2027-32k",
+          "name": "32K Mont Ours",
+          "distanceKm": 32,
+          "elevationGain": 1650,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-peille-2027-22k",
+          "name": "22K Les Ligures",
+          "distanceKm": 22,
+          "elevationGain": 1200,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-peille-2027-11k",
+          "name": "11K Cime du Baudon",
+          "distanceKm": 11,
+          "elevationGain": 600,
           "date": "2027-03-06",
           "gpx": null
         }
@@ -1879,6 +2016,49 @@
           "name": "21 km",
           "distanceKm": 21,
           "elevationGain": 832,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-bas-verdon-2027",
+      "name": "Trail du Bas Verdon",
+      "city": "Gréoux-les-Bains",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-de-Haute-Provence",
+      "country": "France",
+      "lat": 43.758,
+      "lng": 5.883,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://traildubasverdon.fr",
+      "source": "https://traildubasverdon.fr",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "trail-du-bas-verdon-2027-40k",
+          "name": "Maratrail du Lac",
+          "distanceKm": 40.5,
+          "elevationGain": 1476,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bas-verdon-2027-20k",
+          "name": "Trail des Crêtes",
+          "distanceKm": 20.4,
+          "elevationGain": 845,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bas-verdon-2027-10k",
+          "name": "Trail des Œufs",
+          "distanceKm": 10.1,
+          "elevationGain": 427,
           "date": "2027-03-14",
           "gpx": null
         }
@@ -2533,6 +2713,57 @@
       ]
     },
     {
+      "id": "trail-des-balcons-d-azur-2027",
+      "name": "XTERRA Trail des Balcons d'Azur",
+      "city": "Mandelieu-la-Napoule",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 43.5464,
+      "lng": 6.9381,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://xterraplanet.com/event/xterra-trails-des-balcons-dazur",
+      "source": "https://xterraplanet.com/event/xterra-trails-des-balcons-dazur",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "trail-des-balcons-d-azur-2027-68k",
+          "name": "68K Ultra TBA",
+          "distanceKm": 68,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-balcons-d-azur-2027-47k",
+          "name": "47K TBA",
+          "distanceKm": 47,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-balcons-d-azur-2027-23k",
+          "name": "23K P'tit TBA",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-balcons-d-azur-2027-14k",
+          "name": "14K Capitou TBA",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-drome-en-baronnies-2027",
       "name": "Trail Drôme en Baronnies",
       "city": "Buis-les-Baronnies",
@@ -2578,6 +2809,49 @@
           "name": "Au milieu des oliviers",
           "distanceKm": 10,
           "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "val-durance-trail-2027",
+      "name": "Val Durance Trail",
+      "city": "Peyruis",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-de-Haute-Provence",
+      "country": "France",
+      "lat": 44.029,
+      "lng": 5.94,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.val-durance-trail.fr/",
+      "source": "https://www.val-durance-trail.fr/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "val-durance-trail-2027-42k",
+          "name": "Les Balcons de la Durance",
+          "distanceKm": 42,
+          "elevationGain": 2000,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "val-durance-trail-2027-22k",
+          "name": "Tourdeaux",
+          "distanceKm": 22,
+          "elevationGain": 1000,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "val-durance-trail-2027-10k",
+          "name": "Pierre Plantée",
+          "distanceKm": 10,
+          "elevationGain": 400,
           "date": "2027-04-11",
           "gpx": null
         }
@@ -3110,6 +3384,49 @@
       ]
     },
     {
+      "id": "tour-du-vernet-2027",
+      "name": "Le Tour du Vernet",
+      "city": "Le Vernet",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-de-Haute-Provence",
+      "country": "France",
+      "lat": 44.281,
+      "lng": 6.391,
+      "coordsApprox": true,
+      "startDate": "2027-05-07",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://trailsbytpe.fr/le-tour-du-vernet/",
+      "source": "https://trailsbytpe.fr/le-tour-du-vernet/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "tour-du-vernet-2027-cross-12k",
+          "name": "Cross du Vernet 11,8 km",
+          "distanceKm": 11.8,
+          "elevationGain": 450,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "tour-du-vernet-2027-verticale",
+          "name": "Verticale du Vernet 2,6 km",
+          "distanceKm": 2.6,
+          "elevationGain": 750,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "tour-du-vernet-2027-trail-20k",
+          "name": "Trail du Vernet 20 km",
+          "distanceKm": 20,
+          "elevationGain": 1200,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ultra-trail-des-coursieres-2027",
       "name": "Ultra-Trail des Coursières",
       "city": "Saint-Martin-en-Haut",
@@ -3165,6 +3482,122 @@
           "elevationGain": 410,
           "date": "2027-05-08",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "col-race-2027",
+      "name": "Col'Race",
+      "city": "Valdeblore",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 44.0728,
+      "lng": 7.1914,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://www.colrace.fr/",
+      "source": "https://www.colrace.fr/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "col-race-2027-32k",
+          "name": "Col'Race 30 – 32 km",
+          "distanceKm": 32,
+          "elevationGain": 2000,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "col-race-2027-17k",
+          "name": "Col'Race Classic 17 km",
+          "distanceKm": 17,
+          "elevationGain": 1200,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "col-race-2027-9k",
+          "name": "Les 9 km du Pic",
+          "distanceKm": 9,
+          "elevationGain": 500,
+          "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "kv-saint-martin-vesubie-2027",
+      "name": "Kilomètre Vertical de Saint-Martin-Vésubie",
+      "city": "Saint-Martin-Vésubie",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 44.0689,
+      "lng": 7.2561,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "annoncé",
+      "website": "https://www.vesubietrailclub06.com/kv-de-saint-martin-v%C3%A9subie",
+      "source": "https://www.vesubietrailclub06.com/kv-de-saint-martin-v%C3%A9subie",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "kv-saint-martin-vesubie-2027-kv",
+          "name": "KV 4,86 km",
+          "distanceKm": 4.86,
+          "elevationGain": 1170,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "marathon-vesubie-2027",
+      "name": "Marathon de la Vésubie",
+      "city": "Roquebillière",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 44.0127,
+      "lng": 7.3078,
+      "coordsApprox": false,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "status": "confirmé",
+      "website": "https://www.vesubietrailclub06.com/marathon-de-la-v%C3%A9subie",
+      "source": "https://www.vesubietrailclub06.com/marathon-de-la-v%C3%A9subie",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "marathon-vesubie-2027-42k",
+          "name": "Marathon 42 km",
+          "distanceKm": 42,
+          "elevationGain": 2700,
+          "date": "2027-05-15",
+          "gpx": "data/gpx/marathon-vesubie-2027-42k.gpx",
+          "gpxSource": "https://cdn.website-editor.net/s/be8c32af8da542978703b215c33bc4e4/files/uploaded/marathon-de-la-vesubie-2026-marathon-de-la-vesubie-42-km.gpx?Expires=1800077544&Signature=HbmVTmfp0KzEod7v6caPOlbaq8z7L7eC1Q5ZdeCUdSIrSNNAYgJySp2KsJ4lB9P5Pa7SjTerjd8wnnaE2Fk2-xMoM2IuejIS2XQWMgeA7bTU7slD3Fy4vGrYvQ7Kiw0iYuqya4128D9Sfs8hkCpkyEQbSuvyony1LMLg7472WJMeFFPSkgNCsKFSK2MkeNdZ2bucgTQSrAC4R9qo1Vc5~AVyt3W8Kk1HKbJojAxK~g-4p9qfGjWZ2ihL1AoHSbe4-jlGOXclA86cnD6FiK-Ksd~1dM76zMhDsagZN-xE1PRiNVeVkmlCdM6zxDNTH4Z~JFiDp0M5IJX5TyVS2lk5Aw__&Key-Pair-Id=K2NXBXLF010TJW"
+        },
+        {
+          "id": "marathon-vesubie-2027-25k",
+          "name": "Albé Race 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1600,
+          "date": "2027-05-15",
+          "gpx": "data/gpx/marathon-vesubie-2027-25k.gpx",
+          "gpxSource": "https://cdn.website-editor.net/s/be8c32af8da542978703b215c33bc4e4/files/uploaded/marathon-de-la-vesubie-2026-marathon-de-la-vesubie-25-km.gpx?Expires=1800077544&Signature=HUx-Dwpo4maUxqqHDasajoaLKThjp0T1QlB0xIZjShlH88DWCHT83YZcH22NzfsHjaF6Lo3xDxYVXadRzjL6tu563UfeRKi1DANL1~NV-cM3b8PfNfJPoGYzt8fEpuEg30Ca7pMJB1zv3-J4svYh219fdiQCtgPIxWc6hPLneJUC9sytEtoCkuULFPumX318A4ZWjWTjnU50uNjdnUare6HgLO7xIUBQHpRpq3s4dwKY9kLoGGNMDd0zPJ5mZXKT4hv7rToFggLWfjibl2IQiR9t~PX~i1k448um8HqJYMPb3Oqgf2VaSYciQ2gDitSwBBzIVkI9Nsft4RBVwQ-uTg__&Key-Pair-Id=K2NXBXLF010TJW"
+        },
+        {
+          "id": "marathon-vesubie-2027-13k",
+          "name": "Saumalongue Trail 13 km",
+          "distanceKm": 13,
+          "elevationGain": 750,
+          "date": "2027-05-15",
+          "gpx": "data/gpx/marathon-vesubie-2027-13k.gpx",
+          "gpxSource": "https://cdn.website-editor.net/s/be8c32af8da542978703b215c33bc4e4/files/uploaded/marathon-de-la-vesubie-2026-marathon-de-la-vesubie-13-km.gpx?Expires=1800077544&Signature=DkvLGGyAzKNNgTS8JY6uIOce~cennyYRIP4IjekKuAioFaLVO5LPFijFIdn2RQHE~6MmLI6Y6OlEjbFCA1F~ebfX-VfCqIghjjMMe5UIF2Ki3tmOXQDLfHLU1BW-kN3TcqLBeRoHHJY3K4G0LxrerOBGUEs4K90nxZJGCtgx7r00qHuMnadIJ4ZqKo3~gSjlc-3JZHx3PjAYk4wh8N7yTQfASONO0ME-w6q9mqNJ2fQO15CrpUVzWc-MysA54kg9Qs6unqDkx-Xj3uvIZ~SpmEm3dKNJOW8~Ws8zldjD0EmHP6KQGP99TuP~0nK8hfxADrlpyza6wMdgBIF2FIDNOw__&Key-Pair-Id=K2NXBXLF010TJW"
         }
       ]
     },
@@ -4743,6 +5176,73 @@
       ]
     },
     {
+      "id": "grand-raid-guillestrois-queyras-2027",
+      "name": "Grand Raid du Guillestrois et du Queyras",
+      "city": "Guillestre",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Hautes-Alpes",
+      "country": "France",
+      "lat": 44.66,
+      "lng": 6.649,
+      "coordsApprox": true,
+      "startDate": "2027-07-02",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://grandraidduguillestrois-queyras.com/",
+      "source": "https://grandraidduguillestrois-queyras.com/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "grand-raid-guillestrois-queyras-2027-170k",
+          "name": "L'Ultra Tour 170 km",
+          "distanceKm": 170,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-guillestrois-queyras-2027-105k",
+          "name": "La Grande Traversée 105 km",
+          "distanceKm": 105,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-guillestrois-queyras-2027-90k",
+          "name": "Le Trail des 6 Cols 90 km",
+          "distanceKm": 90,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-guillestrois-queyras-2027-65k",
+          "name": "Le Trail des Crêtes 65 km",
+          "distanceKm": 65,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-guillestrois-queyras-2027-48k",
+          "name": "Le Trail des Lacs 48 km",
+          "distanceKm": 48,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-guillestrois-queyras-2027-25k",
+          "name": "La Skyrace du Rif Bel 25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "tour-des-glaciers-de-la-vanoise-2027",
       "name": "Tour des Glaciers de la Vanoise",
       "city": "Pralognan-la-Vanoise",
@@ -4789,6 +5289,81 @@
           "distanceKm": 15,
           "elevationGain": 1100,
           "date": "2027-07-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ultra-trail-cote-dazur-mercantour-2027",
+      "name": "Ultra Trail Côte d'Azur Mercantour",
+      "city": "Saint-Martin-Vésubie",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 44.0689,
+      "lng": 7.2556,
+      "coordsApprox": true,
+      "startDate": "2027-07-02",
+      "endDate": "2027-07-04",
+      "status": "annoncé",
+      "website": "https://utcam06.com/",
+      "source": "https://utcam06.com/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "ultra-trail-cote-dazur-mercantour-2027-120k",
+          "name": "120 km",
+          "distanceKm": 122.13,
+          "elevationGain": 7257,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-cote-dazur-mercantour-2027-120k-relais",
+          "name": "120 km relais à 2",
+          "distanceKm": 120,
+          "elevationGain": 7257,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-cote-dazur-mercantour-2027-75k",
+          "name": "Skyultra 75 km",
+          "distanceKm": 75,
+          "elevationGain": 4800,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-cote-dazur-mercantour-2027-50k",
+          "name": "Skymarathon 50 km",
+          "distanceKm": 50,
+          "elevationGain": 4148,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-cote-dazur-mercantour-2027-30k",
+          "name": "Skyrace du Mercantour 30 km",
+          "distanceKm": 30,
+          "elevationGain": 2149,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-cote-dazur-mercantour-2027-20k",
+          "name": "La Maremontana 20 km",
+          "distanceKm": 20,
+          "elevationGain": 1240,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-cote-dazur-mercantour-2027-15k",
+          "name": "The Mysterious Race 15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": null,
           "gpx": null
         }
       ]
@@ -5438,6 +6013,54 @@
       ]
     },
     {
+      "id": "trail-des-melezes-du-mercantour-2027",
+      "name": "Trail des Mélèzes du Mercantour",
+      "city": "Colmars",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-de-Haute-Provence",
+      "country": "France",
+      "lat": 44.181,
+      "lng": 6.627,
+      "coordsApprox": true,
+      "startDate": "2027-07-17",
+      "endDate": "2027-07-18",
+      "status": "annoncé",
+      "website": "https://www.traildesmelezes.fr/",
+      "source": "https://www.traildesmelezes.fr/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "trail-des-melezes-du-mercantour-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-melezes-du-mercantour-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-melezes-du-mercantour-2027-10k-espiniers",
+          "name": "10 km Espiniers",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-melezes-du-mercantour-2027-10k-colletta",
+          "name": "10 km Colletta",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "gpx": null
+        }
+      ],
+      "distancesEdition": 2026
+    },
+    {
       "id": "ultra-tour-du-beaufortain-2027",
       "name": "Ultra Tour du Beaufortain",
       "city": "Queige",
@@ -5822,6 +6445,84 @@
       ]
     },
     {
+      "id": "valberg-trail-2027",
+      "name": "Valberg Trail",
+      "city": "Valberg",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 44.0947,
+      "lng": 6.9311,
+      "coordsApprox": true,
+      "startDate": "2027-09-18",
+      "endDate": "2027-09-19",
+      "status": "confirmé",
+      "website": "https://valbergtrail.fr/",
+      "source": "https://valbergtrail.fr/trail-dete/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "valberg-trail-2027-41k",
+          "name": "Portes du Mercantour 41 km",
+          "distanceKm": 41,
+          "elevationGain": 1900,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "valberg-trail-2027-21k",
+          "name": "Valberg Semi-Marathon 21 km",
+          "distanceKm": 21,
+          "elevationGain": 950,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "valberg-trail-2027-13k",
+          "name": "Valberg Express 13 km",
+          "distanceKm": 13,
+          "elevationGain": 530,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-alpes-maritimes-2027",
+      "name": "Trail des Alpes-Maritimes",
+      "city": "Sospel",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "country": "France",
+      "lat": 43.8778,
+      "lng": 7.4478,
+      "coordsApprox": true,
+      "startDate": "2027-09-19",
+      "endDate": "2027-09-19",
+      "status": "annoncé",
+      "website": "https://www.trail06.com/",
+      "source": "https://www.trail06.com/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "trail-des-alpes-maritimes-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 1100,
+          "date": "2027-09-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-alpes-maritimes-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 450,
+          "date": "2027-09-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-petit-saint-bernard-2027",
       "name": "Trail du Petit Saint-Bernard",
       "city": "Séez",
@@ -6174,6 +6875,34 @@
       ]
     },
     {
+      "id": "kv-du-blayeul-2027",
+      "name": "Kilomètre Vertical du Blayeul",
+      "city": "Verdaches",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-de-Haute-Provence",
+      "country": "France",
+      "lat": 44.268,
+      "lng": 6.348,
+      "coordsApprox": true,
+      "startDate": "2027-10-09",
+      "endDate": "2027-10-09",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://trailsbytpe.fr/kv-du-blayeul/",
+      "source": "https://trailsbytpe.fr/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "kv-du-blayeul-2027-kv",
+          "name": "KV du Blayeul",
+          "distanceKm": 2.9,
+          "elevationGain": 1000,
+          "date": "2027-10-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-beaumontoise-2027",
       "name": "La Beaumontoise",
       "city": "Beaumont-lès-Valence",
@@ -6308,6 +7037,42 @@
           "name": "Course 10 km",
           "distanceKm": 10,
           "elevationGain": 200,
+          "date": "2027-10-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-digne-les-bains-2027",
+      "name": "Trail de Digne-les-Bains",
+      "city": "Digne-les-Bains",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-de-Haute-Provence",
+      "country": "France",
+      "lat": 44.093,
+      "lng": 6.236,
+      "coordsApprox": true,
+      "startDate": "2027-10-10",
+      "endDate": "2027-10-10",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://trailsbytpe.fr/le-trail-de-digne-les-bains/",
+      "source": "https://trailsbytpe.fr/",
+      "lastVerified": "2026-12-18",
+      "races": [
+        {
+          "id": "trail-de-digne-les-bains-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 1400,
+          "date": "2027-10-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-digne-les-bains-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 580,
           "date": "2027-10-10",
           "gpx": null
         }

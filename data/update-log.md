@@ -2,6 +2,28 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-18 — France – Alpes du Sud et Côte d'Azur (zone 3)
+
+- Passage du vendredi (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 04, 05 et 06), 117 candidats. Vérification sur les sites officiels ou les pages d'inscription officielles, environ 150 pages consultées (plafond atteint).
+- **Problème de conformité :** le robots.txt de www.athle.fr interdit `/competitions/` et `/bases/liste.aspx`. Les fiches du calendrier FFA ne doivent donc plus être consultées. Une quarantaine de pages FFA ont été lues en début de passage, avant que l'interdiction soit repérée ; aucune de leurs données n'a été conservée. Conséquence : une cinquantaine d'événements datés à la FFA ont été écartés et sont à revérifier sur leurs sites officiels. **Les passages précédents (zones 1 et 2 surtout) ont cité des fiches athle.fr comme source** : ces événements restent en base, mais la procédure (UPDATE_FRANCE.md, source n° 3) est à revoir.
+- **Ajouts : 17 événements**, 55 parcours (Alpes-Maritimes 10, Alpes-de-Haute-Provence 6, Hautes-Alpes 1). **Mises à jour : 0** (aucun événement de la zone en base). **Annulations : 0.**
+- **GPX récupérés : 3** (Marathon de la Vésubie 42 km : 40,9 km mesurés ; 25 km : 23,5 ; 13 km : 12,1). Les fichiers sont intitulés « édition 2026 » chez l'organisateur, et leurs URL signées expirent vers janvier 2027.
+- Statut « annoncé » : Trail des Mélèzes du Mercantour (distances tirées du menu du site, D+ non publiés), KV du Blayeul et Trail de Digne-les-Bains (distances 2026), KV de Saint-Martin-Vésubie (page du club organisateur du challenge, pas de l'organisateur de la course), UTCAM (barrières horaires encore aux jours 2026), Trail des Alpes-Maritimes à Sospel (parcours identiques à 2026, inscription njuko 2026).
+- Sites inaccessibles : thvtrail.fr (Cloudflare), trail-haute-provence.com (domaine injoignable ; site actuel mythp.fr), ultrachampsaur.com (page en JavaScript), montagnes-queyras.com/trail-des-etoiles-05 (404). Fichiers GPX 2027 du Val Durance Trail vides (« [object Blob] », envoi raté de l'organisateur).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Écartés car leurs données venaient seulement de la FFA. **04 :** Trail de l'Escalo (28/02), Trail Nature Luberon (02/05), Barlatrail (15/05), Trail de Beauvezer (13/06), THV Trail Hyèges Verdon (04/07), Trail de Dormillouse (08/08), Volx en Course (11/09), Trail de la Bonette (12/09), Trail des Collines de Giono (14/11), THP winter (19/11). **05 :** 26 événements, dont Dévol'Ice Trail, Trail Étoilé d'Orcières, Serre Chevalier Snow Trail, Snow Race de Montgenèvre, Snow Trail du Queyras, Foulée Caturige, Grand Trail des Écrins, Ultrachampsaur, Sky Race Montgenèvre, Vars Mountain Trail, Trail des Étoiles, Serre Che Trail, Grand Trail de Serre-Ponçon, Gapen'cimes. **06 :** Virada de Falicoun, Trail des Crêtes (Cipières), Trail des Merveilles, Urban Trail de Bar-sur-Loup, Trail des Limaces, RoureTrail, Trails de Cantaron, Trail de Gaudissart, Roq'4 Trail, Menton Sun Race, Trail des 3 Monts.
+  - Trail de Haute Provence summer (5 au 9 mai 2027) : date publiée sur mythp.fr, mais pas les distances de chaque format sur les pages consultées.
+  - Pas de date 2027 sur le site officiel : Trail de Tourrettes-sur-Loup, Isolienne Trail, Trail de Gorbio, TrailDuro (Entraunes, Nice) ; Trail de la Meije (date seulement chez l'office de tourisme).
+  - Pas de site officiel trouvé : Trail des Cathelières, Trail Per Cami, Trail Nocturne des Abeilles, Foulées Contoises, Verticale du Petit Manaïrou, Trail de Tende, Grasse Par Hameaux, Esclapa l'Oeil Trail, Trail de la Ratapignata.
+  - Non vérifiés faute de budget : la plupart des candidats « à confirmer » du 04 (Saintaubanaise, Perce-Roche, Trail des Grès, Teillon…), et pour le 06 BioTrail, Trail des Gorets, Millefonts, Duo Trail Isola 2000, Foulées de l'Estéron, Valbonnaise, Village Trail la Colle-sur-Loup, Urban Trails du Cannet et de Mandelieu, Epouvant Trail. Valberg Snow Trail (01/01/2027, annoncé sur valbergtrail.fr) non ajouté.
+- **À vérifier à la main :**
+  - Grand Raid du Guillestrois et du Queyras : D+ et jour de départ de chaque parcours non relevés.
+  - Cannes Urban Trail et XTERRA Trail des Balcons d'Azur : D+ non publiés ; Balcons d'Azur sourcé sur la page XTERRA (u-Trail citait aussi 45, 95 et 105 km).
+  - Trail d'Èze et Trail de Peille : la date 2027 est sur l'accueil du Riviera Trail Challenge, mais les pages des courses ne sont pas datées.
+  - UTCAM : seul le 120 km a une date (3 juillet) ; La Belle Épopée (82 km) écartée, nature incertaine.
+  - Coordonnées approximatives (commune de départ), sauf le Marathon de la Vésubie (départ tiré du GPX).
+
 ## 2026-12-17 — France – Rhône, Loire, Ain et Massif central auvergnat (zone 2)
 
 - Passage du jeudi (phase d'amorçage) : passage France seulement.
