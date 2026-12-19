@@ -2,6 +2,30 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-19 — France – Provence (zone 4)
+
+- Passage du samedi (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 83, 13, 84 ; crawl-delay de 3 s respecté) et recherches web. Vérification sur les sites officiels ou les pages d'inscription et de chronométrage officielles (kms.fr, jf-chronotrail.fr). Environ 143 pages consultées sur un plafond de 150. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 52 événements**, 158 parcours (Bouches-du-Rhône 20, Var 17, Vaucluse 15). **Mises à jour : 0** (aucun événement de la zone en base). **Annulations : 0.**
+- **GPX récupérés : 15.** Var Verdon Trail Canyon : 40 km (40,4 mesurés), 24 km (23,0), 17 km (18,3), 8 km (8,9) ; fichiers déposés en 2025, peut-être d'une édition antérieure. Trail de la Sainte Baume : 54 km (53,9), 26,5 km (26,5), 17 km (16,8), SkyBaume 15 km (14,9). Grand Raid Ventoux : 125 km (124,6), 87 km (86,1), 51 km (51,0), 26 km (26,0) ; fichiers nommés « 2026 » mais conformes aux distances 2027. Luberun : 30 km (29,8), 15 km (15,6), 10 km (8,9).
+- Statut « annoncé » : Duo Trail Sainte Baume et Trail Original de Porquerolles (distances 2026), Foulées Pélissannaises (année des parcours non précisée), La Farigoulette (année absente de la page), Trail de Saint-Didier et Foulée Caumontoise (date 2027 seulement sur la liste du chronométreur JF-Chronotrail).
+- Sources = page d'inscription kms.fr faute de site organisateur trouvé : 17 événements (7 dans le Var, 10 dans les Bouches-du-Rhône).
+- Sites inaccessibles : courirafuveau.fr (500), trail-marseille-aix.fr (injoignable), traildescostes.fr (403/503), trail-tour-du-faucon.fr (injoignable), site de la mairie pour le Trail des Mange Lamberts (accès refusé sans JavaScript). Pages sportips, sportsnconnect et njuko illisibles sans navigateur.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 sur sportips, mais ni site officiel ni distances lisibles : Fire Trail du Muy (21/03), Trail des Anges (11/04), Cotignac Trail Challenge (30/05), Duo Trail La Môle (04/09), La Thoronéenne (26/09), La Fuvelaine (03/01). Trail Urbain d'Orange (njuko illisible). Marseille-Aix (28/02, date seulement chez les agrégateurs).
+  - Pas de date 2027 officielle : **83** Trail des Amoureux du Coudon, Natura Trail du Pays de Fayence, Trail de Ramatuelle, Trail de l'Escarelle, Trail de Bormes, Roc d'Azur Trail, Salomon Bandol Classic, Course Nature des 3 Forts, Les Saint-Cyriennes. **13** Trail de la Font de Mai, Trilogie d'Auriol, Alpin Trail de Pichauris, Martigues-Carro, Trail du Ruban Vert, Full Moon Trail, Trail des 6 Collines. **84** Trail des Monts de Vaucluse, La Tou'Run, UTMV, Course des Falaises, Les Jas du Ventoux.
+  - Pas de site officiel trouvé : Gonfa'Trail, Trail des Fous Romains, Trail de Venasque, Course du Pays d'Apt, Trail des Terrasses du Ventoux, Trail du Tambour, Trail de l'Espoir (Monieux), Ride & Trail in Ocre.
+  - Non vérifiés faute de budget : L'Ayguadoise, Défi Calendal, Trail des Trois Secs, Roquefortrail, Falaises de Rognac, Draille de Fos, Ronde de Robion, Trail du Ruban Doré, Trail Vitis & Castellum, Run Lebeaucet, La Barule, Les Traillades, La Rustrelienne, Course Nature Val Joanis, etc.
+  - Exclus : Panoramique de Carnoux (classée « course à pied »), Montée du Faron (route), Xrace Adventure (multisport), formats en durée (La Douze, Fréjus Backyard, Backyard des Fadas, 24 h de Peynier).
+- **À vérifier à la main :**
+  - Dates officielles différentes de u-Trail (officielles retenues) : Lucioles 24/04, Trails de Nans 23/05, Foulée Croisienne 21/02, Traversée Vinsoise 23/05.
+  - Trail des Maures : distances tirées des intitulés et des URL des formats ; Week-end Bloc 72 km incohérent sur l'accueil.
+  - Trail du Ventoux : Sprint 11 ou 13 km (11 retenu) ; jour de chaque parcours non publié sauf l'Ultra.
+  - Traversée des Dentelles : une page affiche « 6 juin 2026 » (coquille probable), date 2027-06-06 retenue.
+  - Trail de Mimet : Elite 45 ou 47 km (45 retenu). Grand Raid de Camargue : le 100 km part d'Aigues-Mortes (Gard), pas de D+ chiffré. Grappes Provençales : semi nature en partie sur route.
+  - Western Azuréenne : départs dans plusieurs communes, événement placé à Grimaud.
+  - D+ manquants sur une vingtaine d'événements ; coordonnées approximatives (commune) sauf pour les événements avec GPX.
+
 ## 2026-12-18 — France – Alpes du Sud et Côte d'Azur (zone 3)
 
 - Passage du vendredi (phase d'amorçage) : passage France seulement.

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "events": [
     {
       "id": "trail-de-mozac-2026",
@@ -118,6 +118,49 @@
           "distanceKm": 7.31,
           "elevationGain": 221,
           "date": "2027-01-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "boucle-gardannaise-2027",
+      "name": "La Boucle Gardannaise",
+      "city": "Gardanne",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.4547,
+      "lng": 5.4692,
+      "coordsApprox": true,
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/5186",
+      "source": "https://www.kms.fr/v5/public/courses/5186",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "boucle-gardannaise-2027-24k",
+          "name": "Trail des Gueules Noires 24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "boucle-gardannaise-2027-12k",
+          "name": "La Boucle Gardannaise 12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "boucle-gardannaise-2027-7k",
+          "name": "La Bouclette 7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-01-10",
           "gpx": null
         }
       ]
@@ -583,6 +626,41 @@
       ]
     },
     {
+      "id": "ocres-et-limons-2027",
+      "name": "Trail Ocres et Limons",
+      "city": "Mormoiron",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 44.0683,
+      "lng": 5.1833,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://jf-chronotrail.fr/jf_chrono_pages/page_mormoiron.php",
+      "source": "https://jf-chronotrail.fr/jf_chrono_pages/page_mormoiron.php",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "ocres-et-limons-2027-25k",
+          "name": "Trail Long 25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "ocres-et-limons-2027-13k",
+          "name": "Trail Court 13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-blanc-du-corbier-2027",
       "name": "Trail Blanc du Corbier",
       "city": "Villarembert",
@@ -696,6 +774,49 @@
       ]
     },
     {
+      "id": "traversee-des-pignes-2027",
+      "name": "Traversée des Pignes",
+      "city": "Pignans",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.3003,
+      "lng": 6.2267,
+      "coordsApprox": true,
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/course/5187",
+      "source": "https://www.kms.fr/v5/public/course/5187",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "traversee-des-pignes-2027-16k",
+          "name": "Urbain trail 16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "traversee-des-pignes-2027-10k",
+          "name": "Urbain trail 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "traversee-des-pignes-2027-5-5k",
+          "name": "Urbain trail 5,5 km",
+          "distanceKm": 5.5,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-blanc-de-la-rosiere-2027",
       "name": "Trail Blanc de La Rosière",
       "city": "Montvalezan",
@@ -731,6 +852,65 @@
       ]
     },
     {
+      "id": "trail-de-fontaine-de-vaucluse-2027",
+      "name": "Trail de Fontaine de Vaucluse",
+      "city": "Fontaine-de-Vaucluse",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 43.9222,
+      "lng": 5.1283,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.luberonterrederaid.fr/trail-de-fontaine-de-vaucluse",
+      "source": "https://www.luberonterrederaid.fr/trail-de-fontaine-de-vaucluse",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-de-fontaine-de-vaucluse-2027-kv",
+          "name": "1/2 KV de Fontaine (2,2 km)",
+          "distanceKm": 2.2,
+          "elevationGain": 500,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-fontaine-de-vaucluse-2027-43k",
+          "name": "Format aventure 43 km",
+          "distanceKm": 43,
+          "elevationGain": 2000,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-fontaine-de-vaucluse-2027-25k",
+          "name": "Format long 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1100,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-fontaine-de-vaucluse-2027-14k",
+          "name": "Format moyen 14 km",
+          "distanceKm": 14,
+          "elevationGain": 700,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-fontaine-de-vaucluse-2027-7k",
+          "name": "Format court 7 km",
+          "distanceKm": 7,
+          "elevationGain": 360,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "dragonale-givree-2027",
       "name": "La Dragonale Givrée",
       "city": "Praz-sur-Arly",
@@ -760,6 +940,57 @@
           "name": "Petit parcours",
           "distanceKm": 8,
           "elevationGain": 330,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-galinette-2027",
+      "name": "Trail de la Galinette",
+      "city": "Cadolive",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.3967,
+      "lng": 5.545,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.traildelagalinette.com/",
+      "source": "https://www.traildelagalinette.com/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-de-la-galinette-2027-50k",
+          "name": "Les Drailles de la Galinette 50 km",
+          "distanceKm": 50,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-galinette-2027-30k",
+          "name": "La Brèche du Mont Julien 30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-galinette-2027-24k",
+          "name": "La Dualinette 24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-galinette-2027-12k",
+          "name": "La Petite Galinette 12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
           "date": "2027-01-31",
           "gpx": null
         }
@@ -870,6 +1101,49 @@
           "name": "7 km",
           "distanceKm": 7,
           "elevationGain": 120,
+          "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-or-vert-2027",
+      "name": "Trail de l'Or Vert",
+      "city": "Mouriès",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.6897,
+      "lng": 4.8714,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/5252",
+      "source": "https://www.kms.fr/v5/public/courses/5252",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-de-l-or-vert-2027-28k",
+          "name": "Trail de l'Or Vert 28 km",
+          "distanceKm": 28,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-or-vert-2027-18k",
+          "name": "Trail de l'Or Vert 18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-or-vert-2027-11k",
+          "name": "Trail de l'Or Vert 11 km (samedi soir)",
+          "distanceKm": 11,
+          "elevationGain": null,
           "date": "2027-02-06",
           "gpx": null
         }
@@ -999,6 +1273,49 @@
           "name": "11K Lou Camin",
           "distanceKm": 11,
           "elevationGain": 600,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-calanques-2027",
+      "name": "Trail des Calanques",
+      "city": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.2965,
+      "lng": 5.3698,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://traildescalanques.fr/",
+      "source": "https://traildescalanques.fr/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-des-calanques-2027-50k",
+          "name": "En Vau 50 km",
+          "distanceKm": 50,
+          "elevationGain": 3000,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-calanques-2027-34k",
+          "name": "Sugiton 34 km",
+          "distanceKm": 34,
+          "elevationGain": 2000,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-calanques-2027-20k",
+          "name": "Marseilleveyre 20 km",
+          "distanceKm": 20,
+          "elevationGain": 1000,
           "date": "2027-02-07",
           "gpx": null
         }
@@ -1226,6 +1543,41 @@
       ]
     },
     {
+      "id": "foulee-croisienne-2027",
+      "name": "La Foulée Croisienne",
+      "city": "La Croix-Valmer",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.2075,
+      "lng": 6.5683,
+      "coordsApprox": true,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/course/5083",
+      "source": "https://www.kms.fr/v5/public/course/5083",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "foulee-croisienne-2027-21k",
+          "name": "Les 3 crêtes 21 km",
+          "distanceKm": 21,
+          "elevationGain": 800,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "foulee-croisienne-2027-12k",
+          "name": "Trail 12 km",
+          "distanceKm": 12,
+          "elevationGain": 350,
+          "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "transgrancanaria-2027",
       "name": "The North Face Transgrancanaria",
       "city": "Las Palmas de Gran Canaria",
@@ -1263,6 +1615,49 @@
           "distanceKm": 21,
           "elevationGain": 613,
           "date": "2027-02-23"
+        }
+      ]
+    },
+    {
+      "id": "trail-alpilles-glanum-2027",
+      "name": "Trail Alpilles Glanum",
+      "city": "Saint-Rémy-de-Provence",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.789,
+      "lng": 4.8317,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://www.acstremy.fr/",
+      "source": "https://www.kms.fr/v5/public/courses/2598",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-alpilles-glanum-2027-35k",
+          "name": "Trail Alpilles MelTonic 35 km",
+          "distanceKm": 35,
+          "elevationGain": 1300,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-alpilles-glanum-2027-16k",
+          "name": "Trail du Lac 16 km",
+          "distanceKm": 16,
+          "elevationGain": 580,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-alpilles-glanum-2027-10k",
+          "name": "Alpillette course 10 km",
+          "distanceKm": 10,
+          "elevationGain": 280,
+          "date": "2027-02-28",
+          "gpx": null
         }
       ]
     },
@@ -1349,6 +1744,69 @@
           "elevationGain": 330,
           "date": "2027-03-06",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-sainte-baume-2027",
+      "name": "Trail de la Sainte Baume",
+      "city": "Cuges-les-Pins",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.27916,
+      "lng": 5.703,
+      "coordsApprox": false,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.traildelasaintebaume.fr/",
+      "source": "https://www.traildelasaintebaume.fr/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-de-la-sainte-baume-2027-97k",
+          "name": "Ultra Baume 97 km",
+          "distanceKm": 97,
+          "elevationGain": 5200,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-sainte-baume-2027-54k",
+          "name": "Grande Baume 54 km",
+          "distanceKm": 54,
+          "elevationGain": 3100,
+          "date": "2027-03-07",
+          "gpx": "data/gpx/trail-de-la-sainte-baume-2027-54k.gpx",
+          "gpxSource": "https://www.traildelasaintebaume.fr/files/gpx/2027/TSB%202027%20-%20Grande%20Baume.gpx"
+        },
+        {
+          "id": "trail-de-la-sainte-baume-2027-26k",
+          "name": "Boucle Cugeoise 26,5 km",
+          "distanceKm": 26.5,
+          "elevationGain": 1700,
+          "date": "2027-03-07",
+          "gpx": "data/gpx/trail-de-la-sainte-baume-2027-26k.gpx",
+          "gpxSource": "https://www.traildelasaintebaume.fr/files/gpx/2027/TSB%202027%20-%20Boucle%20Cugeoise.gpx"
+        },
+        {
+          "id": "trail-de-la-sainte-baume-2027-17k",
+          "name": "Manon des Sources 17 km",
+          "distanceKm": 17,
+          "elevationGain": 700,
+          "date": "2027-03-07",
+          "gpx": "data/gpx/trail-de-la-sainte-baume-2027-17k.gpx",
+          "gpxSource": "https://www.traildelasaintebaume.fr/files/gpx/2027/TSB%202027%20-%20Manon%20des%20Sources.gpx"
+        },
+        {
+          "id": "trail-de-la-sainte-baume-2027-skybaume-15k",
+          "name": "SkyBaume 15 km",
+          "distanceKm": 15,
+          "elevationGain": 930,
+          "date": "2027-03-06",
+          "gpx": "data/gpx/trail-de-la-sainte-baume-2027-skybaume-15k.gpx",
+          "gpxSource": "https://www.traildelasaintebaume.fr/files/gpx/2027/TSB%202027%20-%20SkyBaume.gpx"
         }
       ]
     },
@@ -1748,6 +2206,49 @@
       ]
     },
     {
+      "id": "trail-man-bras-2027",
+      "name": "Trail Man",
+      "city": "Bras",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.4706,
+      "lng": 5.9536,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/course/5425",
+      "source": "https://www.kms.fr/v5/public/course/5425",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-man-bras-2027-22k",
+          "name": "Trail Man 22 km",
+          "distanceKm": 22,
+          "elevationGain": 1100,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-man-bras-2027-14k",
+          "name": "Trail Man 14 km",
+          "distanceKm": 14,
+          "elevationGain": 710,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-man-bras-2027-7k",
+          "name": "Trail Man 7 km",
+          "distanceKm": 7,
+          "elevationGain": 360,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "sacre-trail-des-collines-2027",
       "name": "Sacré Trail des Collines",
       "city": "Tullins",
@@ -1879,6 +2380,41 @@
           "name": "Défi Vellave 30 km",
           "distanceKm": 30,
           "elevationGain": 840,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "gambade-du-loubatas-2027",
+      "name": "La Gambade du Loubatas",
+      "city": "Peyrolles-en-Provence",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.6458,
+      "lng": 5.5847,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/2963",
+      "source": "https://www.kms.fr/v5/public/courses/2963",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "gambade-du-loubatas-2027-20k",
+          "name": "Trail du Loubatas 20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "gambade-du-loubatas-2027-10k",
+          "name": "Gambade du Loubatas 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
         }
@@ -2100,6 +2636,108 @@
       ]
     },
     {
+      "id": "trail-du-ventoux-2027",
+      "name": "Trail du Ventoux",
+      "city": "Bédoin",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 44.1247,
+      "lng": 5.1797,
+      "coordsApprox": true,
+      "startDate": "2027-03-19",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://trailduventoux.fr/",
+      "source": "https://www.trailduventoux.fr/les-courses/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-du-ventoux-2027-105k",
+          "name": "L'Ultra Tour du Ventoux 105 km",
+          "distanceKm": 105,
+          "elevationGain": 5000,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-ventoux-2027-70k",
+          "name": "L'Intégrale des Crêtes 70 km",
+          "distanceKm": 70,
+          "elevationGain": 3400,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-ventoux-2027-64k",
+          "name": "Évasion Baronnies-Ventoux 64 km",
+          "distanceKm": 64,
+          "elevationGain": 3450,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-ventoux-2027-48k",
+          "name": "L'Origine 48 km",
+          "distanceKm": 48,
+          "elevationGain": 2400,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-ventoux-2027-29k",
+          "name": "Balcons du Ventoux 29 km",
+          "distanceKm": 29,
+          "elevationGain": 1350,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-ventoux-2027-11k",
+          "name": "AOC Ventoux Sprint 11 km",
+          "distanceKm": 11,
+          "elevationGain": 250,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "nocturne-d-allauch-2027",
+      "name": "La Nocturne d'Allauch",
+      "city": "Allauch",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.3369,
+      "lng": 5.4822,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/5423",
+      "source": "https://www.kms.fr/v5/public/courses/5423",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "nocturne-d-allauch-2027-10k",
+          "name": "Nocturne d'Allauch 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "nocturne-d-allauch-2027-5k",
+          "name": "Nocturne d'Allauch 5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ecotrail-paris-2027",
       "name": "Salomon EcoTrail Paris",
       "city": "Paris",
@@ -2167,6 +2805,49 @@
       ]
     },
     {
+      "id": "grand-trail-du-garlaban-2027",
+      "name": "Grand Trail du Garlaban",
+      "city": "Roquevaire",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.35,
+      "lng": 5.6044,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.grandtraildugarlaban.fr/",
+      "source": "https://www.grandtraildugarlaban.fr/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "grand-trail-du-garlaban-2027-41k",
+          "name": "41 km",
+          "distanceKm": 41,
+          "elevationGain": 2700,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-du-garlaban-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": 1700,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-du-garlaban-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 650,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ronde-des-chateaux-2027",
       "name": "La Ronde des Châteaux",
       "city": "Seyssuel",
@@ -2196,6 +2877,49 @@
           "name": "Course nature 17 km",
           "distanceKm": 17,
           "elevationGain": 480,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-cuers-2027",
+      "name": "Trail de Cuers",
+      "city": "Cuers",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.2378,
+      "lng": 6.0711,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.trailathlitudecuers.com/",
+      "source": "https://www.trailathlitudecuers.com/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-de-cuers-2027-42k",
+          "name": "Le Trail de Cuers 42 km",
+          "distanceKm": 42,
+          "elevationGain": 2150,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-cuers-2027-25k",
+          "name": "Trail des Massacans 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1150,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-cuers-2027-11k",
+          "name": "La Cuers Nature 11 km",
+          "distanceKm": 11,
+          "elevationGain": 350,
           "date": "2027-03-21",
           "gpx": null
         }
@@ -2240,6 +2964,49 @@
           "distanceKm": 24,
           "elevationGain": 1100,
           "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "runlagnes-2027",
+      "name": "RunLagnes",
+      "city": "Lagnes",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 43.8933,
+      "lng": 5.1136,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "status": "confirmé",
+      "website": "https://www.runlagnes.com/",
+      "source": "https://www.runlagnes.com/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "runlagnes-2027-24k",
+          "name": "Sky Lagnes 24 km",
+          "distanceKm": 24,
+          "elevationGain": 1350,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "runlagnes-2027-16k",
+          "name": "Rock Lagnes 16 km",
+          "distanceKm": 16,
+          "elevationGain": 850,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "runlagnes-2027-9k",
+          "name": "Fun Lagnes 9 km",
+          "distanceKm": 9,
+          "elevationGain": 400,
+          "date": "2027-03-27",
           "gpx": null
         }
       ]
@@ -2451,6 +3218,65 @@
       ]
     },
     {
+      "id": "trail-hermes-esterel-2027",
+      "name": "Trail Hermès Fréjus-Estérel",
+      "city": "Fréjus",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.4331,
+      "lng": 6.737,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://trailhermes.fr/",
+      "source": "https://trailhermes.fr/programme.php",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-hermes-esterel-2027-46k",
+          "name": "Trail 46 km",
+          "distanceKm": 46,
+          "elevationGain": 1310,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-hermes-esterel-2027-33k",
+          "name": "Trail 33 km",
+          "distanceKm": 33,
+          "elevationGain": 900,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-hermes-esterel-2027-24k",
+          "name": "Trail 24 km",
+          "distanceKm": 24,
+          "elevationGain": 700,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-hermes-esterel-2027-15k",
+          "name": "Trail 15 km",
+          "distanceKm": 15,
+          "elevationGain": 450,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-hermes-esterel-2027-10k",
+          "name": "Trail 10 km",
+          "distanceKm": 10,
+          "elevationGain": 220,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grenoble-vizille-2027",
       "name": "Grenoble Vizille",
       "city": "Eybens",
@@ -2480,6 +3306,127 @@
           "name": "Trail Court 20 km (solo ou relais)",
           "distanceKm": 20,
           "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-campsoise-2027",
+      "name": "La Campsoise",
+      "city": "Camps-la-Source",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.3867,
+      "lng": 6.0961,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/course/5431",
+      "source": "https://www.kms.fr/v5/public/course/5431",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "la-campsoise-2027-16k",
+          "name": "La Campsoise 16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "la-campsoise-2027-7k",
+          "name": "La Campsoise 7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "st-zach-trail-2027",
+      "name": "St Zach Trail",
+      "city": "Saint-Zacharie",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.3836,
+      "lng": 5.7067,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/course/5294",
+      "source": "https://www.kms.fr/v5/public/course/5294",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "st-zach-trail-2027-30k",
+          "name": "Trail 30 km",
+          "distanceKm": 30,
+          "elevationGain": 1500,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "st-zach-trail-2027-16k",
+          "name": "Trail 16 km",
+          "distanceKm": 16,
+          "elevationGain": 700,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "st-zach-trail-2027-8k",
+          "name": "Trail 8 km",
+          "distanceKm": 8,
+          "elevationGain": 350,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-la-londe-les-maures-2027",
+      "name": "Trail de La Londe-les-Maures",
+      "city": "La Londe-les-Maures",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.1383,
+      "lng": 6.2347,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://trail-lalondelesmaures.fr/",
+      "source": "https://trail-lalondelesmaures.fr/parcours/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-la-londe-les-maures-2027-22k",
+          "name": "Trail du Dolmen 22 km",
+          "distanceKm": 22,
+          "elevationGain": 885,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-la-londe-les-maures-2027-10k",
+          "name": "Trail du Tamary 10 km",
+          "distanceKm": 10,
+          "elevationGain": 326,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-la-londe-les-maures-2027-5k",
+          "name": "Trail des Myrtes 5 km",
+          "distanceKm": 5,
+          "elevationGain": 158,
           "date": "2027-04-04",
           "gpx": null
         }
@@ -2550,6 +3497,49 @@
           "name": "Petit Trail des Grottes",
           "distanceKm": 11,
           "elevationGain": 450,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-sentiers-du-paty-2027",
+      "name": "Trail des Sentiers du Paty",
+      "city": "Caromb",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 44.1114,
+      "lng": 5.1067,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://lessentiersdupaty.com/",
+      "source": "https://www.jf-chronotrail.fr/jf_chrono_pages/page_sentiersdupaty.php",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-des-sentiers-du-paty-2027-25k",
+          "name": "Trail Long 25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-sentiers-du-paty-2027-13k",
+          "name": "Trail Court 13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-sentiers-du-paty-2027-7k",
+          "name": "Course 7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
           "date": "2027-04-04",
           "gpx": null
         }
@@ -2764,6 +3754,119 @@
       ]
     },
     {
+      "id": "course-de-la-trevaresse-2027",
+      "name": "Course de la Trévaresse",
+      "city": "Saint-Cannat",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.6203,
+      "lng": 5.2981,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.coursedelatrevaresse.fr/",
+      "source": "https://www.coursedelatrevaresse.fr/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "course-de-la-trevaresse-2027-21k",
+          "name": "Course Élite 21,5 km (solo ou duo)",
+          "distanceKm": 21.5,
+          "elevationGain": 370,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "course-de-la-trevaresse-2027-12k",
+          "name": "Course Premium 12 km",
+          "distanceKm": 12,
+          "elevationGain": 210,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "course-de-la-trevaresse-2027-7k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-cabriade-2027",
+      "name": "La Cabriade",
+      "city": "Sénas",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.7444,
+      "lng": 5.0786,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/5436",
+      "source": "https://www.kms.fr/v5/public/courses/5436",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "la-cabriade-2027-11k",
+          "name": "La Cabriade 11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ronde-de-chateau-gombert-2027",
+      "name": "La Ronde de Château Gombert",
+      "city": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.3567,
+      "lng": 5.4472,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/5432",
+      "source": "https://www.kms.fr/v5/public/courses/5432",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "ronde-de-chateau-gombert-2027-24k",
+          "name": "Le Challenge 24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "ronde-de-chateau-gombert-2027-15k",
+          "name": "La Ronde 15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "ronde-de-chateau-gombert-2027-7k",
+          "name": "L'Inoubliable 7,2 km",
+          "distanceKm": 7.2,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-drome-en-baronnies-2027",
       "name": "Trail Drôme en Baronnies",
       "city": "Buis-les-Baronnies",
@@ -2809,6 +3912,41 @@
           "name": "Au milieu des oliviers",
           "distanceKm": 10,
           "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-calanquaise-2027",
+      "name": "Trail La Calanquaise",
+      "city": "Carry-le-Rouet",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.3317,
+      "lng": 5.1528,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/2600",
+      "source": "https://www.kms.fr/v5/public/courses/2600",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "la-calanquaise-2027-15k",
+          "name": "Trail La Calanquaise 15 km",
+          "distanceKm": 15,
+          "elevationGain": 350,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "la-calanquaise-2027-9k",
+          "name": "Mini Trail la Calanquaise 9 km",
+          "distanceKm": 9,
+          "elevationGain": 245,
           "date": "2027-04-11",
           "gpx": null
         }
@@ -2917,6 +4055,103 @@
       ]
     },
     {
+      "id": "la-farigoulette-2027",
+      "name": "La Farigoulette",
+      "city": "Cabrières-d'Avignon",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 43.8986,
+      "lng": 5.1661,
+      "coordsApprox": true,
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "status": "annoncé",
+      "website": "https://www.luberonterrederaid.fr/la-farigoulette",
+      "source": "https://www.luberonterrederaid.fr/la-farigoulette",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "la-farigoulette-2027-42k",
+          "name": "Format aventure 42 km",
+          "distanceKm": 42,
+          "elevationGain": 1700,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "la-farigoulette-2027-25k",
+          "name": "Format long 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1100,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "la-farigoulette-2027-14k",
+          "name": "Format moyen 14 km",
+          "distanceKm": 14,
+          "elevationGain": 700,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "la-farigoulette-2027-8k",
+          "name": "Format court 8 km",
+          "distanceKm": 8,
+          "elevationGain": 270,
+          "date": "2027-04-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "luberun-2027",
+      "name": "Luberun",
+      "city": "La Bastide-des-Jourdans",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 43.78465,
+      "lng": 5.63314,
+      "coordsApprox": false,
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "status": "confirmé",
+      "website": "https://luberun.runexperience.org/",
+      "source": "https://luberun.runexperience.org/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "luberun-2027-30k",
+          "name": "Piégros 30 km",
+          "distanceKm": 30,
+          "elevationGain": 1000,
+          "date": "2027-04-17",
+          "gpx": "data/gpx/luberun-2027-30k.gpx",
+          "gpxSource": "https://luberun.runexperience.org/gpx/trail-long.gpx"
+        },
+        {
+          "id": "luberun-2027-15k",
+          "name": "Méritants 15 km",
+          "distanceKm": 15,
+          "elevationGain": 500,
+          "date": "2027-04-17",
+          "gpx": "data/gpx/luberun-2027-15k.gpx",
+          "gpxSource": "https://luberun.runexperience.org/gpx/trail-moyen.gpx"
+        },
+        {
+          "id": "luberun-2027-10k",
+          "name": "Roumagou 10 km",
+          "distanceKm": 10,
+          "elevationGain": 300,
+          "date": "2027-04-17",
+          "gpx": "data/gpx/luberun-2027-10k.gpx",
+          "gpxSource": "https://luberun.runexperience.org/gpx/trail-court.gpx"
+        }
+      ]
+    },
+    {
       "id": "trail-de-l-abbaye-savigny-2027",
       "name": "Trail de l'Abbaye",
       "city": "Savigny",
@@ -2947,6 +4182,199 @@
           "distanceKm": 12,
           "elevationGain": 350,
           "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "grand-raid-ventoux-2027",
+      "name": "Grand Raid Ventoux by UTMB",
+      "city": "Malaucène",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 44.17894,
+      "lng": 5.12868,
+      "coordsApprox": false,
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://ventoux.utmb.world/",
+      "source": "https://ventoux.utmb.world/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "grand-raid-ventoux-2027-100m",
+          "name": "Ultra Géant de Provence (100M)",
+          "distanceKm": 125,
+          "elevationGain": 5700,
+          "date": "2027-04-23",
+          "gpx": "data/gpx/grand-raid-ventoux-2027-100m.gpx",
+          "gpxSource": "https://pdf.utmb.world/raw/upload/v1775829137/ventoux/Races/2026/100_M_GRV_26_v6_62916c4aac.gpx"
+        },
+        {
+          "id": "grand-raid-ventoux-2027-100k",
+          "name": "Grande Épopée Ventoux (100K)",
+          "distanceKm": 87,
+          "elevationGain": 4200,
+          "date": "2027-04-24",
+          "gpx": "data/gpx/grand-raid-ventoux-2027-100k.gpx",
+          "gpxSource": "https://pdf.utmb.world/raw/upload/v1775829134/ventoux/Races/2026/100_K_GRV_26_v6_02a026d758.gpx"
+        },
+        {
+          "id": "grand-raid-ventoux-2027-20k",
+          "name": "Trail des Coteaux (20K)",
+          "distanceKm": 26,
+          "elevationGain": 1100,
+          "date": "2027-04-24",
+          "gpx": "data/gpx/grand-raid-ventoux-2027-20k.gpx",
+          "gpxSource": "https://pdf.utmb.world/raw/upload/v1775829134/ventoux/Races/2026/20_K_GRV_26_v6_b38f5b4346.gpx"
+        },
+        {
+          "id": "grand-raid-ventoux-2027-50k",
+          "name": "Mistral Marathon Trail (50K)",
+          "distanceKm": 51,
+          "elevationGain": 2500,
+          "date": "2027-04-25",
+          "gpx": "data/gpx/grand-raid-ventoux-2027-50k.gpx",
+          "gpxSource": "https://pdf.utmb.world/raw/upload/v1775829134/ventoux/Races/2026/50_K_GRV_26_v6_d9bc3f59ce.gpx"
+        }
+      ]
+    },
+    {
+      "id": "western-azureenne-2027",
+      "name": "La Western Azuréenne",
+      "city": "Grimaud",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.2736,
+      "lng": 6.5222,
+      "coordsApprox": true,
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.western-azureenne.fr/",
+      "source": "https://www.western-azureenne.fr/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "western-azureenne-2027-165k",
+          "name": "Western 165 (départ Grimaud)",
+          "distanceKm": 163,
+          "elevationGain": 4915,
+          "date": "2027-04-23",
+          "gpx": null
+        },
+        {
+          "id": "western-azureenne-2027-100k",
+          "name": "Cogo 100 (départ Cogolin)",
+          "distanceKm": 93.4,
+          "elevationGain": 3161,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "western-azureenne-2027-65k",
+          "name": "La Riviera Classic 65 (départ Cogolin)",
+          "distanceKm": 65,
+          "elevationGain": 1953,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "western-azureenne-2027-40k",
+          "name": "Le Marathon de la Garde (départ La Garde-Freinet)",
+          "distanceKm": 39.5,
+          "elevationGain": 1058,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "western-azureenne-2027-11k",
+          "name": "La Nocturne du Château 10,9 km",
+          "distanceKm": 10.9,
+          "elevationGain": 367,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "western-azureenne-2027-20k",
+          "name": "La Grimaudoise 20",
+          "distanceKm": 20.2,
+          "elevationGain": 600,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "duo-trail-sainte-baume-2027",
+      "name": "Duo Trail Sainte Baume",
+      "city": "Méounes-lès-Montrieux",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.2811,
+      "lng": 5.9686,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "annoncé",
+      "website": "https://duotrail.com/",
+      "source": "https://duotrail.com/events-item/saintebaume25/",
+      "lastVerified": "2026-12-19",
+      "distancesEdition": 2026,
+      "races": [
+        {
+          "id": "duo-trail-sainte-baume-2027-25k",
+          "name": "Duo Trail 25 km (duo ou solo)",
+          "distanceKm": 25,
+          "elevationGain": 1127,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "duo-trail-sainte-baume-2027-11k",
+          "name": "Duo Trail 11 km (duo ou solo)",
+          "distanceKm": 11,
+          "elevationGain": 503,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-lucioles-roquebrune-2027",
+      "name": "Les Lucioles – Trail nocturne",
+      "city": "Roquebrune-sur-Argens",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.4431,
+      "lng": 6.6372,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://leslucioles.run/",
+      "source": "https://leslucioles.run/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "les-lucioles-roquebrune-2027-14k",
+          "name": "Trail 14 km (nocturne)",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "les-lucioles-roquebrune-2027-7k",
+          "name": "Trail 7 km (nocturne)",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-24",
           "gpx": null
         }
       ]
@@ -2989,6 +4417,33 @@
           "name": "Les 3 Pucelles",
           "distanceKm": 23,
           "elevationGain": 1100,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "courir-a-peynier-2027",
+      "name": "Courir et marcher à Peynier",
+      "city": "Peynier",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.4486,
+      "lng": 5.6403,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/507",
+      "source": "https://www.kms.fr/v5/public/courses/507",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "courir-a-peynier-2027-18k",
+          "name": "Trail 18 km",
+          "distanceKm": 18,
+          "elevationGain": 500,
           "date": "2027-04-25",
           "gpx": null
         }
@@ -3427,6 +4882,105 @@
       ]
     },
     {
+      "id": "trail-des-maures-2027",
+      "name": "Le Var Trail des Maures",
+      "city": "Collobrières",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.2378,
+      "lng": 6.3089,
+      "coordsApprox": true,
+      "startDate": "2027-05-07",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://traildesmaures.com/",
+      "source": "https://traildesmaures.com/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-des-maures-2027-166k",
+          "name": "La Grande Traversée des Maures 166 km",
+          "distanceKm": 166,
+          "elevationGain": 7500,
+          "date": "2027-05-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-100k",
+          "name": "L'Ultra des Maures 100 km",
+          "distanceKm": 100,
+          "elevationGain": 4700,
+          "date": "2027-05-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-12k",
+          "name": "Trail des Menhirs 12 km",
+          "distanceKm": 12,
+          "elevationGain": 600,
+          "date": "2027-05-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-5k",
+          "name": "Trail du Moulin 5 km",
+          "distanceKm": 5,
+          "elevationGain": 200,
+          "date": "2027-05-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-60k",
+          "name": "Trail des Braconniers 60 km",
+          "distanceKm": 60,
+          "elevationGain": 3000,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-42k",
+          "name": "Marathon des Maures 42 km",
+          "distanceKm": 42,
+          "elevationGain": 2200,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-30k",
+          "name": "Trail des Messugues 30 km",
+          "distanceKm": 30,
+          "elevationGain": 1750,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-21k-sam",
+          "name": "Trail des Balcons des Maures 21 km (Lamberts)",
+          "distanceKm": 21,
+          "elevationGain": 1200,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-21k-dim",
+          "name": "Trail des Balcons des Maures 21 km (Notre-Dame des Anges)",
+          "distanceKm": 21,
+          "elevationGain": 1200,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-maures-2027-17k",
+          "name": "La Digest Science 17 km",
+          "distanceKm": 17,
+          "elevationGain": 700,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ultra-trail-des-coursieres-2027",
       "name": "Ultra-Trail des Coursières",
       "city": "Saint-Martin-en-Haut",
@@ -3529,6 +5083,41 @@
       ]
     },
     {
+      "id": "trail-des-eaux-vives-2027",
+      "name": "Trail des Eaux Vives",
+      "city": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.2965,
+      "lng": 5.3698,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/courses/5197",
+      "source": "https://www.kms.fr/v5/public/courses/5197",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-des-eaux-vives-2027-19k",
+          "name": "Trail des eaux vives 19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-eaux-vives-2027-14k",
+          "name": "Trail des eaux vives 14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "kv-saint-martin-vesubie-2027",
       "name": "Kilomètre Vertical de Saint-Martin-Vésubie",
       "city": "Saint-Martin-Vésubie",
@@ -3551,6 +5140,33 @@
           "distanceKm": 4.86,
           "elevationGain": 1170,
           "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "grappes-provencales-2027",
+      "name": "Les Grappes Provençales",
+      "city": "Rousset",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.4828,
+      "lng": 5.6197,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "status": "confirmé",
+      "website": "https://lesgrappesprovencales.fr/",
+      "source": "https://lesgrappesprovencales.fr/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "grappes-provencales-2027-21k",
+          "name": "Semi-marathon nature Rousset → Puyloubier 21,1 km",
+          "distanceKm": 21.1,
+          "elevationGain": 217,
+          "date": "2027-05-15",
           "gpx": null
         }
       ]
@@ -3645,6 +5261,33 @@
       ]
     },
     {
+      "id": "trail-marathon-var-provence-verte-2027",
+      "name": "Trail du Marathon Var Provence Verte",
+      "city": "Rocbaron",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.3058,
+      "lng": 6.0794,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "status": "confirmé",
+      "website": "https://marathon-var-provence-verte.com/",
+      "source": "https://marathon-var-provence-verte.com/les-epreuves/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-marathon-var-provence-verte-2027-26k",
+          "name": "Trail Rocbaron – Brignoles 26,5 km",
+          "distanceKm": 26.5,
+          "elevationGain": 912,
+          "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-so-bugey-2027",
       "name": "Trail So Bugey",
       "city": "Lhuis",
@@ -3691,6 +5334,41 @@
           "distanceKm": 10.4,
           "elevationGain": 450,
           "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-luberonde-2027",
+      "name": "La Luberonde",
+      "city": "Oppède",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 43.8275,
+      "lng": 5.17,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://jf-chronotrail.fr/jf_chrono_pages/page_luberonde.php",
+      "source": "https://jf-chronotrail.fr/jf_chrono_pages/page_luberonde.php",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "la-luberonde-2027-25k",
+          "name": "La Luberonde 25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "la-luberonde-2027-10k",
+          "name": "La Luberonnette 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-16",
           "gpx": null
         }
       ]
@@ -3792,6 +5470,49 @@
           "name": "L'Initiation 8,5 km",
           "distanceKm": 8.5,
           "elevationGain": 340,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-grand-luberon-2027",
+      "name": "Trail du Grand Luberon",
+      "city": "Cabrières-d'Aigues",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 43.7833,
+      "lng": 5.4961,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.trailluberon.fr/",
+      "source": "https://www.trailluberon.fr/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-du-grand-luberon-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 2200,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-grand-luberon-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 1200,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-grand-luberon-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 550,
           "date": "2027-05-16",
           "gpx": null
         }
@@ -4108,6 +5829,154 @@
       ]
     },
     {
+      "id": "traversee-vinsoise-2027",
+      "name": "La Traversée Vinsoise",
+      "city": "Vins-sur-Caramy",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.4339,
+      "lng": 6.1478,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/course/5379",
+      "source": "https://www.kms.fr/v5/public/course/5379",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "traversee-vinsoise-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "traversee-vinsoise-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "traversee-vinsoise-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trails-de-nans-2027",
+      "name": "Les Trails de Nans",
+      "city": "Nans-les-Pins",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.3714,
+      "lng": 5.7836,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.kms.fr/v5/public/course/5094",
+      "source": "https://www.kms.fr/v5/public/course/5094",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trails-de-nans-2027-22k",
+          "name": "Trail de Nans 22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trails-de-nans-2027-12k",
+          "name": "Trail de Nans 12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "montee-du-ventoux-2027",
+      "name": "Montée du Ventoux",
+      "city": "Bédoin",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 44.1247,
+      "lng": 5.1797,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://ventouxmountainrunning.com/",
+      "source": "https://ventouxmountainrunning.com/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "montee-du-ventoux-2027-12k",
+          "name": "Montée du Ventoux 12 km",
+          "distanceKm": 12,
+          "elevationGain": 1560,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-mimet-2027",
+      "name": "Trail de Mimet",
+      "city": "Mimet",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.4153,
+      "lng": 5.5036,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://traildemimet.fr/",
+      "source": "https://traildemimet.fr/parcours/45-km/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-de-mimet-2027-45k",
+          "name": "Elite 45 km",
+          "distanceKm": 45,
+          "elevationGain": 2600,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-mimet-2027-29k",
+          "name": "Confirmé 29 km",
+          "distanceKm": 29,
+          "elevationGain": 1700,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-mimet-2027-13k",
+          "name": "Découverte 13 km",
+          "distanceKm": 13,
+          "elevationGain": 600,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-thoiry-reculet-2027",
       "name": "Trail Thoiry Reculet",
       "city": "Thoiry",
@@ -4313,6 +6182,49 @@
       ]
     },
     {
+      "id": "traversee-des-dentelles-2027",
+      "name": "La Traversée des Dentelles",
+      "city": "Gigondas",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 44.1636,
+      "lng": 5.0058,
+      "coordsApprox": true,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://www.traverseedesdentelles.com/",
+      "source": "https://www.traverseedesdentelles.com/maratraildesdentelles",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "traversee-des-dentelles-2027-43k",
+          "name": "Maratrail des Dentelles 42,9 km",
+          "distanceKm": 42.9,
+          "elevationGain": 1993,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "traversee-des-dentelles-2027-21k",
+          "name": "La Traversée des Dentelles 20,6 km",
+          "distanceKm": 20.6,
+          "elevationGain": 600,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "traversee-des-dentelles-2027-11k",
+          "name": "La Gambade 11,4 km",
+          "distanceKm": 11.4,
+          "elevationGain": 420,
+          "date": "2027-06-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "megeve-nature-trail-2027",
       "name": "Megève Nature Trail",
       "city": "Megève",
@@ -4489,6 +6401,61 @@
           "elevationGain": 660,
           "date": "2027-06-06",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "var-verdon-trail-canyon-2027",
+      "name": "Var Verdon Trail Canyon",
+      "city": "Aiguines",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.77378,
+      "lng": 6.24207,
+      "coordsApprox": false,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://varverdontrailcanyon.com/",
+      "source": "https://varverdontrailcanyon.com/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "var-verdon-trail-canyon-2027-40k",
+          "name": "40 km",
+          "distanceKm": 40,
+          "elevationGain": 1932,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/var-verdon-trail-canyon-2027-40k.gpx",
+          "gpxSource": "https://varverdontrailcanyon.com/wp-content/uploads/2025/03/parcours%2040%20km.gpx"
+        },
+        {
+          "id": "var-verdon-trail-canyon-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 1673,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/var-verdon-trail-canyon-2027-24k.gpx",
+          "gpxSource": "https://varverdontrailcanyon.com/wp-content/uploads/2025/03/parcours%2024%20km.gpx"
+        },
+        {
+          "id": "var-verdon-trail-canyon-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 1274,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/var-verdon-trail-canyon-2027-17k.gpx",
+          "gpxSource": "https://varverdontrailcanyon.com/wp-content/uploads/2025/03/parcours%2017%20km.gpx"
+        },
+        {
+          "id": "var-verdon-trail-canyon-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 270,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/var-verdon-trail-canyon-2027-8k.gpx",
+          "gpxSource": "https://varverdontrailcanyon.com/wp-content/uploads/2025/03/parcours%208%20km.gpx"
         }
       ]
     },
@@ -6523,6 +8490,65 @@
       ]
     },
     {
+      "id": "grand-raid-de-camargue-2027",
+      "name": "Grand Raid de Camargue",
+      "city": "Salin-de-Giraud",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.4108,
+      "lng": 4.7303,
+      "coordsApprox": true,
+      "startDate": "2027-09-25",
+      "endDate": "2027-09-25",
+      "status": "confirmé",
+      "website": "https://grandraidcamargue.fr/",
+      "source": "https://grandraidcamargue.fr/courses/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "grand-raid-de-camargue-2027-100k",
+          "name": "Grand Raid Camargue 100 km (départ Aigues-Mortes)",
+          "distanceKm": 100,
+          "elevationGain": null,
+          "date": "2027-09-25",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-de-camargue-2027-42k",
+          "name": "Marathon de Camargue 42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-09-25",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-de-camargue-2027-30k",
+          "name": "Trail de Camargue 30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-09-25",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-de-camargue-2027-21k",
+          "name": "Semi-Marathon de Camargue 21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-09-25",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-de-camargue-2027-12k",
+          "name": "Course des Corons de Camargue 12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-09-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-petit-saint-bernard-2027",
       "name": "Trail du Petit Saint-Bernard",
       "city": "Séez",
@@ -6832,6 +8858,34 @@
       ]
     },
     {
+      "id": "trail-de-porquerolles-2027",
+      "name": "Trail Original de Porquerolles",
+      "city": "Hyères (île de Porquerolles)",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Var",
+      "country": "France",
+      "lat": 43.0006,
+      "lng": 6.2019,
+      "coordsApprox": true,
+      "startDate": "2027-10-02",
+      "endDate": "2027-10-02",
+      "status": "annoncé",
+      "website": "https://trailporquerolles.com/",
+      "source": "https://trailporquerolles.com/",
+      "lastVerified": "2026-12-19",
+      "distancesEdition": 2026,
+      "races": [
+        {
+          "id": "trail-de-porquerolles-2027-26k",
+          "name": "Trail en équipe de 2 – 26,3 km",
+          "distanceKm": 26.28,
+          "elevationGain": null,
+          "date": "2027-10-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "foulee-nature-de-crossey-2027",
       "name": "La Foulée Nature de Crossey",
       "city": "Saint-Étienne-de-Crossey",
@@ -6869,6 +8923,100 @@
           "name": "Trail 20 km",
           "distanceKm": 20,
           "elevationGain": 900,
+          "date": "2027-10-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-saint-didier-2027",
+      "name": "Trail de Saint-Didier « Jacques Silvain »",
+      "city": "Saint-Didier",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 44.0036,
+      "lng": 5.1103,
+      "coordsApprox": true,
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-03",
+      "status": "annoncé",
+      "website": "https://jf-chronotrail.fr/jf_chrono_pages/page_trail.php",
+      "source": "https://jf-chronotrail.fr/jf_chrono_pages/page_courses.php",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-de-saint-didier-2027-44k",
+          "name": "44 km",
+          "distanceKm": 44,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-saint-didier-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-saint-didier-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-saint-didier-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-sainte-victoire-2027",
+      "name": "Trail Sainte Victoire",
+      "city": "Rousset",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.4828,
+      "lng": 5.6197,
+      "coordsApprox": true,
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-03",
+      "status": "confirmé",
+      "website": "https://trailsaintevictoire.fr/",
+      "source": "https://trailsaintevictoire.fr/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-sainte-victoire-2027-61k",
+          "name": "Les Crêtes 61 km",
+          "distanceKm": 61,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-sainte-victoire-2027-42k",
+          "name": "Le Cézanne 42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-sainte-victoire-2027-13k",
+          "name": "Le Cengle 13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
           "date": "2027-10-03",
           "gpx": null
         }
@@ -7074,6 +9222,41 @@
           "distanceKm": 12,
           "elevationGain": 580,
           "date": "2027-10-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulees-pelissannaises-2027",
+      "name": "Les Foulées Pélissannaises – Trails",
+      "city": "Pélissanne",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "country": "France",
+      "lat": 43.6317,
+      "lng": 5.1503,
+      "coordsApprox": true,
+      "startDate": "2027-10-16",
+      "endDate": "2027-10-16",
+      "status": "annoncé",
+      "website": "https://lesfouleespelissannaises.fr/",
+      "source": "https://lesfouleespelissannaises.fr/courses-annuelles/",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "foulees-pelissannaises-2027-30k",
+          "name": "Trail du Calabrun (semi-nocturne) ~30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-10-16",
+          "gpx": null
+        },
+        {
+          "id": "foulees-pelissannaises-2027-15k",
+          "name": "Trail du Caronte ~15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-10-16",
           "gpx": null
         }
       ]
@@ -7312,6 +9495,92 @@
           "distanceKm": 10,
           "elevationGain": 340,
           "date": "2027-10-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-nocturne-de-bonnieux-2027",
+      "name": "Trail Nocturne de Bonnieux",
+      "city": "Bonnieux",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 43.8236,
+      "lng": 5.3075,
+      "coordsApprox": true,
+      "startDate": "2027-11-20",
+      "endDate": "2027-11-20",
+      "status": "confirmé",
+      "website": "https://bonnieuxrunandbike.fr/trail-nocturne-bonnieux",
+      "source": "https://bonnieuxrunandbike.fr/trail-nocturne-bonnieux",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "trail-nocturne-de-bonnieux-2027-43k",
+          "name": "Trail Marathon 43 km",
+          "distanceKm": 43,
+          "elevationGain": 2100,
+          "date": "2027-11-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-nocturne-de-bonnieux-2027-25k",
+          "name": "Trail Long 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1200,
+          "date": "2027-11-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-nocturne-de-bonnieux-2027-12k",
+          "name": "Trail Court 12 km",
+          "distanceKm": 12,
+          "elevationGain": 450,
+          "date": "2027-11-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulee-caumontoise-2027",
+      "name": "La Foulée Caumontoise",
+      "city": "Caumont-sur-Durance",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "country": "France",
+      "lat": 43.8919,
+      "lng": 4.9469,
+      "coordsApprox": true,
+      "startDate": "2027-11-28",
+      "endDate": "2027-11-28",
+      "status": "annoncé",
+      "website": "https://jf-chronotrail.fr/jf_chrono_pages/page_caumont.php",
+      "source": "https://jf-chronotrail.fr/jf_chrono_pages/page_courses.php",
+      "lastVerified": "2026-12-19",
+      "races": [
+        {
+          "id": "foulee-caumontoise-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-11-28",
+          "gpx": null
+        },
+        {
+          "id": "foulee-caumontoise-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-11-28",
+          "gpx": null
+        },
+        {
+          "id": "foulee-caumontoise-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-11-28",
           "gpx": null
         }
       ]
