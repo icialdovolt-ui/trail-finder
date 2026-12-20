@@ -1,0 +1,171 @@
+# Journal des mises à jour
+
+Les entrées les plus récentes sont en haut.
+
+## 2026-12-20 — France – Pyrénées (Occitanie) (zone 5)
+
+- Passage du dimanche (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 66, 11, 09, 31, 65 ; crawl-delay de 3 s respecté), 151 candidats datés 2027, et quelques recherches web. Vérification sur les sites officiels ou les pages d'inscription et de chronométrage officielles (Centre Chrono Sport, SudChrono, règlements PDF chrono-start). Environ 147 pages consultées sur un plafond de 150. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 37 événements**, 116 parcours (Haute-Garonne 11, Pyrénées-Orientales 10, Aude 7, Hautes-Pyrénées 6, Ariège 3). Dont Grand Raid des Pyrénées (18-22 août 2027), UltrAriège, Challenge du Montcalm, Grand Raid des Cathares, Luchon Aneto Trail, 100 Miles Pyrénées Méditerranée (ex-100 Miles Sud de France). **Mises à jour : 0** (aucun événement de la zone en base). **Annulations : 0.**
+- **GPX récupérés : 6.** Vallespir Skyrace 22 km (22,1 mesurés) et 10 km (9,9 ; fichier nommé « 2025 ») ; 100 Miles Pyrénées Méditerranée 175 km (173,4 ; fichier nommé « 2026 ») ; Trails du Hautacam 70 km (69,2), 45 km (44,4), 24 km (23,5), peut-être les traces 2026.
+- Statut « annoncé » : Vallespir Skyrace, Trail de la Barousse, Trail du Louron, Trail de Mons, BisCoteaux Trail, Trail du Cagire (distances 2026) ; Trail des Gypaètes, Pibeste Intégral, Trail des Résistants (distances sans année) ; Trail de la Souque (seule source : liste du chronométreur Centre Chrono Sport).
+- Sites inaccessibles : ultrariege.com (injoignable ; site actuel ultrariege.fr), pages chrono-start (Cloudflare), njuko du Challenge du Montcalm (JavaScript), site du Trail du Pastel (expiré).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Pas de date 2027 officielle : Trail des Citadelles (date seulement sur u-Trail), Patou Trail, Trail du Couserans, Cabilat'Trail, Challenge Alain Leplus, Échappée Belle des Galopins, Trail du Cassoulet, Trail de l'Argent Double, Trail du Pays de Sault (date dans une image), Biquet Trail, Urban Race Narbonne.
+  - Date 2027 publiée mais pas de distances : Foulée des Éoliennes (Névian, 21/03), La 33' Tour des Aspres (07/03), Trail Dels Monts (Villelongue, 11/04), Courses de Reynes (14/03).
+  - Pas de site officiel trouvé : Trails Cathares (Cucugnan), Tra'Zille, Foulées de la Cavayère, Cap sur Grenade (seul lien : athle.fr), Trail du Mourtis, Forest Trail 31, Trail des Rivières et Châteaux, TRAILauragais, Gavarnie Trail, Nocturne du Béout.
+  - Non vérifiés faute de budget (environ 85) : **66** 66 GTA, Trail de Serrabonne, Trails du Conflent, Trail des Pérics, Championnat du Canigó, Trail du Puigmal, Trail des Salines, Urban Trail de Perpignan, Raid Nature Transfrontalier Catalan… **11** Trail du Cavanac, Trail du Mont Major, Trail du Pech du Bugarach, Trail du Kercorb, Trail des Truffières, Portel des Corbières… **09** Trail du Pic des 3 Seigneurs, Mont Fourcatrail, Trail de Montgailhard, Trail de la Cascade d'Ars, Trophée de l'Izard, La Gailhardaise… **65** Trails des Balcons de Cauterets, Trail du Cabaliros, Trail du Pacte des Loups, Trail des Fleurs… **31** Trail du Lac d'Oô, Grand Prix Superbagnères, Trails des Frontignes, Trail du Ventolet…
+  - Exclus : La Ronde Cérétane (route ou trail non précisé, à trancher), Backyard Toulouse et backyards du 66 (formats en durée), Toulouse Métropole Run Experience (route), Raid INSA-INP (raid), Run & bike Pechabou, L'Intégrale de Riquet (non vérifiée, a priori canal et route), Fast Hiking du GRP (marche).
+- **À vérifier à la main :**
+  - Dates officielles différentes de u-Trail (officielles retenues) : Trail Quillan 24-25/04 (u-Trail 04/05), Trail de Collioure 21/03 (u-Trail 25/09), Ultra Sud Canigou 17/07 et 60 km (u-Trail 10/07, 70 km), Trail des 3 Pics 27/06 (u-Trail 22/06).
+  - Grand Raid des Cathares : page d'accueil mêlant des dates 2026 ; date du 42 km omise. Trails du Hautacam : site partiellement mis à jour (dossards « 29 mai 2026 »), D+ non relevés.
+  - UltrAriège : D+ et jours de course pas encore publiés. Challenge du Montcalm : D+ absents pour 25/15/8 km. GRP : jours de course tirés du programme, ville retenue Vielle-Aure.
+  - Luchon Aneto Trail : événement annoncé du 2 au 4 juillet, mais aucune course le 2. Trail du Bassac : 10/18 km dans le texte, 9,5/17 km sur les profils. Ronda des Bojos : 18 ou 20 km (20 retenu, règlement 2027). Trail de Mons : texte encore en 2026.
+  - Urban Trail de Toulouges : page d'inscription datée « 3 janvier 2026 » (coquille probable, la mairie annonce 2027). Trail de la Souque : commune (Montferrer) tirée de l'URL d'inscription.
+  - Trail de la Barousse : départs à Ferrère (chalets de Saint-Nérée), pas Mauléon-Barousse. Trail du Cagire et Petites Pyrénées : tracés seulement sur OpenRunner. Font-Romeu Nature Trail : page de traces GPX non ouverte.
+  - Coordonnées approximatives (commune), sauf Vallespir Skyrace, 100 Miles et Hautacam (départ tiré du GPX).
+
+## 2026-12-19 — France – Provence (zone 4)
+
+- Passage du samedi (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 83, 13, 84 ; crawl-delay de 3 s respecté) et recherches web. Vérification sur les sites officiels ou les pages d'inscription et de chronométrage officielles (kms.fr, jf-chronotrail.fr). Environ 143 pages consultées sur un plafond de 150. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 52 événements**, 158 parcours (Bouches-du-Rhône 20, Var 17, Vaucluse 15). **Mises à jour : 0** (aucun événement de la zone en base). **Annulations : 0.**
+- **GPX récupérés : 15.** Var Verdon Trail Canyon : 40 km (40,4 mesurés), 24 km (23,0), 17 km (18,3), 8 km (8,9) ; fichiers déposés en 2025, peut-être d'une édition antérieure. Trail de la Sainte Baume : 54 km (53,9), 26,5 km (26,5), 17 km (16,8), SkyBaume 15 km (14,9). Grand Raid Ventoux : 125 km (124,6), 87 km (86,1), 51 km (51,0), 26 km (26,0) ; fichiers nommés « 2026 » mais conformes aux distances 2027. Luberun : 30 km (29,8), 15 km (15,6), 10 km (8,9).
+- Statut « annoncé » : Duo Trail Sainte Baume et Trail Original de Porquerolles (distances 2026), Foulées Pélissannaises (année des parcours non précisée), La Farigoulette (année absente de la page), Trail de Saint-Didier et Foulée Caumontoise (date 2027 seulement sur la liste du chronométreur JF-Chronotrail).
+- Sources = page d'inscription kms.fr faute de site organisateur trouvé : 17 événements (7 dans le Var, 10 dans les Bouches-du-Rhône).
+- Sites inaccessibles : courirafuveau.fr (500), trail-marseille-aix.fr (injoignable), traildescostes.fr (403/503), trail-tour-du-faucon.fr (injoignable), site de la mairie pour le Trail des Mange Lamberts (accès refusé sans JavaScript). Pages sportips, sportsnconnect et njuko illisibles sans navigateur.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 sur sportips, mais ni site officiel ni distances lisibles : Fire Trail du Muy (21/03), Trail des Anges (11/04), Cotignac Trail Challenge (30/05), Duo Trail La Môle (04/09), La Thoronéenne (26/09), La Fuvelaine (03/01). Trail Urbain d'Orange (njuko illisible). Marseille-Aix (28/02, date seulement chez les agrégateurs).
+  - Pas de date 2027 officielle : **83** Trail des Amoureux du Coudon, Natura Trail du Pays de Fayence, Trail de Ramatuelle, Trail de l'Escarelle, Trail de Bormes, Roc d'Azur Trail, Salomon Bandol Classic, Course Nature des 3 Forts, Les Saint-Cyriennes. **13** Trail de la Font de Mai, Trilogie d'Auriol, Alpin Trail de Pichauris, Martigues-Carro, Trail du Ruban Vert, Full Moon Trail, Trail des 6 Collines. **84** Trail des Monts de Vaucluse, La Tou'Run, UTMV, Course des Falaises, Les Jas du Ventoux.
+  - Pas de site officiel trouvé : Gonfa'Trail, Trail des Fous Romains, Trail de Venasque, Course du Pays d'Apt, Trail des Terrasses du Ventoux, Trail du Tambour, Trail de l'Espoir (Monieux), Ride & Trail in Ocre.
+  - Non vérifiés faute de budget : L'Ayguadoise, Défi Calendal, Trail des Trois Secs, Roquefortrail, Falaises de Rognac, Draille de Fos, Ronde de Robion, Trail du Ruban Doré, Trail Vitis & Castellum, Run Lebeaucet, La Barule, Les Traillades, La Rustrelienne, Course Nature Val Joanis, etc.
+  - Exclus : Panoramique de Carnoux (classée « course à pied »), Montée du Faron (route), Xrace Adventure (multisport), formats en durée (La Douze, Fréjus Backyard, Backyard des Fadas, 24 h de Peynier).
+- **À vérifier à la main :**
+  - Dates officielles différentes de u-Trail (officielles retenues) : Lucioles 24/04, Trails de Nans 23/05, Foulée Croisienne 21/02, Traversée Vinsoise 23/05.
+  - Trail des Maures : distances tirées des intitulés et des URL des formats ; Week-end Bloc 72 km incohérent sur l'accueil.
+  - Trail du Ventoux : Sprint 11 ou 13 km (11 retenu) ; jour de chaque parcours non publié sauf l'Ultra.
+  - Traversée des Dentelles : une page affiche « 6 juin 2026 » (coquille probable), date 2027-06-06 retenue.
+  - Trail de Mimet : Elite 45 ou 47 km (45 retenu). Grand Raid de Camargue : le 100 km part d'Aigues-Mortes (Gard), pas de D+ chiffré. Grappes Provençales : semi nature en partie sur route.
+  - Western Azuréenne : départs dans plusieurs communes, événement placé à Grimaud.
+  - D+ manquants sur une vingtaine d'événements ; coordonnées approximatives (commune) sauf pour les événements avec GPX.
+
+## 2026-12-18 — France – Alpes du Sud et Côte d'Azur (zone 3)
+
+- Passage du vendredi (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 04, 05 et 06), 117 candidats. Vérification sur les sites officiels ou les pages d'inscription officielles, environ 150 pages consultées (plafond atteint).
+- **Problème de conformité :** le robots.txt de www.athle.fr interdit `/competitions/` et `/bases/liste.aspx`. Les fiches du calendrier FFA ne doivent donc plus être consultées. Une quarantaine de pages FFA ont été lues en début de passage, avant que l'interdiction soit repérée ; aucune de leurs données n'a été conservée. Conséquence : une cinquantaine d'événements datés à la FFA ont été écartés et sont à revérifier sur leurs sites officiels. **Les passages précédents (zones 1 et 2 surtout) ont cité des fiches athle.fr comme source** : ces événements restent en base, mais la procédure (UPDATE_FRANCE.md, source n° 3) est à revoir.
+- **Ajouts : 17 événements**, 55 parcours (Alpes-Maritimes 10, Alpes-de-Haute-Provence 6, Hautes-Alpes 1). **Mises à jour : 0** (aucun événement de la zone en base). **Annulations : 0.**
+- **GPX récupérés : 3** (Marathon de la Vésubie 42 km : 40,9 km mesurés ; 25 km : 23,5 ; 13 km : 12,1). Les fichiers sont intitulés « édition 2026 » chez l'organisateur, et leurs URL signées expirent vers janvier 2027.
+- Statut « annoncé » : Trail des Mélèzes du Mercantour (distances tirées du menu du site, D+ non publiés), KV du Blayeul et Trail de Digne-les-Bains (distances 2026), KV de Saint-Martin-Vésubie (page du club organisateur du challenge, pas de l'organisateur de la course), UTCAM (barrières horaires encore aux jours 2026), Trail des Alpes-Maritimes à Sospel (parcours identiques à 2026, inscription njuko 2026).
+- Sites inaccessibles : thvtrail.fr (Cloudflare), trail-haute-provence.com (domaine injoignable ; site actuel mythp.fr), ultrachampsaur.com (page en JavaScript), montagnes-queyras.com/trail-des-etoiles-05 (404). Fichiers GPX 2027 du Val Durance Trail vides (« [object Blob] », envoi raté de l'organisateur).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Écartés car leurs données venaient seulement de la FFA. **04 :** Trail de l'Escalo (28/02), Trail Nature Luberon (02/05), Barlatrail (15/05), Trail de Beauvezer (13/06), THV Trail Hyèges Verdon (04/07), Trail de Dormillouse (08/08), Volx en Course (11/09), Trail de la Bonette (12/09), Trail des Collines de Giono (14/11), THP winter (19/11). **05 :** 26 événements, dont Dévol'Ice Trail, Trail Étoilé d'Orcières, Serre Chevalier Snow Trail, Snow Race de Montgenèvre, Snow Trail du Queyras, Foulée Caturige, Grand Trail des Écrins, Ultrachampsaur, Sky Race Montgenèvre, Vars Mountain Trail, Trail des Étoiles, Serre Che Trail, Grand Trail de Serre-Ponçon, Gapen'cimes. **06 :** Virada de Falicoun, Trail des Crêtes (Cipières), Trail des Merveilles, Urban Trail de Bar-sur-Loup, Trail des Limaces, RoureTrail, Trails de Cantaron, Trail de Gaudissart, Roq'4 Trail, Menton Sun Race, Trail des 3 Monts.
+  - Trail de Haute Provence summer (5 au 9 mai 2027) : date publiée sur mythp.fr, mais pas les distances de chaque format sur les pages consultées.
+  - Pas de date 2027 sur le site officiel : Trail de Tourrettes-sur-Loup, Isolienne Trail, Trail de Gorbio, TrailDuro (Entraunes, Nice) ; Trail de la Meije (date seulement chez l'office de tourisme).
+  - Pas de site officiel trouvé : Trail des Cathelières, Trail Per Cami, Trail Nocturne des Abeilles, Foulées Contoises, Verticale du Petit Manaïrou, Trail de Tende, Grasse Par Hameaux, Esclapa l'Oeil Trail, Trail de la Ratapignata.
+  - Non vérifiés faute de budget : la plupart des candidats « à confirmer » du 04 (Saintaubanaise, Perce-Roche, Trail des Grès, Teillon…), et pour le 06 BioTrail, Trail des Gorets, Millefonts, Duo Trail Isola 2000, Foulées de l'Estéron, Valbonnaise, Village Trail la Colle-sur-Loup, Urban Trails du Cannet et de Mandelieu, Epouvant Trail. Valberg Snow Trail (01/01/2027, annoncé sur valbergtrail.fr) non ajouté.
+- **À vérifier à la main :**
+  - Grand Raid du Guillestrois et du Queyras : D+ et jour de départ de chaque parcours non relevés.
+  - Cannes Urban Trail et XTERRA Trail des Balcons d'Azur : D+ non publiés ; Balcons d'Azur sourcé sur la page XTERRA (u-Trail citait aussi 45, 95 et 105 km).
+  - Trail d'Èze et Trail de Peille : la date 2027 est sur l'accueil du Riviera Trail Challenge, mais les pages des courses ne sont pas datées.
+  - UTCAM : seul le 120 km a une date (3 juillet) ; La Belle Épopée (82 km) écartée, nature incertaine.
+  - Coordonnées approximatives (commune de départ), sauf le Marathon de la Vésubie (départ tiré du GPX).
+
+## 2026-12-17 — France – Rhône, Loire, Ain et Massif central auvergnat (zone 2)
+
+- Passage du jeudi (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 01, 03, 15, 42, 43, 63, 69), 259 fiches, et listes du calendrier FFA par département. Vérification sur les sites officiels, les pages d'inscription ou de chronométrage officielles (logicourse, chronopuces, altichrono) ou les fiches du calendrier FFA. Environ 145 pages consultées sur un plafond de 150.
+- **Ajouts : 58 événements**, 193 parcours (Rhône 19, Ain 12, Loire 8, Haute-Loire 7, Puy-de-Dôme 6, Cantal 4, Allier 2). **Mises à jour : 1** (champ `department` ajouté à Lyon Urban Trail, revérifié le 14/12). **Annulations : 0.**
+- **GPX récupérés : 0** : aucun lien .gpx direct publié sur les pages officielles consultées. Coordonnées toutes approximatives (commune de départ).
+- Statut « annoncé » : Trail des Lions Nocturne (page des parcours non datée).
+- Sites inaccessibles : beaujolaisvillagestrail.com (503), grandtrailstevenson.com et grandstrailsdauvergne.fr (domaines introuvables), trails-espritvolcans.fr (403), bases.athle.fr (503 ; les fiches athle.fr/competitions passent avec curl), sportips (page PILA27 en JavaScript).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Pas de date 2027 sur le site officiel : SaintéLyon (seules les préinscriptions 2027 sont ouvertes ; la FFA annonce le 03/12/2027), UTPMA / Grand Trail du Lioran, Trails du Sancy Mont-Dore (été), Trail du Haut Pilat, Grands Trails Esprit Volcans.
+  - Pas de site officiel trouvé : Nuit Blanche du Pilat, Ruée du Viaduc, Grand Trail Stevenson, Sancy Trail by Aupa, Trail des Côtes Matras, Trail Hivernal du Haut Cantal, Trail de l'Améthyste, Finishers Ultra Trail.
+  - Ultra Beaujolais Villages Trail (24/09/2027 à la FFA, site en 503, pas de distances). Grands Trails d'Auvergne (FFA : 08/10/2027, libellé « 2026 », sans épreuves).
+  - Exclus : Trail de France (défi GPS sans parcours fixe), Montée du Grand Colombier (route), USOL Trail Challenge et les backyards (formats en durée), Montée de Chambles (terrain non précisé).
+  - Datés au calendrier FFA ou chez un chronométreur mais non consultés faute de budget (environ 90) : par exemple Girl On Trail, Mont d'Or Trail, Goat Trail, Trail du Mont Brouilly, Les 9 Clochers, Trail de Pérouges, Veyziatrail, Ronde des Grangeons, Trail de la Côtière, Le Puy Urban Trail, Trail du Mézenc, Trail des Sucs, Trail de la Côte Roannaise, Kiné Trail du Pilat, 1231 Caldera Trail, Baquelliarde Ultra Cantal, Trail de Tazenat, Infinity Trail Volcanique, La Romagnatoise…
+- **À vérifier à la main :**
+  - Erreurs d'unités dans les fiches FFA (mètres déclarés pour des km) : Trail du Sanglier (D+ « 18 000 m », mis à null), Trail d'Avenas, Gi J'y Monte (30 km). Distances FFA retenues quand le nom diffère : Milotrail, UTGC (74/49/20 km), Tiger Balm Ultra 01 (67 km), Trace des Maquisards (43 et 18 km), Trail hivernal de Saint-Étienne-de-Maurs (27 et 14 km).
+  - Trail du Saint-Jacques by UTMB : « Les Chibottes - 20K » annoncé à 28 km ; départs 2027 (Le Puy, Saugues, Solignac ?) non confirmés.
+  - Pilatrail et Volvic Volcanic Experience : date 2027 publiée, mais distances peut-être encore celles de 2026 (VVX : cartes et URL divergent, 114/111 km, 17/15 km). Pilatrail : jour de départ du 92 km à préciser.
+  - Trail des Cabornis : 23 ou 25 km pour Le Canut. Défi Vellave : D+ du Monistrail 250 ou 350 m. Trail Beauzacois : 11 ou 12 km.
+  - Hivernal Trail du Crozet : 40 à 50 % de route. Trail des Pierres Dorées : FFA au 24/10/2027, u-Trail au 27/06 (deux épreuves différentes ?).
+  - Communes de départ : Trail du Haut-Forez (Montarcher), Trail des 6 Burons (Riom-ès-Montagnes), Odyssée Beaujolaise et UTGC (arrivées retenues, Fleurie et Culoz).
+  - Trail de Mozac (19/12/2026) : l'organisateur publie un téléchargement des tracés 2026, qui n'est pas un lien .gpx direct, donc pas récupéré.
+
+## 2026-12-16 — France – Isère, Drôme et Ardèche (zone 1)
+
+- Passage du mercredi (phase d'amorçage) : passage France seulement.
+- Découverte : agenda u-Trail (départements 38, 26 et 07), 188 fiches dont 174 avec une date 2027 annoncée. Vérification sur les sites officiels (ou calendrier FFA, ou page d'inscription officielle), environ 145 pages consultées sur un plafond de 150.
+- **Ajouts : 40 événements**, 137 parcours (Isère 22, Drôme 9, Ardèche 9). **Mises à jour : 1** (champ `department` ajouté à L'Échappée Belle). **Annulations : 0.**
+- **GPX récupérés : 5** (La Beaumontoise 21 km : 21,2 mesurés, 14 km : 13,9, 7 km : 6,6 ; Trail du Gerbier 42 km : 42,0, 18 km : 18,6).
+- Statut « annoncé » : Trail du Circuit de la Sure (page des courses non datée), Challenge Vallée de la Drôme (distances non datées), Les Drayes du Vercors et Boulieu Trail (distances 2026).
+- Sites inaccessibles : Trail des Dolmens (503, u-Trail annonce le 11/01/2027, à revoir vite), Champos Festilac Trail (injoignable), GPX de La Vizilloise (503), page FFA de la Foulée du Saint Joseph (404), page Programme du Challenge Vallée de la Drôme (406).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Pas de date 2027 sur le site officiel : Glandass'Trail, Trail des Sapins, Trail des Champignons, UTMC (site arrêté à « édition 2024 annulée »).
+  - Pas de site officiel trouvé : Trail de Juliau, Taranis Arga Trail, Lamas Trail, Zeoff Diois, Trail du Maquis du Vercors, Trail de Nyons & Baronnies ; Lo San Farcio (seulement l'office de tourisme).
+  - Non vérifiés faute de budget (environ 100) : la plupart des courses dont la date u-Trail est « à confirmer » (Isère notamment : Trail des 7 Laux, Trail de l'Étendard, Oisans Trail Tour, Megavalanche Trail, Grand Duc Chartreuse, Trail des moines, Uriage Trail Belledonne, Trail du Tétras-Lyre, Trail des 3 Brasseries de Chartreuse, Raidlight Winter Trail, Trail Hivernal du Vercors…).
+- **À vérifier à la main :**
+  - Défi de la Muzelle : le site officiel donne le 16 au 20 août 2027 (u-Trail affichait 4 au 10 juillet) ; date officielle retenue.
+  - Ut4M : distances tirées du nom des courses (180, 100, 80, 50, 40, 20 km), D+ et jour de départ non publiés.
+  - Passerelles du Monteynard : deux distances différentes sur le site pour Mine Express et le Petit Train ; commune de départ (Treffort) à confirmer.
+  - Trail du Moucherotte : distances « provisoires » selon l'organisateur. Jarri'Hard : 16 km à la FFA pour 15 000 m.
+  - Trail de Mirmande : ancien bloc de distances encore affiché ; distances du programme 2027 retenues (45, 32, 14, 10 km).
+  - Challenge Vallée de la Drôme : 85 ou 86 km pour la grande course ; Skyrunning et Maquisards écartés faute de distance claire.
+  - Les Drayes du Vercors : distances 2026 du site (12/22/34/55 km) différentes de celles d'u-Trail.
+  - Trail du Dauphiné : départ à Meymans, coordonnées de Beauregard-Baret.
+  - Ardèche Trail La Voie Romaine : Rochebloine 20 ou 23 km (23 retenu). Trail de la Galette : titre de page encore 2026, texte 2027. La Chaussée des Géants : « ultime édition » et « 14e édition reprise par une nouvelle équipe » sur la même page. Boulieu Trail : répartition des courses entre vendredi et samedi à revoir.
+  - Coordonnées approximatives (commune de départ), sauf La Beaumontoise et Trail du Gerbier (départ tiré du GPX).
+
+## 2026-12-15 — France – Haute-Savoie et Savoie (zone 0)
+
+- Passage lancé à la main, un mardi : passage France seulement, pas de passage Europe.
+- Découverte : agenda u-Trail (départements 73 et 74), environ 140 candidats. Vérification sur les sites officiels, environ 130 pages consultées sur un plafond de 150.
+- **Ajouts : 28 événements** (Haute-Savoie 12, Savoie 16). **Mises à jour : 4** (champ `department` ajouté à Maxi-Race, Marathon du Mont-Blanc, La Montagn'Hard et La 6000D, revérifiées le 14/12). **Annulations : 0.**
+- **GPX récupérés : 2** (RunThrough Trails Morzine-Avoriaz : 100K, 100,6 km mesurés ; 10K, 10,4 km mesurés).
+- Statut « annoncé » (distances 2027 à confirmer) : UTMB Mont-Blanc, La Comblorane, Grand Raid 73 et Trail du Grand Duc (distances 2026), Trail du Petit Saint-Bernard, La Grésylienne.
+- Objectif de 50 à 80 non atteint : beaucoup de courses n'ont pas encore de date 2027 publiée par l'organisateur, et le budget de pages était épuisé.
+- Sites inaccessibles : traildusaleve.fr et tourdesglaciersdelavanoise.fr (HTTP 503). Pages njuko (Entrelacs, Grand Raid 3 Vallées) illisibles, car générées en JavaScript. Registration4all (Ultra Tour du Môle) redirige.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 non publiée ou introuvable sur une source officielle : Trail Blanc du Semnoz, Ultra Tour du Môle (le site n'indique que « mai 2027 »), Trail Blanc des Brasses, Trail du Salève (site en erreur 503), Trail du Tour des Fiz (date seulement sur la fiche de l'office de tourisme), Saint-Jeoire Trail Festival, Mésy'Trail, Trail Nivolet-Revard (pas de site officiel trouvé), Entrelacs Run and Trail (page illisible), Aravistrail (le site annonce l'ouverture des inscriptions 2027 au 16 janvier, mais pas la date de course).
+  - UTMB : TDS, MCC et ETC n'ont pas encore de date 2027 ; distances de la CCC et de la PTL non publiées (non ajoutées).
+  - Trail Galibier-Thabor (21 et 22 août 2027) : date officielle, mais les distances n'ont été trouvées que sur followmysport, qui signale ses propres incohérences.
+  - Trail des Dahus Sallanchards : date 2027 incohérente sur le site du club (« samedi 24 et dimanche 26 avril 2027 »).
+  - Les Arcs Star Trail (12 mars 2027) : organisateur non identifié clairement sur la page de la station.
+  - Non vérifiés faute de budget (environ 75) : notamment Ultra-Trail du Haut-Giffre, Trail des Hauts Forts, Trail des Aiguilles Rouges, Trail des Bauges, Trail de la Bambée, Méribel Trail, Tignes Trail, Trail EDF Val Cenis, Val Tho Summit Games, Trail du Granier, Trail du Fort de Tamié, Aix to Peak Trail, Grand Trail du Lac, La Chambérienne, et une cinquantaine de petits trails locaux.
+- **À vérifier à la main :**
+  - UTMB : la page indique un départ de l'UTMB et de la CCC le mercredi 25 août 2027 (inhabituel, semaine décalée par les Mondiaux UCI). Programme complet attendu en décembre.
+  - Organisateur à confirmer pour des pages de station ou d'office de tourisme : Dragonale Givrée, La Comblorane, Trail Blanc de La Rosière, Trail des Grottes, Tour des Glaciers de la Vanoise (SiBo), XTrail Courchevel.
+  - Distances peut-être encore celles de 2026 malgré une page 2027 : Megève Nature Trail, High Trail Vanoise, Trail du Bostet, Trail d'Annecy-Les Glaisins, Trail du Mont Grêle (URL et texte divergent), La Comblorane (XL 42 ou 38 km).
+  - Commune de départ incertaine : Ultra Tour du Beaufortain (arrivée à Queige, départ non lu), Trail du Petit Saint-Bernard (Séez ou Bourg-Saint-Maurice), Trail du Grand Duc (Les Échelles ou Entremont-le-Vieux).
+  - Pierra Menta Été : course par équipe en 3 étapes, 70 km au total.
+  - Coordonnées : approximatives (centre de la commune), sauf RunThrough Morzine-Avoriaz (départ tiré du GPX).
+
+## 2026-12-14 — groupe 0 : Espagne, Portugal, Andorre (+ France)
+
+- Premier passage : les 13 événements de démonstration et leurs 33 GPX ont été supprimés (`demo: false`).
+- **Ajouts : 17 événements** (France 9, Espagne 5, Andorre 1, Italie 1, Suisse 1), 76 parcours. **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 2** (Transgrancanaria Classic 2027 : 127,2 km mesurés pour 126 annoncés ; Marbella Epic Trail 2027 : 65,9 km pour 65,89).
+- Objectif de 30 à 40 non atteint : beaucoup d'organisateurs n'ont pas encore publié leurs infos 2027, et le budget d'environ 60 pages a été atteint.
+- Sites inaccessibles : madeira.utmb.world et saintjacques.utmb.world (HTTP 401), trailmenorca.com et ehunmilak.eus (HTTP 503), tenerifebluetrail.com (page anti-robot), miutmadeira.com/regulations-2027 (404). www.infernaltrail.fr et www.gtpenalara.com ne résolvent pas (domaines devinés, peut-être inexistants).
+- Non ajoutés faute d'infos 2027 complètes sur le site officiel :
+  - UTMB Mont-Blanc (22 au 28 août 2027, distances non publiées) ;
+  - Zegama (« 6 de junio », année et distance non indiquées) ;
+  - Penyagolosa Trails (24 avril 2027, lieu de départ non indiqué) ;
+  - MIUT (24 et 25 avril 2027, distances non publiées) ;
+  - Ultra Pirineu (1er au 3 octobre 2027, distances et lieu non précisés) ;
+  - Grand Raid des Pyrénées (dates 2026 et 2027 mélangées sur la page, ville non indiquée) ;
+  - SaintéLyon 2027 (aucune info) ;
+  - Mação Trail (pas de site officiel trouvé).
+- La procédure a été modifiée pendant ce passage (Suisse, Belgique et Italie désormais prioritaires). Seuls Lavaredo (Italie) et Eiger Ultra Trail (Suisse) ont pu être ajoutés : la limite de pages était presque atteinte, et www.sierrezinal.ch ne résout pas (peut-être hors des domaines autorisés par le réseau de la session). Aucune course belge n'a été ajoutée : seuls des agrégateurs ont été consultés. À reprendre au prochain passage.
+- **À vérifier à la main :**
+  - La Montagn'Hard (ajoutée à la demande du propriétaire) : dates 2027 publiées par l'organisateur (3 et 4 juillet 2027, inscriptions déjà complètes). Départ à Saint-Nicolas-de-Véroce (page « Où se situe la course ? »). Distances (20, 50, 70 et 100 km) sans année précisée, peut-être celles de 2026. D+, horaires et GPX non publiés.
+  - Festival des Templiers : les distances et D+ affichés pourraient être ceux de 2026 ; les dates par course sont déduites des jours de la semaine.
+  - Maxi-Race : le site donne des fourchettes de distance, c'est la borne basse qui est enregistrée.
+  - Restonica et Val d'Aran : dates par course non publiées.
+  - Andorre : dates par course lues sur les cartes de la page d'accueil.
+  - L'Échappée Belle : distances incohérentes sur le site, seuls l'Intégrale et le Maratrail sont gardés.
+  - Ultra Sierra Nevada : le seul GPX publié est celui de 2026, il n'a pas été utilisé.
+  - Coordonnées : approximatives (village) partout sauf pour les deux événements avec GPX.
+
