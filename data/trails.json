@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "events": [
     {
       "id": "trail-de-mozac-2026",
@@ -81,6 +81,33 @@
           "id": "foulees-upiennes-hivernale-2027-10k",
           "name": "10 km",
           "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-01-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "urban-trail-toulouges-2027",
+      "name": "Urban Trail de Toulouges – Souvenir Jean-Claude Moutet",
+      "city": "Toulouges",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.67,
+      "lng": 2.83,
+      "coordsApprox": true,
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "status": "confirmé",
+      "website": "https://www.toulouges.fr/",
+      "source": "https://www.toulouges.fr/urban-trail-de-toulouges-une-edition-2027-placee-sous-le-signe-du-millenaire/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "urban-trail-toulouges-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
           "elevationGain": null,
           "date": "2027-01-03",
           "gpx": null
@@ -279,6 +306,49 @@
       ]
     },
     {
+      "id": "la-romeufontaine-2027",
+      "name": "La RomeuFontaine",
+      "city": "Font-Romeu-Odeillo-Via",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.505,
+      "lng": 2.04,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://trailsdefontromeu.com/",
+      "source": "https://trailsdefontromeu.com/versionhiver-romeu-fontaine/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "la-romeufontaine-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 950,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "la-romeufontaine-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 500,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "la-romeufontaine-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 300,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "lumieres-de-la-muzelle-2027",
       "name": "Les Lumières de la Muzelle",
       "city": "Les Deux Alpes",
@@ -437,6 +507,33 @@
           "name": "Course nature 14 km",
           "distanceKm": 14,
           "elevationGain": 450,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-nocturne-des-rois-2027",
+      "name": "Trail Nocturne des Rois",
+      "city": "Villemur-sur-Tarn",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 43.866,
+      "lng": 1.503,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://chrono-start.fr/Inscription/media/upload/course/5543-1789030418.pdf",
+      "source": "https://chrono-start.fr/Inscription/media/upload/course/5543-1789030418.pdf",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-nocturne-des-rois-2027-13k",
+          "name": "La Gaspard (nocturne) 13,5 km",
+          "distanceKm": 13.5,
+          "elevationGain": 320,
           "date": "2027-01-16",
           "gpx": null
         }
@@ -696,6 +793,33 @@
       ]
     },
     {
+      "id": "trail-de-bize-minervois-2027",
+      "name": "Trail de Bize-Minervois",
+      "city": "Bize-Minervois",
+      "region": "Occitanie",
+      "department": "Aude",
+      "country": "France",
+      "lat": 43.316,
+      "lng": 2.872,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://www.traildebizeminervois.fr/",
+      "source": "https://www.traildebizeminervois.fr/parcours/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-de-bize-minervois-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 720,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "cannes-urban-trail-2027",
       "name": "Cannes Urban Trail",
       "city": "Cannes",
@@ -940,6 +1064,33 @@
           "name": "Petit parcours",
           "distanceKm": 8,
           "elevationGain": 330,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-llupianenque-2027",
+      "name": "La Llupianenque",
+      "city": "Llupia",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.621,
+      "lng": 2.769,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://forms.registration4all.com/EventRegistration/Register_Sport_Event.aspx?EventID=234347&RORG=LSCAL",
+      "source": "https://forms.registration4all.com/EventRegistration/Register_Sport_Event.aspx?EventID=234347&RORG=LSCAL",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "la-llupianenque-2027-13k",
+          "name": "Trail 13,2 km",
+          "distanceKm": 13.2,
+          "elevationGain": null,
           "date": "2027-01-31",
           "gpx": null
         }
@@ -1236,6 +1387,49 @@
       ]
     },
     {
+      "id": "tara-muret-trail-2027",
+      "name": "Tara Muret Trail",
+      "city": "Muret",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 43.462,
+      "lng": 1.327,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://tarahumarasmuretclub.fr/",
+      "source": "https://tarahumarasmuretclub.fr/wp-content/uploads/2026/12/TMT-27-Reglement-12-26.pdf",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "tara-muret-trail-2027-32k",
+          "name": "La Raramuri 32 km",
+          "distanceKm": 32,
+          "elevationGain": 900,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "tara-muret-trail-2027-16k",
+          "name": "La Sierra 16 km",
+          "distanceKm": 16,
+          "elevationGain": 350,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "tara-muret-trail-2027-11k",
+          "name": "La Barranca 11 km",
+          "distanceKm": 11,
+          "elevationGain": 200,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-d-eze-2027",
       "name": "Trail d'Èze",
       "city": "Èze",
@@ -1273,6 +1467,33 @@
           "name": "11K Lou Camin",
           "distanceKm": 11,
           "elevationGain": 600,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-souque-2027",
+      "name": "Trail de la Souque",
+      "city": "Montferrer",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.44,
+      "lng": 2.565,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "annoncé",
+      "website": "https://www.centre-pyrenees-trail.com/montferrer",
+      "source": "https://www.centre-pyrenees-trail.com/inscription",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-de-la-souque-2027-20k",
+          "name": "Trail 20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
           "date": "2027-02-07",
           "gpx": null
         }
@@ -1543,6 +1764,41 @@
       ]
     },
     {
+      "id": "ronda-des-bojos-2027",
+      "name": "Ronda des Bojos",
+      "city": "Vinça",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.645,
+      "lng": 2.527,
+      "coordsApprox": true,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "status": "confirmé",
+      "website": "https://rondadesbojos.com/",
+      "source": "https://rondadesbojos.com/a-propos-des-bojos-de-muntanya/reglement-de-la-course/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "ronda-des-bojos-2027-20k",
+          "name": "Ronda des Bojos 20 km",
+          "distanceKm": 20,
+          "elevationGain": 1000,
+          "date": "2027-02-20",
+          "gpx": null
+        },
+        {
+          "id": "ronda-des-bojos-2027-7k",
+          "name": "Ronda Bomba 7 km",
+          "distanceKm": 7,
+          "elevationGain": 200,
+          "date": "2027-02-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "foulee-croisienne-2027",
       "name": "La Foulée Croisienne",
       "city": "La Croix-Valmer",
@@ -1656,6 +1912,41 @@
           "name": "Alpillette course 10 km",
           "distanceKm": 10,
           "elevationGain": 280,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-ninaute-2027",
+      "name": "Trail Ninaute",
+      "city": "Limoux",
+      "region": "Occitanie",
+      "department": "Aude",
+      "country": "France",
+      "lat": 43.054,
+      "lng": 2.218,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://sudchrono.fr/courses/trail-ninaute/",
+      "source": "https://sudchrono.fr/courses/trail-ninaute/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-ninaute-2027-21k",
+          "name": "Course nature 21 km",
+          "distanceKm": 21,
+          "elevationGain": 800,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-ninaute-2027-12k",
+          "name": "Course nature 12 km",
+          "distanceKm": 12,
+          "elevationGain": 530,
           "date": "2027-02-28",
           "gpx": null
         }
@@ -1999,6 +2290,49 @@
       ]
     },
     {
+      "id": "trail-du-bassac-2027",
+      "name": "Trail du Bassac",
+      "city": "Colomiers",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 43.611,
+      "lng": 1.335,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.boulevardsdecolomiers.fr/boucle-de-bassac/presentation",
+      "source": "https://www.boulevardsdecolomiers.fr/boucle-de-bassac/presentation",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-du-bassac-2027-10k-nocturne",
+          "name": "Course nocturne 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bassac-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 250,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bassac-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "forez-trails-2027",
       "name": "Forez Trails",
       "city": "Augerolles",
@@ -2287,6 +2621,88 @@
           "distanceKm": 42,
           "elevationGain": 1700,
           "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-fontfroide-2027",
+      "name": "Trail de Fontfroide",
+      "city": "Narbonne",
+      "region": "Occitanie",
+      "department": "Aude",
+      "country": "France",
+      "lat": 43.184,
+      "lng": 3.004,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.traildefontfroide.com/",
+      "source": "https://www.traildefontfroide.com/les-courses",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-de-fontfroide-2027-55k",
+          "name": "Trail des Cisterciens 55 km",
+          "distanceKm": 55,
+          "elevationGain": 2000,
+          "gpx": null
+        },
+        {
+          "id": "trail-de-fontfroide-2027-38k",
+          "name": "Trail de Fontfroide 38 km",
+          "distanceKm": 38,
+          "elevationGain": 1300,
+          "gpx": null
+        },
+        {
+          "id": "trail-de-fontfroide-2027-17k",
+          "name": "Trail de la Narbonnaise 17 km",
+          "distanceKm": 17,
+          "elevationGain": 700,
+          "gpx": null
+        },
+        {
+          "id": "trail-de-fontfroide-2027-10k",
+          "name": "Ronde des Cistes 10 km",
+          "distanceKm": 10,
+          "elevationGain": 350,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-resistants-2027",
+      "name": "Trail des Résistants",
+      "city": "Castelnau-Durban",
+      "region": "Occitanie",
+      "department": "Ariège",
+      "country": "France",
+      "lat": 42.999,
+      "lng": 1.34,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "status": "annoncé",
+      "website": "https://www.traildesresistants.fr/",
+      "source": "https://www.traildesresistants.fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-des-resistants-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-resistants-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-03-13",
           "gpx": null
         }
       ]
@@ -2848,6 +3264,49 @@
       ]
     },
     {
+      "id": "irreduc-trail-cazeres-2027",
+      "name": "Irréduc'trail de Cazères",
+      "city": "Cazères",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 43.207,
+      "lng": 1.087,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://cazeres-trail.jimdofree.com/",
+      "source": "https://cazeres-trail.jimdofree.com/programme-et-parcours/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "irreduc-trail-cazeres-2027-28k",
+          "name": "Trail 28 km",
+          "distanceKm": 28,
+          "elevationGain": 850,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "irreduc-trail-cazeres-2027-19k",
+          "name": "Trail 19 km",
+          "distanceKm": 19,
+          "elevationGain": 540,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "irreduc-trail-cazeres-2027-10k",
+          "name": "Trail 10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ronde-des-chateaux-2027",
       "name": "La Ronde des Châteaux",
       "city": "Seyssuel",
@@ -2877,6 +3336,49 @@
           "name": "Course nature 17 km",
           "distanceKm": 17,
           "elevationGain": 480,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-collioure-2027",
+      "name": "Trail de Collioure",
+      "city": "Collioure",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.525,
+      "lng": 3.083,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.centre-pyrenees-trail.com/trail-collioure",
+      "source": "https://www.centre-pyrenees-trail.com/_files/ugd/fc5ee5_9460ca09c27e44879f71b1c35e4bcef0.pdf",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-de-collioure-2027-22k",
+          "name": "Trail long 22 km",
+          "distanceKm": 22,
+          "elevationGain": 1111,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-collioure-2027-14k",
+          "name": "Trail 14 km",
+          "distanceKm": 14,
+          "elevationGain": 710,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-collioure-2027-8k",
+          "name": "Course 8 km",
+          "distanceKm": 8,
+          "elevationGain": 270,
           "date": "2027-03-21",
           "gpx": null
         }
@@ -2920,6 +3422,57 @@
           "name": "La Cuers Nature 11 km",
           "distanceKm": 11,
           "elevationGain": 350,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-digne-d-aval-2027",
+      "name": "Trail de La Digne d'Aval",
+      "city": "La Digne-d'Aval",
+      "region": "Occitanie",
+      "department": "Aude",
+      "country": "France",
+      "lat": 43.043,
+      "lng": 2.17,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://valleeducougaing.wixsite.com/trail-digne-aval",
+      "source": "https://valleeducougaing.wixsite.com/trail-digne-aval",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-de-la-digne-d-aval-2027-25k",
+          "name": "Trail 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1200,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-digne-d-aval-2027-16k",
+          "name": "Trail 16 km",
+          "distanceKm": 16,
+          "elevationGain": 800,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-digne-d-aval-2027-10k",
+          "name": "Trail 10 km",
+          "distanceKm": 10,
+          "elevationGain": 450,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-digne-d-aval-2027-6k",
+          "name": "Trail 6 km",
+          "distanceKm": 6,
+          "elevationGain": 110,
           "date": "2027-03-21",
           "gpx": null
         }
@@ -3655,6 +4208,41 @@
           "distanceKm": 12,
           "elevationGain": 390,
           "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "pibeste-integral-2027",
+      "name": "Pibeste Intégral",
+      "city": "Argelès-Gazost",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "country": "France",
+      "lat": 43.003,
+      "lng": -0.099,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "annoncé",
+      "website": "https://www.pibeste-integral.com/",
+      "source": "https://www.pibeste-integral.com/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "pibeste-integral-2027-24k",
+          "name": "Intégrale 24 km",
+          "distanceKm": 24,
+          "elevationGain": 1750,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "pibeste-integral-2027-12k",
+          "name": "Balcons 12 km",
+          "distanceKm": 12,
+          "elevationGain": 400,
+          "date": "2027-04-10",
           "gpx": null
         }
       ]
@@ -4423,6 +5011,57 @@
       ]
     },
     {
+      "id": "trail-quillan-2027",
+      "name": "Trail Quillan",
+      "city": "Quillan",
+      "region": "Occitanie",
+      "department": "Aude",
+      "country": "France",
+      "lat": 42.875,
+      "lng": 2.185,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.trail-quillan.com/",
+      "source": "https://www.trail-quillan.com/trail-quillan/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-quillan-2027-45k",
+          "name": "Trail 45 km",
+          "distanceKm": 45,
+          "elevationGain": 3000,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-quillan-2027-30k",
+          "name": "Trail 30 km",
+          "distanceKm": 30,
+          "elevationGain": 1750,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-quillan-2027-18k",
+          "name": "Trail 18 km",
+          "distanceKm": 18,
+          "elevationGain": 850,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-quillan-2027-11k",
+          "name": "Trail 11 km nocturne",
+          "distanceKm": 11,
+          "elevationGain": 350,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "courir-a-peynier-2027",
       "name": "Courir et marcher à Peynier",
       "city": "Peynier",
@@ -4487,6 +5126,68 @@
           "name": "Le Tour des Prés 12 km",
           "distanceKm": 11.4,
           "elevationGain": 370,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-dingos-2027",
+      "name": "Trail des Dingos",
+      "city": "Bruguières",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 43.725,
+      "lng": 1.41,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://ddx-dingos-de-xeraco.assoconnect.com/page/1917488-les-courses-et-trails",
+      "source": "https://ddx-dingos-de-xeraco.assoconnect.com/page/1917488-les-courses-et-trails",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-des-dingos-2027-20k",
+          "name": "Trail 20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-dingos-2027-10k",
+          "name": "Trail 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-gypaetes-2027",
+      "name": "Trail des Gypaètes",
+      "city": "Lourdes",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "country": "France",
+      "lat": 43.095,
+      "lng": -0.046,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "annoncé",
+      "website": "https://trailgypaeteslourdes.com/",
+      "source": "https://trailgypaeteslourdes.com/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-des-gypaetes-2027-31k",
+          "name": "31 km",
+          "distanceKm": 31,
+          "elevationGain": 2100,
           "date": "2027-04-25",
           "gpx": null
         }
@@ -5145,6 +5846,82 @@
       ]
     },
     {
+      "id": "trail-de-la-barousse-2027",
+      "name": "Trail de la Barousse",
+      "city": "Ferrère",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "country": "France",
+      "lat": 42.938,
+      "lng": 0.522,
+      "coordsApprox": true,
+      "startDate": "2027-05-14",
+      "endDate": "2027-05-16",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://www.traildebarousse.com/",
+      "source": "https://www.traildebarousse.com/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-de-la-barousse-2027-44k-tourroc",
+          "name": "Le Tourroc 44 km",
+          "distanceKm": 44,
+          "elevationGain": 3100,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-barousse-2027-25k",
+          "name": "Le Robuste 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1700,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-barousse-2027-16k",
+          "name": "Le Petit Hardu 16 km",
+          "distanceKm": 16,
+          "elevationGain": 1100,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-barousse-2027-13k-canitrail",
+          "name": "Cani'Trail 13,5 km",
+          "distanceKm": 13.5,
+          "elevationGain": 650,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-barousse-2027-44k-resistants",
+          "name": "Les Résistants 44 km",
+          "distanceKm": 44,
+          "elevationGain": 2900,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-barousse-2027-28k",
+          "name": "Le Gouhouroun 28 km",
+          "distanceKm": 28,
+          "elevationGain": 1300,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-barousse-2027-15k",
+          "name": "Le Lacquet 15 km",
+          "distanceKm": 15,
+          "elevationGain": 600,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grappes-provencales-2027",
       "name": "Les Grappes Provençales",
       "city": "Rousset",
@@ -5786,6 +6563,42 @@
       ]
     },
     {
+      "id": "vallespir-skyrace-2027",
+      "name": "Vallespir Skyrace",
+      "city": "Amélie-les-Bains-Palalda",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.47116,
+      "lng": 2.66966,
+      "coordsApprox": false,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-23",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://www.vallespir-skyrace.com/",
+      "source": "https://www.vallespir-skyrace.com/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "vallespir-skyrace-2027-22k",
+          "name": "Vallespir Skyrace 22 km",
+          "distanceKm": 22,
+          "elevationGain": 1850,
+          "gpx": "data/gpx/vallespir-skyrace-2027-22k.gpx",
+          "gpxSource": "https://9b6a9fbb-25da-486d-a64a-79cd81919875.filesusr.com/ugd/fc5ee5_e1fff3a2e9564043be130ee039515b40.gpx?dn=Vallespir_Skyrace_.gpx"
+        },
+        {
+          "id": "vallespir-skyrace-2027-10k",
+          "name": "Trail de Santa Engracia 10 km",
+          "distanceKm": 10,
+          "elevationGain": 600,
+          "gpx": "data/gpx/vallespir-skyrace-2027-10k.gpx",
+          "gpxSource": "https://9b6a9fbb-25da-486d-a64a-79cd81919875.filesusr.com/ugd/fc5ee5_e19b0bf539d34593a8306778faeaeb13.gpx?dn=trail_10km_officiel_2025-21462320-1748023523-796.gpx"
+        }
+      ]
+    },
+    {
       "id": "beaujol-trail-morgon-2027",
       "name": "Beaujol'Trail Morgon",
       "city": "Villié-Morgon",
@@ -5865,6 +6678,49 @@
           "id": "traversee-vinsoise-2027-8k",
           "name": "8 km",
           "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-sentiers-de-la-campane-2027",
+      "name": "Les Sentiers de la Campane",
+      "city": "Narbonne",
+      "region": "Occitanie",
+      "department": "Aude",
+      "country": "France",
+      "lat": 43.184,
+      "lng": 3.004,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://lessentiersdelacampane.fr/",
+      "source": "https://lessentiersdelacampane.fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "les-sentiers-de-la-campane-2027-21k",
+          "name": "Trail 21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "les-sentiers-de-la-campane-2027-12k",
+          "name": "Trail 12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "les-sentiers-de-la-campane-2027-5k",
+          "name": "Trail 5 km",
+          "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-05-23",
           "gpx": null
@@ -5977,6 +6833,40 @@
       ]
     },
     {
+      "id": "trail-de-mons-2027",
+      "name": "Trail de Mons",
+      "city": "Mons",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 43.614,
+      "lng": 1.572,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "http://www.traildemons31.fr/",
+      "source": "http://www.traildemons31.fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-de-mons-2027-22k",
+          "name": "La Seillonne 22 km",
+          "distanceKm": 22,
+          "elevationGain": 500,
+          "gpx": null
+        },
+        {
+          "id": "trail-de-mons-2027-14k",
+          "name": "La Pigasse 14 km",
+          "distanceKm": 14,
+          "elevationGain": 250,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-thoiry-reculet-2027",
       "name": "Trail Thoiry Reculet",
       "city": "Thoiry",
@@ -6059,6 +6949,93 @@
         }
       ],
       "department": "Haute-Savoie"
+    },
+    {
+      "id": "trails-du-hautacam-2027",
+      "name": "Trails du Hautacam",
+      "city": "Beaucens",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "country": "France",
+      "lat": 42.97956,
+      "lng": -0.06854,
+      "coordsApprox": false,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "status": "confirmé",
+      "website": "https://www.trails-hautacam.com/",
+      "source": "https://www.trails-hautacam.com/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trails-du-hautacam-2027-70k",
+          "name": "Trail du Hautacam 70 km",
+          "distanceKm": 70,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": "data/gpx/trails-du-hautacam-2027-70k.gpx",
+          "gpxSource": "https://www.trails-hautacam.com/files/29/70km/29/Trail-Hautacam-70-km.gpx"
+        },
+        {
+          "id": "trails-du-hautacam-2027-45k",
+          "name": "Trail du Hautacam 45 km",
+          "distanceKm": 45,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": "data/gpx/trails-du-hautacam-2027-45k.gpx",
+          "gpxSource": "https://www.trails-hautacam.com/files/28/45km/13/Trail-Hautacam-45-km.gpx"
+        },
+        {
+          "id": "trails-du-hautacam-2027-24k",
+          "name": "Trail du Hautacam 24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": "data/gpx/trails-du-hautacam-2027-24k.gpx",
+          "gpxSource": "https://www.trails-hautacam.com/files/27/24km/30/Trail-Hautacam-24-km.gpx"
+        }
+      ]
+    },
+    {
+      "id": "biscoteaux-trail-2027",
+      "name": "BisCoteaux Trail",
+      "city": "Vigoulet-Auzil",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 43.506,
+      "lng": 1.453,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://biscoteaux-trail.fr/",
+      "source": "https://biscoteaux-trail.fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "biscoteaux-trail-2027-25k",
+          "name": "Grand BisCoteaux Trail 25 km",
+          "distanceKm": 25,
+          "elevationGain": 600,
+          "gpx": null
+        },
+        {
+          "id": "biscoteaux-trail-2027-11k",
+          "name": "Moyen BisCoteaux Trail 11 km",
+          "distanceKm": 11,
+          "elevationGain": 300,
+          "gpx": null
+        },
+        {
+          "id": "biscoteaux-trail-2027-5k",
+          "name": "Petit BisCoteaux Trail 5 km",
+          "distanceKm": 5,
+          "elevationGain": 68,
+          "gpx": null
+        }
+      ]
     },
     {
       "id": "course-des-cascades-2027",
@@ -6357,6 +7334,47 @@
           "distanceKm": 8,
           "elevationGain": 300,
           "date": "2027-06-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-cagire-2027",
+      "name": "Trail du Cagire",
+      "city": "Juzet-d'Izaut",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 42.978,
+      "lng": 0.76,
+      "coordsApprox": true,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://www.lesgalopinsducagire.fr/le-trail-du-cagire/",
+      "source": "https://www.lesgalopinsducagire.fr/le-trail-du-cagire/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-du-cagire-2027-29k",
+          "name": "La Grande Boucle 29 km",
+          "distanceKm": 29,
+          "elevationGain": 1900,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-cagire-2027-18k",
+          "name": "Le Parcours des Crêtes 18 km",
+          "distanceKm": 18,
+          "elevationGain": 1350,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-cagire-2027-10k",
+          "name": "La Cabane de Cagire 10 km",
+          "distanceKm": 10,
+          "elevationGain": 780,
           "gpx": null
         }
       ]
@@ -6750,6 +7768,65 @@
       ]
     },
     {
+      "id": "font-romeu-nature-trail-2027",
+      "name": "Font-Romeu Nature Trail",
+      "city": "Font-Romeu-Odeillo-Via",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.505,
+      "lng": 2.04,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-20",
+      "status": "confirmé",
+      "website": "https://trailsdefontromeu.com/",
+      "source": "https://trailsdefontromeu.com/versionete-font-romeu-nature-trail/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "font-romeu-nature-trail-2027-42k",
+          "name": "Marathon du Carlit 42,5 km",
+          "distanceKm": 42.5,
+          "elevationGain": 1900,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "font-romeu-nature-trail-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 1050,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "font-romeu-nature-trail-2027-16k",
+          "name": "Trail de la Calme 16 km",
+          "distanceKm": 16,
+          "elevationGain": 680,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "font-romeu-nature-trail-2027-13k",
+          "name": "Trail de la Gallinera 13 km",
+          "distanceKm": 13,
+          "elevationGain": 450,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "font-romeu-nature-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 260,
+          "date": "2027-06-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "drayes-du-vercors-2027",
       "name": "Les Drayes du Vercors",
       "city": "La Chapelle-en-Vercors",
@@ -7109,6 +8186,57 @@
       ]
     },
     {
+      "id": "trail-des-3-pics-2027",
+      "name": "Trail des 3 Pics",
+      "city": "Arbas",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 42.996,
+      "lng": 0.908,
+      "coordsApprox": true,
+      "startDate": "2027-06-27",
+      "endDate": "2027-06-27",
+      "status": "confirmé",
+      "website": "https://www.les3pics.fr/",
+      "source": "https://www.les3pics.fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-des-3-pics-2027-52k",
+          "name": "T3P XL 52 km",
+          "distanceKm": 52,
+          "elevationGain": 3500,
+          "date": "2027-06-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-pics-2027-34k",
+          "name": "T3P L 34 km",
+          "distanceKm": 34,
+          "elevationGain": 2200,
+          "date": "2027-06-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-pics-2027-22k",
+          "name": "T3P M 22,5 km",
+          "distanceKm": 22.5,
+          "elevationGain": 1410,
+          "date": "2027-06-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-pics-2027-10k",
+          "name": "T3P S 10 km",
+          "distanceKm": 10,
+          "elevationGain": 500,
+          "date": "2027-06-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "pierra-menta-ete-2027",
       "name": "ASICS Pierra Menta Été",
       "city": "Beaufort",
@@ -7205,6 +8333,73 @@
           "distanceKm": 25,
           "elevationGain": null,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "luchon-aneto-trail-2027",
+      "name": "Luchon Aneto Trail",
+      "city": "Bagnères-de-Luchon",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 42.79,
+      "lng": 0.594,
+      "coordsApprox": true,
+      "startDate": "2027-07-02",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://www.luchonanetotrail.fr/",
+      "source": "https://www.luchonanetotrail.fr/copie-de-r%C3%A8glement-2026",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "luchon-aneto-trail-2027-85k",
+          "name": "L'Ultra LAT 85 km",
+          "distanceKm": 85,
+          "elevationGain": 5300,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "luchon-aneto-trail-2027-65k",
+          "name": "La Route 3404 65 km",
+          "distanceKm": 65,
+          "elevationGain": 4400,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "luchon-aneto-trail-2027-42k",
+          "name": "40 Oô-Pyrénées 42 km",
+          "distanceKm": 42,
+          "elevationGain": 2600,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "luchon-aneto-trail-2027-45k",
+          "name": "La Vénasque 45 km",
+          "distanceKm": 45,
+          "elevationGain": 2800,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "luchon-aneto-trail-2027-21k",
+          "name": "La K-Bour 21 km",
+          "distanceKm": 21,
+          "elevationGain": 1300,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "luchon-aneto-trail-2027-10k",
+          "name": "La Dika 10 km",
+          "distanceKm": 10,
+          "elevationGain": 500,
+          "date": "2027-07-04",
           "gpx": null
         }
       ]
@@ -7980,6 +9175,60 @@
       ]
     },
     {
+      "id": "ultrariege-2027",
+      "name": "UltrAriège",
+      "city": "Ax-les-Thermes",
+      "region": "Occitanie",
+      "department": "Ariège",
+      "country": "France",
+      "lat": 42.719,
+      "lng": 1.838,
+      "coordsApprox": true,
+      "startDate": "2027-07-16",
+      "endDate": "2027-07-18",
+      "status": "confirmé",
+      "website": "https://ultrariege.fr/",
+      "source": "https://ultrariege.fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "ultrariege-2027-170k",
+          "name": "170 km",
+          "distanceKm": 170,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "ultrariege-2027-105k",
+          "name": "105 km",
+          "distanceKm": 105,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "ultrariege-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "ultrariege-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "ultrariege-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-melezes-du-mercantour-2027",
       "name": "Trail des Mélèzes du Mercantour",
       "city": "Colmars",
@@ -8026,6 +9275,33 @@
         }
       ],
       "distancesEdition": 2026
+    },
+    {
+      "id": "ultra-sud-canigou-montagne-2027",
+      "name": "Ultra Sud Canigou Montagne",
+      "city": "Prats-de-Mollo-la-Preste",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.404,
+      "lng": 2.479,
+      "coordsApprox": true,
+      "startDate": "2027-07-17",
+      "endDate": "2027-07-17",
+      "status": "confirmé",
+      "website": "https://www.vallespir-sudcanigo.com/",
+      "source": "https://www.centre-pyrenees-trail.com/_files/ugd/fc5ee5_afad9a0bfae8443baa2f348f502272f0.pdf",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "ultra-sud-canigou-montagne-2027-60k",
+          "name": "Ultra 60 km",
+          "distanceKm": 60,
+          "elevationGain": 2600,
+          "date": "2027-07-17",
+          "gpx": null
+        }
+      ]
     },
     {
       "id": "ultra-tour-du-beaufortain-2027",
@@ -8182,6 +9458,42 @@
       "department": "Savoie"
     },
     {
+      "id": "trail-du-louron-2027",
+      "name": "Trail du Louron",
+      "city": "Génos",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "country": "France",
+      "lat": 42.812,
+      "lng": 0.414,
+      "coordsApprox": true,
+      "startDate": "2027-08-06",
+      "endDate": "2027-08-07",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://www.transpyros.fr/traildulouron/trail-du-louron",
+      "source": "https://www.transpyros.fr/traildulouron/trail-du-louron",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-du-louron-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 1600,
+          "date": "2027-08-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-louron-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 800,
+          "date": "2027-08-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-6-burons-2027",
       "name": "Trail des 6 Burons",
       "city": "Riom-ès-Montagnes",
@@ -8225,6 +9537,67 @@
       ]
     },
     {
+      "id": "challenge-du-montcalm-2027",
+      "name": "Challenge du Montcalm",
+      "city": "Auzat",
+      "region": "Occitanie",
+      "department": "Ariège",
+      "country": "France",
+      "lat": 42.766,
+      "lng": 1.48,
+      "coordsApprox": true,
+      "startDate": "2027-08-12",
+      "endDate": "2027-08-15",
+      "status": "confirmé",
+      "website": "https://www.challenge-du-montcalm.com/",
+      "source": "https://www.challenge-du-montcalm.com/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "challenge-du-montcalm-2027-109k",
+          "name": "PICaPICA 109 km",
+          "distanceKm": 109,
+          "elevationGain": 11500,
+          "gpx": null
+        },
+        {
+          "id": "challenge-du-montcalm-2027-70k",
+          "name": "PicAriège 70 km",
+          "distanceKm": 70,
+          "elevationGain": 7000,
+          "gpx": null
+        },
+        {
+          "id": "challenge-du-montcalm-2027-40k",
+          "name": "Marathon du Montcalm 40 km",
+          "distanceKm": 40,
+          "elevationGain": 2750,
+          "gpx": null
+        },
+        {
+          "id": "challenge-du-montcalm-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "challenge-du-montcalm-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "challenge-du-montcalm-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "defi-de-la-muzelle-2027",
       "name": "Le Défi de la Muzelle",
       "city": "Les Deux Alpes",
@@ -8255,6 +9628,81 @@
           "distanceKm": 50,
           "elevationGain": 3100,
           "date": "2027-08-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "grand-raid-des-pyrenees-2027",
+      "name": "Grand Raid des Pyrénées",
+      "city": "Vielle-Aure",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "country": "France",
+      "lat": 42.829,
+      "lng": 0.327,
+      "coordsApprox": true,
+      "startDate": "2027-08-18",
+      "endDate": "2027-08-22",
+      "status": "confirmé",
+      "website": "https://www.grandraidpyrenees.com/fr/",
+      "source": "https://www.grandraidpyrenees.com/fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "grand-raid-des-pyrenees-2027-160k",
+          "name": "Ultra Tour 160 km",
+          "distanceKm": 160,
+          "elevationGain": 10000,
+          "date": "2027-08-20",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-pyrenees-2027-120k",
+          "name": "Tour des Cirques 120 km",
+          "distanceKm": 120,
+          "elevationGain": 7000,
+          "date": "2027-08-20",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-pyrenees-2027-80k",
+          "name": "Tour des Lacs 80 km",
+          "distanceKm": 80,
+          "elevationGain": 5000,
+          "date": "2027-08-21",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-pyrenees-2027-60k",
+          "name": "Tour du Moudang 60 km",
+          "distanceKm": 60,
+          "elevationGain": 3600,
+          "date": "2027-08-19",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-pyrenees-2027-50k",
+          "name": "Tour du Bastan 50 km",
+          "distanceKm": 50,
+          "elevationGain": 3000,
+          "date": "2027-08-19",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-pyrenees-2027-40k-gela",
+          "name": "Tour de la Gela 40 km",
+          "distanceKm": 40,
+          "elevationGain": 3400,
+          "date": "2027-08-19",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-pyrenees-2027-40k-neouvielle",
+          "name": "Tour du Néouvielle 40 km",
+          "distanceKm": 40,
+          "elevationGain": 2400,
+          "date": "2027-08-20",
           "gpx": null
         }
       ]
@@ -8798,6 +10246,54 @@
       ]
     },
     {
+      "id": "100-miles-pyrenees-mediterranee-2027",
+      "name": "100 Miles Pyrénées Méditerranée",
+      "city": "Bolquère",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "country": "France",
+      "lat": 42.51852,
+      "lng": 2.06668,
+      "coordsApprox": false,
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-03",
+      "status": "confirmé",
+      "website": "https://www.100miles-pyrenees-mediterranee.org/",
+      "source": "https://www.100miles-pyrenees-mediterranee.org/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "100-miles-pyrenees-mediterranee-2027-175k",
+          "name": "Le 100 Miles 175 km",
+          "distanceKm": 175,
+          "elevationGain": 7670,
+          "gpx": "data/gpx/100-miles-pyrenees-mediterranee-2027-175k.gpx",
+          "gpxSource": "https://91c76088-45e2-49df-a249-561b79bc358a.filesusr.com/ugd/fc5ee5_7b9fede56ffd4a179c540a228f50b6ee.gpx?dn=100miles_2026-27-09.gpx"
+        },
+        {
+          "id": "100-miles-pyrenees-mediterranee-2027-117k",
+          "name": "La Grande Traversée 117 km",
+          "distanceKm": 117,
+          "elevationGain": 5566,
+          "gpx": null
+        },
+        {
+          "id": "100-miles-pyrenees-mediterranee-2027-73k",
+          "name": "La Traversée 73 km",
+          "distanceKm": 73,
+          "elevationGain": 3600,
+          "gpx": null
+        },
+        {
+          "id": "100-miles-pyrenees-mediterranee-2027-36k",
+          "name": "Les Foulées des Albères 36 km",
+          "distanceKm": 36,
+          "elevationGain": 1700,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "boulieu-trail-2027",
       "name": "Boulieu Trail",
       "city": "Boulieu-lès-Annonay",
@@ -8974,6 +10470,49 @@
           "name": "9 km",
           "distanceKm": 9,
           "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-petites-pyrenees-2027",
+      "name": "Trail des Petites Pyrénées",
+      "city": "Arnaud-Guilhem",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "country": "France",
+      "lat": 43.148,
+      "lng": 0.893,
+      "coordsApprox": true,
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-03",
+      "status": "confirmé",
+      "website": "https://traildespetitespyrenees.fr/",
+      "source": "https://traildespetitespyrenees.fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "trail-des-petites-pyrenees-2027-35k",
+          "name": "La Graillouteuse 35 km",
+          "distanceKm": 35,
+          "elevationGain": 1000,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-petites-pyrenees-2027-25k",
+          "name": "La Gargouille 25 km",
+          "distanceKm": 25,
+          "elevationGain": 800,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-petites-pyrenees-2027-12k",
+          "name": "La Débouleuse 12 km",
+          "distanceKm": 12,
+          "elevationGain": 260,
           "date": "2027-10-03",
           "gpx": null
         }
@@ -9495,6 +11034,80 @@
           "distanceKm": 10,
           "elevationGain": 340,
           "date": "2027-10-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "grand-raid-des-cathares-2027",
+      "name": "Grand Raid des Cathares",
+      "city": "Carcassonne",
+      "region": "Occitanie",
+      "department": "Aude",
+      "country": "France",
+      "lat": 43.213,
+      "lng": 2.353,
+      "coordsApprox": true,
+      "startDate": "2027-10-28",
+      "endDate": "2027-10-30",
+      "status": "confirmé",
+      "website": "https://www.grandraid-cathares.fr/",
+      "source": "https://www.grandraid-cathares.fr/",
+      "lastVerified": "2026-12-20",
+      "races": [
+        {
+          "id": "grand-raid-des-cathares-2027-161k",
+          "name": "Grand Raid des Cathares 161 km",
+          "distanceKm": 161,
+          "elevationGain": 7000,
+          "date": "2027-10-28",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-cathares-2027-101k",
+          "name": "Raid des Bogomiles 101 km",
+          "distanceKm": 101,
+          "elevationGain": 4300,
+          "date": "2027-10-29",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-cathares-2027-85k",
+          "name": "Raid des Troubadours 85 km",
+          "distanceKm": 85,
+          "elevationGain": 3200,
+          "date": "2027-10-29",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-cathares-2027-63k",
+          "name": "Trail des Hérétiques 63 km",
+          "distanceKm": 63,
+          "elevationGain": 2700,
+          "date": "2027-10-30",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-cathares-2027-42k",
+          "name": "Trail des Colombes 42 km",
+          "distanceKm": 42,
+          "elevationGain": 1300,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-cathares-2027-25k",
+          "name": "Trail des Patarins 25 km",
+          "distanceKm": 25,
+          "elevationGain": 850,
+          "date": "2027-10-29",
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-des-cathares-2027-12k",
+          "name": "Trail nocturne du château comtal 12 km",
+          "distanceKm": 12,
+          "elevationGain": 250,
+          "date": "2027-10-29",
           "gpx": null
         }
       ]
