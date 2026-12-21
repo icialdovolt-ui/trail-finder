@@ -2,6 +2,28 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-21 — France – Occitanie hors Pyrénées (zone 6)
+
+- Passage du lundi (phase d'amorçage) : passage France, puis passage Europe (entrée séparée).
+- Découverte : agenda u-Trail (départements 34, 30, 48, 12, 81, 46, 32, 82 ; crawl-delay de 3 s respecté) et recherches web. Vérification sur les sites officiels ou les pages d'inscription et de chronométrage officielles (chrono-start, kms.fr, ats-sport, pyreneeschrono, règlements PDF). Environ 144 pages consultées sur un plafond de 150. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 38 événements**, 127 parcours (Hérault 9, Gard 9, Aveyron 6, Tarn 4, Lot 4, Gers 3, Lozère 2, Tarn-et-Garonne 1). Dont Urban Trail de Montpellier, Nîmes Urban Trail, Festa Trail Pic Saint-Loup, Trans Aubrac, Lozère Trail, Tarn Valley Trail, Trail des Ruthènes, Ultra Trail des Fontaines, NéanderTrail de Bruniquel. **Mises à jour : 1** (champ `department` « Aveyron » ajouté au Festival des Templiers, revérifié le 14/12). **Annulations : 0.**
+- **GPX récupérés : 4**, tous pour l'AlbaTrail : 61 km (60,8 km mesurés), 27 km (26,7), 15 km (14,8), 8 km (8,5). Le site ne publie pas de distances : celles de la base sont mesurées sur ces GPX officiels (fichiers nommés « 2026 »), D+ non renseignés.
+- Statut « annoncé » : Trail de Grabels, AlbaTrail, Trail Margeride, Fest'Trail Causses & Rougier (distances 2026).
+- Retirés avant publication (règle « ne rien déduire ») : Trail du Lou (L'Honor-de-Cos, « dimanche 23 mai » sans année sur la page officielle), Randon'Nuit (lieu absent de la page du club, seulement sur u-Trail).
+- Sites inaccessibles : trailenaubrac.com (502), njuko du Grand Trail des Cadourques (JavaScript), pavietrail.com (réponse vide).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Pas de date 2027 officielle : Trail de Clamouse, Trail de Pignan, Trails de la Factrice, Grand Trail Cévenol, Trail en Terres d'Oc, Trail Hivernal du Lévezou, Festival des Hospitaliers, EkipTrail de Rodelle, Desperado Trail, Trail des Bartàs, Estivale des Fontaines, Trail de l'Aqueduc, Ultra Trail Causses et Vallées, **Grand Trail des Cadourques** (gros événement, inscription 2027 ouverte mais illisible).
+  - Pas de site officiel trouvé : Trail du Roc de la Lune, Mont Bouquet Trail, Course nocturne de Montsalès, Zinzin Ultra-Trail, Trail de la Tieule (Facebook seul), Trail du vignoble gaillacois, Printemps de l'ACVR (lien athle.fr seul), Collines du Diable, Angélus Trail, Cabri-Mountain Trail, Trail des Trois Rocs. Gers : Lou Coursayres dè l'Armagnac, Nogarun, Vasco Trail, Leitora Trail, Trail des 3 Étoiles, DaimGuerie, Trail des Mousquetaires, Pavie Trail (dates seulement au calendrier du comité départemental).
+  - Non vérifiés faute de budget (environ 60) : **34/30** Trail du Veydrac, Vailhau'trail, Éléphants d'Hannibal, Trail du Somail, Trail des Avens, Trail du Mont-Aigoual, Montée des 4000 Marches… **12/48/81** Via Aurea, Trail du Rouergue, Trail de Najac, Trail des Gorges du Tarn, Trail Cordais, Trail de Grésigne, Girou Trail… **46/82** Trail du Facteur, Trail Perché de Calvignac, Festitrail…
+  - Exclus : route (Ronde de la TAM, Marathon d'Albi, Marathon de Montauban…), formats en durée (backyards de Caveirac, Poulx, Teulat, Cap Découverte, Cahors, Terrides ; Bruniquel Origine Trail), multisport (OWIRUN), randonnées et marches.
+- **À vérifier à la main :**
+  - Dates officielles différentes de u-Trail (officielles retenues) : Trail de Coutach 31/01 (u-Trail 24/01), Saint-Roch de Caveirac 24/04 (u-Trail 16/01), Festa Trail 21-23/05 (u-Trail 15-16/05).
+  - Trail des Ruthènes : 55 km annoncé « dimanche 08/02/2027 » (coquille probable), date de ce parcours laissée vide. Saint Lau'Run : commune de départ supposée d'après le nom (page KMS sans lieu).
+  - Festa Trail : Marathon de l'Hortus 45 ou 44 km. Céven'Trail : source = règlement 2027 PDF, qui cite aussi 101 km pour l'ultra. Lozère Trail : 27 ou 25 km, SkyRace 25 ou 24 km. Trail des Forgerons : D+ du 30 km 900 m (u-Trail : 1000).
+  - D+ ou jour de chaque parcours non publiés : Terrasses du Lodévois, Lozère Trail, Trail de la Cité de Pierres, Tarn Valley Trail (le 100 km part de Quézac, Lozère), UTDF. Le Trailou : distances sous un intitulé « 2025 ». Trail des Pompiers de Cologne : départ 9 h 30 ou 9 h.
+  - GPX officiels repérés mais non téléchargés (budget) : Trail des Lucioles (7 et 15 km), Ronde Castriote (traces 2026).
+  - Coordonnées approximatives (commune), sauf l'AlbaTrail (départ tiré du GPX).
+
 ## 2026-12-20 — France – Pyrénées (Occitanie) (zone 5)
 
 - Passage du dimanche (phase d'amorçage) : passage France seulement.
