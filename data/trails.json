@@ -115,6 +115,138 @@
       ]
     },
     {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "vouga-trail-2027",
+      "name": "Vouga Trail",
+      "city": "Sever do Vouga",
+      "region": "Centre",
+      "country": "Portugal",
+      "lat": 40.7313,
+      "lng": -8.3714,
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "status": "confirmé",
+      "website": "https://stopandgo.net/events/vouga-trail-2027",
+      "source": "https://stopandgo.net/storage/events/vouga-trail-2027/regulamento_en_1784804153.pdf",
+      "races": [
+        {
+          "id": "vouga-trail-2027-55k",
+          "name": "Vouga Trail Ultra 55 km",
+          "distanceKm": 55,
+          "elevationGain": 2850,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "vouga-trail-2027-38k",
+          "name": "Vouga Trail Longo 38 km",
+          "distanceKm": 38,
+          "elevationGain": 2100,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "vouga-trail-2027-22k",
+          "name": "Vouga Trail Curto 22 km",
+          "distanceKm": 22,
+          "elevationGain": 1050,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "vouga-trail-2027-14k",
+          "name": "Vouga Trail Mini 14 km",
+          "distanceKm": 14,
+          "elevationGain": 600,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "vouga-trail-2027-5k",
+          "name": "UPHILL Vouga 5 km",
+          "distanceKm": 5,
+          "elevationGain": 550,
+          "date": "2027-01-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "s1-trail-corsa-della-bora-2027",
+      "name": "S1 Trail – La Corsa della Bora",
+      "city": "Trieste",
+      "region": "Frioul-Vénétie Julienne",
+      "country": "Italie",
+      "lat": 45.6503,
+      "lng": 13.77,
+      "coordsApprox": true,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "status": "confirmé",
+      "website": "https://www.s1trail.com/",
+      "source": "https://www.s1trail.com/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "s1-trail-corsa-della-bora-2027-116k",
+          "name": "S1 Bora Ultra",
+          "distanceKm": 116,
+          "elevationGain": 3834,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "s1-trail-corsa-della-bora-2027-61k",
+          "name": "S1 Trieste Ultra",
+          "distanceKm": 61,
+          "elevationGain": 2271,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "s1-trail-corsa-della-bora-2027-55k",
+          "name": "S1 TransKarst Ultra (départ PortoPiccolo)",
+          "distanceKm": 55,
+          "elevationGain": 1599,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "s1-trail-corsa-della-bora-2027-36k",
+          "name": "S1 Borderless Trail (départ PortoPiccolo)",
+          "distanceKm": 36,
+          "elevationGain": 856,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "s1-trail-corsa-della-bora-2027-23k",
+          "name": "S1 Half Trail (départ PortoPiccolo)",
+          "distanceKm": 23,
+          "elevationGain": 700,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "s1-trail-corsa-della-bora-2027-15k",
+          "name": "S1 Karst Trail (départ PortoPiccolo)",
+          "distanceKm": 14.8,
+          "elevationGain": 419,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "s1-trail-corsa-della-bora-2027-6k",
+          "name": "S1 Borin (départ PortoPiccolo)",
+          "distanceKm": 5.5,
+          "elevationGain": 186,
+          "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-l-inuit-2027",
       "name": "Trails de l'Inuit",
       "city": "Pralognan-la-Vanoise",
@@ -871,6 +1003,88 @@
       ]
     },
     {
+      "id": "houffa-trail-2027",
+      "name": "Scott Houffa Trail",
+      "city": "Houffalize",
+      "region": "Luxembourg (province)",
+      "country": "Belgique",
+      "lat": 50.1325,
+      "lng": 5.79,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-24",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/houffa-trail/en",
+      "source": "https://trailrun.be/trailrunbe/houffa-trail/en",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "houffa-trail-2027-68k",
+          "name": "Houffa 70",
+          "distanceKm": 68,
+          "elevationGain": 2079,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "houffa-trail-2027-55k",
+          "name": "Houffa 55",
+          "distanceKm": 55,
+          "elevationGain": 1689,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "houffa-trail-2027-36k",
+          "name": "Houffa 35",
+          "distanceKm": 36,
+          "elevationGain": 1149,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "houffa-trail-2027-29k",
+          "name": "Houffa 30",
+          "distanceKm": 29,
+          "elevationGain": 890,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "houffa-trail-2027-25k",
+          "name": "Houffa 25",
+          "distanceKm": 25,
+          "elevationGain": 884,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "houffa-trail-2027-22k",
+          "name": "Houffa Night 20",
+          "distanceKm": 22,
+          "elevationGain": 662,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "houffa-trail-2027-14k",
+          "name": "Houffa 15",
+          "distanceKm": 14,
+          "elevationGain": 491,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "houffa-trail-2027-11k",
+          "name": "Houffa Night 10",
+          "distanceKm": 11,
+          "elevationGain": 258,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-blanc-du-corbier-2027",
       "name": "Trail Blanc du Corbier",
       "city": "Villarembert",
@@ -1005,6 +1219,48 @@
           "name": "Trail des Neiges 14 km",
           "distanceKm": 14,
           "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "trail-serra-daire-2027",
+      "name": "Trail Serra D'Aire",
+      "city": "Ourém (Bairro)",
+      "region": "Centre",
+      "country": "Portugal",
+      "lat": 39.6536,
+      "lng": -8.5753,
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "status": "confirmé",
+      "website": "https://stopandgo.net/events/trail-serra-daire",
+      "source": "https://stopandgo.net/events/trail-serra-daire-2027/rules/pdf",
+      "races": [
+        {
+          "id": "trail-serra-daire-2027-38k",
+          "name": "Trail Longo 38 km",
+          "distanceKm": 38,
+          "elevationGain": 2000,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-serra-daire-2027-22k",
+          "name": "Trail Curto 22 km",
+          "distanceKm": 22,
+          "elevationGain": 950,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-serra-daire-2027-14k",
+          "name": "Mini Trail 14 km",
+          "distanceKm": 14,
+          "elevationGain": 450,
           "date": "2027-01-24",
           "gpx": null
         }
@@ -1204,6 +1460,48 @@
           "name": "Trail 13,2 km",
           "distanceKm": 13.2,
           "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "santa-maria-trail-2027",
+      "name": "Santa Maria Trail – SMAT",
+      "city": "Vila do Porto",
+      "region": "Açores",
+      "country": "Portugal",
+      "lat": 36.9447,
+      "lng": -25.1453,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.trailsaopedro.pt",
+      "source": "https://stopandgo.net/events/santa-maria-trail-smat-2027/rules/pdf",
+      "races": [
+        {
+          "id": "santa-maria-trail-2027-35k",
+          "name": "Trail Longo 35 km",
+          "distanceKm": 35,
+          "elevationGain": 1820,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "santa-maria-trail-2027-20k",
+          "name": "Trail Curto 20 km",
+          "distanceKm": 20,
+          "elevationGain": 900,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "santa-maria-trail-2027-10k",
+          "name": "Mini Trail 10 km",
+          "distanceKm": 10,
+          "elevationGain": 240,
           "date": "2027-01-31",
           "gpx": null
         }
@@ -2024,6 +2322,48 @@
       ]
     },
     {
+      "id": "trail-godefroy-bouillon-winter-2027",
+      "name": "Trail Godefroy Bouillon Winter",
+      "city": "Bouillon",
+      "region": "Luxembourg (province)",
+      "country": "Belgique",
+      "lat": 49.7936,
+      "lng": 5.0678,
+      "coordsApprox": true,
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/trail-godefroy-bouillon-winter/en",
+      "source": "https://trailrun.be/trailrunbe/trail-godefroy-bouillon-winter/en",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "trail-godefroy-bouillon-winter-2027-50k",
+          "name": "Godefroy 50",
+          "distanceKm": 50,
+          "elevationGain": 1923,
+          "date": "2027-02-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-godefroy-bouillon-winter-2027-35k",
+          "name": "Godefroy 35",
+          "distanceKm": 35,
+          "elevationGain": 1336,
+          "date": "2027-02-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-godefroy-bouillon-winter-2027-20k",
+          "name": "Godefroy 20",
+          "distanceKm": 20,
+          "elevationGain": 736,
+          "date": "2027-02-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "le-trailou-2027",
       "name": "Le Trailou",
       "city": "Saint-Rome-de-Tarn",
@@ -2097,6 +2437,80 @@
           "distanceKm": 26,
           "elevationGain": 900,
           "date": "2027-02-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "terras-do-anciao-ultra-trail-2027",
+      "name": "TAUT – Terras do Ancião Ultra Trail",
+      "city": "Ansião",
+      "region": "Centre",
+      "country": "Portugal",
+      "lat": 39.9108,
+      "lng": -8.4356,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-20",
+      "status": "confirmé",
+      "website": "https://www.ansibikers.com",
+      "source": "https://stopandgo.net/storage/events/taut-terras-do-anciao-ultra-trail-2027/69ac48b35695d_REGULAMENTOTAUT2027EN.md.pdf",
+      "races": [
+        {
+          "id": "terras-do-anciao-ultra-trail-2027-240k",
+          "name": "TAUTE XL+ 150 miles",
+          "distanceKm": 240,
+          "elevationGain": 9639,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "terras-do-anciao-ultra-trail-2027-160k",
+          "name": "TAUTE XL 100 miles",
+          "distanceKm": 160,
+          "elevationGain": 7726,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "terras-do-anciao-ultra-trail-2027-110k",
+          "name": "TAUTE 110 km",
+          "distanceKm": 110,
+          "elevationGain": 3872,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "terras-do-anciao-ultra-trail-2027-62k",
+          "name": "TAUT 62 km",
+          "distanceKm": 62,
+          "elevationGain": 2236,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "terras-do-anciao-ultra-trail-2027-35k",
+          "name": "TATL 35 km",
+          "distanceKm": 35,
+          "elevationGain": 1500,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "terras-do-anciao-ultra-trail-2027-20k",
+          "name": "TATS 20 km",
+          "distanceKm": 20,
+          "elevationGain": 690,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "terras-do-anciao-ultra-trail-2027-13k",
+          "name": "TATJ 13 km",
+          "distanceKm": 13,
+          "elevationGain": 370,
+          "date": null,
           "gpx": null
         }
       ]
@@ -2506,6 +2920,32 @@
       ]
     },
     {
+      "id": "legends-trail-2027",
+      "name": "Legends Trail",
+      "city": "Ferrières (Bernardfagne)",
+      "region": "Liège (province)",
+      "country": "Belgique",
+      "lat": 50.401,
+      "lng": 5.606,
+      "coordsApprox": true,
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "status": "confirmé",
+      "website": "https://www.legendstrail.be/",
+      "source": "https://www.legendstrail.be/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "legends-trail-2027-350k",
+          "name": "Legends Trail 350 km",
+          "distanceKm": 350,
+          "elevationGain": null,
+          "date": "2027-02-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-alpilles-glanum-2027",
       "name": "Trail Alpilles Glanum",
       "city": "Saint-Rémy-de-Provence",
@@ -2670,6 +3110,49 @@
       ]
     },
     {
+      "id": "pitz-alpine-snow-trail-2027",
+      "name": "Pitz Alpine Snow Trail",
+      "city": "Jerzens",
+      "region": "Tyrol",
+      "lat": 47.148,
+      "lng": 10.748,
+      "coordsApprox": true,
+      "startDate": "2027-03-05",
+      "endDate": "2027-03-06",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://www.pitztal.com/en/jerzens/events/pitz-alpine-snow-trail.html",
+      "source": "https://www.pitztal.com/en/jerzens/events/pitz-alpine-snow-trail.html",
+      "country": "Autriche",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "pitz-alpine-snow-trail-2027-20k",
+          "name": "PAST MEGA 20 km",
+          "distanceKm": 20,
+          "elevationGain": 1840,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "pitz-alpine-snow-trail-2027-12k",
+          "name": "PAST SUPER 12 km",
+          "distanceKm": 12,
+          "elevationGain": 1140,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "pitz-alpine-snow-trail-2027-9k",
+          "name": "PAST GUAT 9 km",
+          "distanceKm": 9,
+          "elevationGain": 660,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "black-mountain-trail-2027",
       "name": "Black Mountain Trail",
       "city": "Saint-Amans-Soult",
@@ -2818,6 +3301,48 @@
           "distanceKm": 9,
           "elevationGain": 330,
           "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-del-marchesato-2027",
+      "name": "La Sportiva Trail del Marchesato",
+      "city": "Finale Ligure",
+      "region": "Ligurie",
+      "country": "Italie",
+      "lat": 44.169,
+      "lng": 8.3436,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.traildelmarchesato.it/",
+      "source": "https://www.traildelmarchesato.it/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "trail-del-marchesato-2027-66k",
+          "name": "Ultra del Marchesato",
+          "distanceKm": 66,
+          "elevationGain": 3500,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-del-marchesato-2027-38k",
+          "name": "Trail 38 km",
+          "distanceKm": 38,
+          "elevationGain": 2200,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-del-marchesato-2027-16k",
+          "name": "Mini Trail del Marchesato",
+          "distanceKm": 16,
+          "elevationGain": 1000,
+          "date": null,
           "gpx": null
         }
       ]
@@ -3906,6 +4431,65 @@
       ]
     },
     {
+      "id": "chianti-ultra-trail-2027",
+      "name": "Chianti Ultra Trail by UTMB",
+      "city": "Radda in Chianti",
+      "region": "Toscane",
+      "country": "Italie",
+      "lat": 43.48661,
+      "lng": 11.37443,
+      "coordsApprox": false,
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://chianti.utmb.world/",
+      "source": "https://chianti.utmb.world/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "chianti-ultra-trail-2027-123k",
+          "name": "Ultra Trail Chianti Castles",
+          "distanceKm": 123,
+          "elevationGain": 5200,
+          "date": "2027-03-20",
+          "gpx": "data/gpx/chianti-ultra-trail-2027-123k.gpx",
+          "gpxSource": "https://pdf.utmb.world/raw/upload/v1780669402/chianti/Races/gpx%20files/UTCC_120_K_2027_01_8d79fda70b.gpx"
+        },
+        {
+          "id": "chianti-ultra-trail-2027-73k",
+          "name": "Chianti Ultra Trail",
+          "distanceKm": 73,
+          "elevationGain": 3000,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "chianti-ultra-trail-2027-46k",
+          "name": "Chianti Marathon Trail",
+          "distanceKm": 46,
+          "elevationGain": 1650,
+          "date": "2027-03-19",
+          "gpx": null
+        },
+        {
+          "id": "chianti-ultra-trail-2027-20k",
+          "name": "Chianti Half Trail",
+          "distanceKm": 20,
+          "elevationGain": 920,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "chianti-ultra-trail-2027-10k",
+          "name": "Chianti Wine Run",
+          "distanceKm": 10,
+          "elevationGain": 400,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-ventoux-2027",
       "name": "Trail du Ventoux",
       "city": "Bédoin",
@@ -4180,6 +4764,80 @@
           "distanceKm": 10,
           "elevationGain": null,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-sangliers-2027",
+      "name": "Trail des Sangliers",
+      "city": "La Roche-en-Ardenne",
+      "region": "Luxembourg (province)",
+      "country": "Belgique",
+      "lat": 50.1833,
+      "lng": 5.5753,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/trail-des-sangliers/en",
+      "source": "https://trailrun.be/trailrunbe/trail-des-sangliers/en",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "trail-des-sangliers-2027-75k",
+          "name": "75 km",
+          "distanceKm": 75,
+          "elevationGain": 2457,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-sangliers-2027-55k",
+          "name": "55 km",
+          "distanceKm": 55,
+          "elevationGain": 1948,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-sangliers-2027-40k",
+          "name": "40 km",
+          "distanceKm": 40,
+          "elevationGain": 1260,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-sangliers-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 985,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-sangliers-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 875,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-sangliers-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 695,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-sangliers-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 435,
+          "date": "2027-03-20",
           "gpx": null
         }
       ]
@@ -5219,6 +5877,72 @@
       ]
     },
     {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "tenerife-bluetrail-2027",
+      "name": "Tenerife Bluetrail by UTMB",
+      "city": "Puerto de la Cruz",
+      "region": "Canaries",
+      "country": "Espagne",
+      "lat": 28.414,
+      "lng": -16.5486,
+      "startDate": "2027-04-08",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://tenerife.utmb.world/",
+      "source": "https://tenerife.utmb.world/",
+      "races": [
+        {
+          "id": "tenerife-bluetrail-2027-110k",
+          "name": "Tenerife Bluetrail 110k",
+          "distanceKm": 110,
+          "elevationGain": 6250,
+          "date": "2027-04-09",
+          "gpx": null
+        },
+        {
+          "id": "tenerife-bluetrail-2027-68k",
+          "name": "Tenerife Bluetrail 68k",
+          "distanceKm": 68,
+          "elevationGain": 3600,
+          "date": "2027-04-09",
+          "gpx": null
+        },
+        {
+          "id": "tenerife-bluetrail-2027-82k",
+          "name": "Tenerife Bluetrail 82k",
+          "distanceKm": 82,
+          "elevationGain": 3300,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "tenerife-bluetrail-2027-47k",
+          "name": "Tenerife Bluetrail 47k",
+          "distanceKm": 47,
+          "elevationGain": 2600,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "tenerife-bluetrail-2027-24k",
+          "name": "Tenerife Bluetrail 24k",
+          "distanceKm": 24,
+          "elevationGain": 1300,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "tenerife-bluetrail-2027-6k",
+          "name": "Vertical Night Challenge 6,5 km",
+          "distanceKm": 6.5,
+          "elevationGain": 850,
+          "date": "2027-04-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-annecy-glaisins-2027",
       "name": "Hardloop Trail d'Annecy-Les Glaisins",
       "city": "Annecy",
@@ -5364,6 +6088,60 @@
           "elevationGain": 400,
           "date": "2027-04-10",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "rosalia-trail-challenge-2027",
+      "name": "Rosalia Trail Challenge",
+      "city": "Katzelsdorf",
+      "region": "Basse-Autriche",
+      "lat": 47.77872,
+      "lng": 16.27163,
+      "coordsApprox": false,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://www.rosaliatrailchallenge.at/",
+      "source": "https://www.rosaliatrailchallenge.at/bewerbe.html",
+      "country": "Autriche",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "rosalia-trail-challenge-2027-80k",
+          "name": "Rosalia Ultra Pro 80 km",
+          "distanceKm": 80,
+          "elevationGain": 1830,
+          "date": "2027-04-10",
+          "gpx": "data/gpx/rosalia-trail-challenge-2027-80k.gpx",
+          "gpxSource": "https://www.rosaliatrailchallenge.at/downloads/rosalia-ultrapro-80km.gpx"
+        },
+        {
+          "id": "rosalia-trail-challenge-2027-53k",
+          "name": "Rosalia Ultra 53 km",
+          "distanceKm": 53,
+          "elevationGain": 1480,
+          "date": "2027-04-10",
+          "gpx": "data/gpx/rosalia-trail-challenge-2027-53k.gpx",
+          "gpxSource": "https://www.rosaliatrailchallenge.at/downloads/rosalia-ultra-53km.gpx"
+        },
+        {
+          "id": "rosalia-trail-challenge-2027-38k",
+          "name": "Rosalia Pro 38 km",
+          "distanceKm": 38,
+          "elevationGain": 1050,
+          "date": "2027-04-10",
+          "gpx": "data/gpx/rosalia-trail-challenge-2027-38k.gpx",
+          "gpxSource": "https://www.rosaliatrailchallenge.at/downloads/rosalia-pro-38km.gpx"
+        },
+        {
+          "id": "rosalia-trail-challenge-2027-22k",
+          "name": "Rosalia Sprint 22 km",
+          "distanceKm": 22,
+          "elevationGain": 600,
+          "date": "2027-04-10",
+          "gpx": "data/gpx/rosalia-trail-challenge-2027-22k.gpx",
+          "gpxSource": "https://www.rosaliatrailchallenge.at/downloads/rosalia-sprint-22km.gpx"
         }
       ]
     },
@@ -6225,6 +7003,98 @@
       ]
     },
     {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "miut-2027",
+      "name": "MIUT – Madeira Island Ultra-Trail",
+      "city": "Porto Moniz",
+      "region": "Madère",
+      "country": "Portugal",
+      "lat": 32.8667,
+      "lng": -17.1667,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://miutmadeira.com/",
+      "source": "https://miutmadeira.com/miut-2027-regulations/",
+      "races": [
+        {
+          "id": "miut-2027-110k",
+          "name": "MIUT Legend 110 km (Porto Moniz → Machico)",
+          "distanceKm": 110,
+          "elevationGain": 7200,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "miut-2027-80k",
+          "name": "MIUT Advanced 80 km (São Vicente)",
+          "distanceKm": 80,
+          "elevationGain": 4760,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "miut-2027-56k",
+          "name": "MIUT Discover 56 km (Boaventura)",
+          "distanceKm": 56,
+          "elevationGain": 2800,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "miut-2027-40k",
+          "name": "MIUT Marathon 40 km (Monte, Funchal)",
+          "distanceKm": 40,
+          "elevationGain": 1450,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "miut-2027-17k",
+          "name": "MIUT Starter 17 km (Porto da Cruz)",
+          "distanceKm": 17,
+          "elevationGain": 510,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "penyagolosa-trails-2027",
+      "name": "Penyagolosa Trails",
+      "city": "Castelló de la Plana",
+      "region": "Communauté valencienne",
+      "country": "Espagne",
+      "lat": 39.9864,
+      "lng": -0.0513,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://www.penyagolosatrails.com/",
+      "source": "https://www.penyagolosatrails.com/",
+      "races": [
+        {
+          "id": "penyagolosa-trails-2027-106k",
+          "name": "CSP 106 km",
+          "distanceKm": 106,
+          "elevationGain": 5600,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "penyagolosa-trails-2027-60k",
+          "name": "MiM 60 km",
+          "distanceKm": 60,
+          "elevationGain": 3300,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-saint-roch-caveirac-2027",
       "name": "Trail de la St Roch de Caveirac",
       "city": "Caveirac",
@@ -6693,6 +7563,113 @@
           "distanceKm": 40,
           "elevationGain": 1550,
           "date": "2027-05-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "innsbruck-alpine-trailrun-festival-2027",
+      "name": "Innsbruck Alpine Trailrun Festival",
+      "city": "Innsbruck",
+      "region": "Tyrol",
+      "lat": 47.222,
+      "lng": 11.36749,
+      "coordsApprox": false,
+      "startDate": "2027-05-05",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://www.innsbruckalpine.at/en",
+      "source": "https://www.innsbruckalpine.at/en",
+      "country": "Autriche",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-113k",
+          "name": "Masters of Innsbruck K110",
+          "distanceKm": 112.6,
+          "elevationGain": 5500,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-87k",
+          "name": "Heart of the Alps Ultra K85",
+          "distanceKm": 86.8,
+          "elevationGain": 3880,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-69k",
+          "name": "Panorama Ultra Trail K65",
+          "distanceKm": 68.9,
+          "elevationGain": 2640,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-43k",
+          "name": "Trail Marathon K42 (départ Mutters)",
+          "distanceKm": 43.4,
+          "elevationGain": 2400,
+          "date": "2027-05-06",
+          "gpx": "data/gpx/innsbruck-alpine-trailrun-festival-2027-43k.gpx",
+          "gpxSource": "https://assets.innsbruckalpine.at/innsbruckalpine/2026/04/IATF26_K42_260429.gpx"
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-38k",
+          "name": "Discovery Race K35",
+          "distanceKm": 37.8,
+          "elevationGain": 2110,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-27k",
+          "name": "Trail Half Marathon K25",
+          "distanceKm": 26.6,
+          "elevationGain": 870,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-24k-trail-hunt",
+          "name": "Trail Hunt (élite)",
+          "distanceKm": 23.9,
+          "elevationGain": 1450,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-18k",
+          "name": "Rookie Trailrun K15",
+          "distanceKm": 17.5,
+          "elevationGain": 590,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-8k-night",
+          "name": "Nighttrail K7",
+          "distanceKm": 8.2,
+          "elevationGain": 285,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-8k-business",
+          "name": "Businesstrail K7",
+          "distanceKm": 8.2,
+          "elevationGain": 285,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "innsbruck-alpine-trailrun-festival-2027-7k",
+          "name": "Vertical VTC",
+          "distanceKm": 7.4,
+          "elevationGain": 1330,
+          "date": null,
           "gpx": null
         }
       ]
@@ -7276,6 +8253,64 @@
           "distanceKm": 15,
           "elevationGain": 600,
           "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "grand-trail-lacs-chateaux-2027",
+      "name": "Grand Trail des Lacs & Châteaux (Summer)",
+      "city": "Waimes (Ovifat)",
+      "region": "Liège (province)",
+      "country": "Belgique",
+      "lat": 50.461,
+      "lng": 6.104,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://grandtrail.be/en/",
+      "source": "https://grandtrail.be/en/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "grand-trail-lacs-chateaux-2027-88k",
+          "name": "GT85",
+          "distanceKm": 88,
+          "elevationGain": 3370,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-lacs-chateaux-2027-47k",
+          "name": "GT42",
+          "distanceKm": 47,
+          "elevationGain": 1888,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-lacs-chateaux-2027-23k",
+          "name": "GT21",
+          "distanceKm": 23,
+          "elevationGain": 827,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-lacs-chateaux-2027-14k",
+          "name": "GT11",
+          "distanceKm": 13.5,
+          "elevationGain": 527,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-lacs-chateaux-2027-9k",
+          "name": "TRI+",
+          "distanceKm": 8.59,
+          "elevationGain": 606,
+          "date": "2027-05-15",
           "gpx": null
         }
       ]
@@ -8466,6 +9501,40 @@
       ]
     },
     {
+      "id": "holytrail-mariazell-2027",
+      "name": "Holytrail Mariazell",
+      "city": "Grünbach am Schneeberg",
+      "region": "Basse-Autriche",
+      "lat": 47.797,
+      "lng": 15.992,
+      "coordsApprox": true,
+      "startDate": "2027-05-27",
+      "endDate": "2027-05-27",
+      "status": "confirmé",
+      "website": "https://www.holytrail.at/",
+      "source": "https://www.holytrail.at/",
+      "country": "Autriche",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "holytrail-mariazell-2027-70k",
+          "name": "Ultra Trail 70 km (Grünbach am Schneeberg → Mariazell)",
+          "distanceKm": 70,
+          "elevationGain": 2000,
+          "date": "2027-05-27",
+          "gpx": null
+        },
+        {
+          "id": "holytrail-mariazell-2027-20k",
+          "name": "20 km (Frein an der Mürz → Mariazell)",
+          "distanceKm": 20,
+          "elevationGain": 500,
+          "date": "2027-05-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "maxi-race-annecy-2027",
       "name": "Maxi-Race Annecy",
       "city": "Annecy",
@@ -8702,6 +9771,72 @@
           "distanceKm": 12.5,
           "elevationGain": null,
           "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "swiss-canyon-trail-2027",
+      "name": "Swiss Canyon Trail",
+      "city": "Couvet",
+      "region": "Neuchâtel",
+      "country": "Suisse",
+      "lat": 46.9253,
+      "lng": 6.6331,
+      "coordsApprox": true,
+      "startDate": "2027-06-04",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://www.swisscanyontrail.com/",
+      "source": "https://www.swisscanyontrail.com/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "swiss-canyon-trail-2027-166k",
+          "name": "166K Ultra Trail",
+          "distanceKm": 166,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "swiss-canyon-trail-2027-111k",
+          "name": "111K Ultra Trail",
+          "distanceKm": 111,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "swiss-canyon-trail-2027-81k",
+          "name": "81K Trail Long",
+          "distanceKm": 81,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "swiss-canyon-trail-2027-51k",
+          "name": "51K Trail Moyen",
+          "distanceKm": 51,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "swiss-canyon-trail-2027-31k",
+          "name": "31K Trail Court",
+          "distanceKm": 31,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "swiss-canyon-trail-2027-16k",
+          "name": "16K Trail Découverte",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": null,
           "gpx": null
         }
       ]
@@ -9069,6 +10204,33 @@
       ]
     },
     {
+      "coordsApprox": false,
+      "lastVerified": "2026-12-21",
+      "id": "zegama-aizkorri-2027",
+      "name": "Zegama-Aizkorri Mendi Maratoia",
+      "city": "Zegama",
+      "region": "Pays basque",
+      "country": "Espagne",
+      "lat": 42.97559,
+      "lng": -2.29019,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://www.zegama-aizkorri.com/",
+      "source": "https://www.zegama-aizkorri.com/",
+      "races": [
+        {
+          "id": "zegama-aizkorri-2027-42k",
+          "name": "Mendi Maratoia 42 km",
+          "distanceKm": 42.195,
+          "elevationGain": 2736,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/zegama-aizkorri-2027-42k.gpx",
+          "gpxSource": "https://www.zegama-aizkorri.com/images/tracks/Track-Zegama-Aizkorri-Sky-2020.gpx"
+        }
+      ]
+    },
+    {
       "id": "trail-100-andorra-2027",
       "name": "Trail 100 Andorra by UTMB",
       "city": "Ordino",
@@ -9118,6 +10280,72 @@
           "distanceKm": 10,
           "elevationGain": 500,
           "date": "2027-06-13"
+        }
+      ]
+    },
+    {
+      "id": "dolomiti-extreme-trail-2027",
+      "name": "Dolomiti Extreme Trail",
+      "city": "Forno di Zoldo (Val di Zoldo)",
+      "region": "Vénétie",
+      "country": "Italie",
+      "lat": 46.3489,
+      "lng": 12.1844,
+      "coordsApprox": true,
+      "startDate": "2027-06-11",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://www.dolomitiextremetrail.com/",
+      "source": "https://www.dolomitiextremetrail.com/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "dolomiti-extreme-trail-2027-102k",
+          "name": "DXT 103K",
+          "distanceKm": 102,
+          "elevationGain": 6500,
+          "date": "2027-06-11",
+          "gpx": null
+        },
+        {
+          "id": "dolomiti-extreme-trail-2027-76k",
+          "name": "DXT 72K",
+          "distanceKm": 76,
+          "elevationGain": 4800,
+          "date": "2027-06-11",
+          "gpx": null
+        },
+        {
+          "id": "dolomiti-extreme-trail-2027-58k",
+          "name": "DXT 55K",
+          "distanceKm": 58,
+          "elevationGain": 3600,
+          "date": "2027-06-12",
+          "gpx": null
+        },
+        {
+          "id": "dolomiti-extreme-trail-2027-38k",
+          "name": "DXT 35K",
+          "distanceKm": 38,
+          "elevationGain": 2500,
+          "date": "2027-06-12",
+          "gpx": null
+        },
+        {
+          "id": "dolomiti-extreme-trail-2027-21k",
+          "name": "DXT 22K",
+          "distanceKm": 21,
+          "elevationGain": 1140,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "dolomiti-extreme-trail-2027-13k",
+          "name": "DXT 11K",
+          "distanceKm": 13,
+          "elevationGain": 670,
+          "date": "2027-06-13",
+          "gpx": null
         }
       ]
     },
@@ -9862,6 +11090,120 @@
       ]
     },
     {
+      "id": "chouffe-trail-2027",
+      "name": "Chouffe Trail",
+      "city": "Houffalize",
+      "region": "Luxembourg (province)",
+      "country": "Belgique",
+      "lat": 50.1325,
+      "lng": 5.79,
+      "coordsApprox": true,
+      "startDate": "2027-07-02",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/chouffe-trail/en",
+      "source": "https://trailrun.be/trailrunbe/chouffe-trail/en",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "chouffe-trail-2027-164k",
+          "name": "100 Miles",
+          "distanceKm": 164,
+          "elevationGain": 4769,
+          "date": "2027-07-02",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-106k",
+          "name": "100 km",
+          "distanceKm": 105.7,
+          "elevationGain": 3243,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-84k",
+          "name": "80 km",
+          "distanceKm": 84.3,
+          "elevationGain": 2316,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-51k",
+          "name": "50 km",
+          "distanceKm": 50.6,
+          "elevationGain": 1359,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-36k",
+          "name": "35 km",
+          "distanceKm": 35.9,
+          "elevationGain": 1161,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 856,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-28k",
+          "name": "25 km",
+          "distanceKm": 27.6,
+          "elevationGain": 883,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-22k",
+          "name": "22 km",
+          "distanceKm": 21.9,
+          "elevationGain": 601,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-19k",
+          "name": "20 km",
+          "distanceKm": 19.2,
+          "elevationGain": 485,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 545,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-14k",
+          "name": "15 km",
+          "distanceKm": 13.6,
+          "elevationGain": 422,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "chouffe-trail-2027-11k",
+          "name": "10 km Night",
+          "distanceKm": 11.1,
+          "elevationGain": 316,
+          "date": "2027-07-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grand-raid-guillestrois-queyras-2027",
       "name": "Grand Raid du Guillestrois et du Queyras",
       "city": "Guillestre",
@@ -10387,6 +11729,64 @@
           "name": "Vielha 10K",
           "distanceKm": 10,
           "elevationGain": 500
+        }
+      ]
+    },
+    {
+      "id": "trail-verbier-st-bernard-2027",
+      "name": "Trail Verbier St-Bernard by UTMB",
+      "city": "Verbier",
+      "region": "Valais",
+      "country": "Suisse",
+      "lat": 46.0961,
+      "lng": 7.2286,
+      "coordsApprox": true,
+      "startDate": "2027-07-09",
+      "endDate": "2027-07-11",
+      "status": "confirmé",
+      "website": "https://verbier.utmb.world/",
+      "source": "https://verbier.utmb.world/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "trail-verbier-st-bernard-2027-140k",
+          "name": "100M X-Alpine",
+          "distanceKm": 140,
+          "elevationGain": 9300,
+          "date": "2027-07-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-verbier-st-bernard-2027-77k",
+          "name": "100K X-Traversée",
+          "distanceKm": 77,
+          "elevationGain": 5300,
+          "date": "2027-07-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-verbier-st-bernard-2027-47k",
+          "name": "50K Verbier Marathon",
+          "distanceKm": 47,
+          "elevationGain": 2900,
+          "date": "2027-07-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-verbier-st-bernard-2027-43k",
+          "name": "50K Verbier Marathon X-Treme",
+          "distanceKm": 43,
+          "elevationGain": 3000,
+          "date": "2027-07-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-verbier-st-bernard-2027-28k",
+          "name": "20K Verbier X-Plore",
+          "distanceKm": 28,
+          "elevationGain": 1700,
+          "date": "2027-07-11",
+          "gpx": null
         }
       ]
     },
@@ -10921,6 +12321,215 @@
       ]
     },
     {
+      "id": "grossglockner-ultra-trail-2027",
+      "name": "The North Face Großglockner Ultra-Trail",
+      "city": "Kaprun",
+      "region": "Salzbourg",
+      "lat": 47.272,
+      "lng": 12.759,
+      "coordsApprox": true,
+      "startDate": "2027-07-21",
+      "endDate": "2027-07-25",
+      "status": "confirmé",
+      "website": "https://www.ultratrail.at/",
+      "source": "https://www.ultratrail.at/de/distanzen/grossglockner-ultra-trail",
+      "country": "Autriche",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "grossglockner-ultra-trail-2027-110k",
+          "name": "Großglockner Ultra-Trail (GGUT)",
+          "distanceKm": 110,
+          "elevationGain": 6500,
+          "date": "2027-07-23",
+          "gpx": null
+        },
+        {
+          "id": "grossglockner-ultra-trail-2027-84k",
+          "name": "Osttirol Trail (OTT)",
+          "distanceKm": 84,
+          "elevationGain": 5000,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grossglockner-ultra-trail-2027-57k",
+          "name": "Großglockner Trail (GGT, départ Kals)",
+          "distanceKm": 57,
+          "elevationGain": 3500,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grossglockner-ultra-trail-2027-37k",
+          "name": "Weißsee Gletscherwelt Trail (GWT)",
+          "distanceKm": 37,
+          "elevationGain": 1500,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grossglockner-ultra-trail-2027-16k",
+          "name": "Kaprun Scenic Trail (KST)",
+          "distanceKm": 16,
+          "elevationGain": 1000,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "grossglockner-ultra-trail-2027-6k",
+          "name": "Kitzsteinhorn Vertical Trail (KVT)",
+          "distanceKm": 6,
+          "elevationGain": 1090,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "gran-trail-aneto-posets-2027",
+      "name": "Gran Trail Aneto-Posets",
+      "city": "Benasque",
+      "region": "Aragon",
+      "country": "Espagne",
+      "lat": 42.6047,
+      "lng": 0.5236,
+      "startDate": "2027-07-22",
+      "endDate": "2027-07-25",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://trail-aneto.com/",
+      "source": "https://trail-aneto.com/wp-content/uploads/2026/01/Tabla-de-recorridos-GTTAP26.pdf",
+      "races": [
+        {
+          "id": "gran-trail-aneto-posets-2027-106k",
+          "name": "Gran Trail Aneto-Posets",
+          "distanceKm": 105.7,
+          "elevationGain": 6760,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "gran-trail-aneto-posets-2027-55k",
+          "name": "Vuelta al Aneto",
+          "distanceKm": 55,
+          "elevationGain": 3630,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "gran-trail-aneto-posets-2027-42k",
+          "name": "Maratón de las Tucas",
+          "distanceKm": 42,
+          "elevationGain": 2480,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "gran-trail-aneto-posets-2027-28k",
+          "name": "Vuelta a Cerler",
+          "distanceKm": 27.6,
+          "elevationGain": 1340,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "gran-trail-aneto-posets-2027-10k",
+          "name": "Vuelta al Molino de Cerler",
+          "distanceKm": 9.6,
+          "elevationGain": 435,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "comapedrosa-2027",
+      "name": "Comapedrosa Mountain Festival",
+      "city": "Arinsal (La Massana)",
+      "region": "La Massana",
+      "country": "Andorre",
+      "lat": 42.572,
+      "lng": 1.484,
+      "startDate": "2027-07-24",
+      "endDate": "2027-07-25",
+      "status": "confirmé",
+      "website": "https://skyracecomapedrosa.com/",
+      "source": "https://skyracecomapedrosa.com/en/races/",
+      "races": [
+        {
+          "id": "comapedrosa-2027-36k",
+          "name": "XTERRA Marathon Comapedrosa 36 km",
+          "distanceKm": 36,
+          "elevationGain": 3028,
+          "date": "2027-07-25",
+          "gpx": null
+        },
+        {
+          "id": "comapedrosa-2027-24k",
+          "name": "XTERRA Skyrace Comapedrosa 24 km",
+          "distanceKm": 24,
+          "elevationGain": 2184,
+          "date": "2027-07-25",
+          "gpx": null
+        },
+        {
+          "id": "comapedrosa-2027-19k",
+          "name": "Trail Comapedrosa 19 km",
+          "distanceKm": 19,
+          "elevationGain": 1456,
+          "date": "2027-07-25",
+          "gpx": null
+        },
+        {
+          "id": "comapedrosa-2027-11k",
+          "name": "Speed Comapedrosa 11 km",
+          "distanceKm": 11,
+          "elevationGain": 813,
+          "date": "2027-07-24",
+          "gpx": null
+        },
+        {
+          "id": "comapedrosa-2027-8k",
+          "name": "Vertical Comapedrosa 8 km",
+          "distanceKm": 8,
+          "elevationGain": 1483,
+          "date": "2027-07-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "montreux-trail-festival-2027",
+      "name": "Montreux Trail Festival",
+      "city": "Montreux",
+      "region": "Vaud",
+      "country": "Suisse",
+      "lat": 46.4312,
+      "lng": 6.9107,
+      "coordsApprox": true,
+      "startDate": "2027-07-24",
+      "endDate": "2027-07-25",
+      "status": "confirmé",
+      "website": "https://montreux-trail.ch/",
+      "source": "https://www.montreux-trail.ch/mxalps",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "montreux-trail-festival-2027-64k",
+          "name": "MXALPS",
+          "distanceKm": 64,
+          "elevationGain": 4700,
+          "date": "2027-07-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "millet-xtrail-courchevel-2027",
       "name": "Millet XTrail Courchevel",
       "city": "Courchevel",
@@ -11049,6 +12658,138 @@
       "department": "Savoie"
     },
     {
+      "id": "pitz-alpine-glacier-trail-2027",
+      "name": "Salomon Pitz Alpine Glacier Trail",
+      "city": "Mandarfen (St. Leonhard im Pitztal)",
+      "region": "Tyrol",
+      "lat": 46.962,
+      "lng": 10.851,
+      "coordsApprox": true,
+      "startDate": "2027-07-30",
+      "endDate": "2027-08-01",
+      "status": "confirmé",
+      "website": "https://www.pitztal.com/en/salomon-pitz-alpine-glacier-trail.html",
+      "source": "https://www.pitztal.com/en/salomon-pitz-alpine-glacier-trail.html",
+      "country": "Autriche",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "pitz-alpine-glacier-trail-2027-103k",
+          "name": "P105 Salomon Ultra",
+          "distanceKm": 103,
+          "elevationGain": 6000,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "pitz-alpine-glacier-trail-2027-87k",
+          "name": "P90 Pitztal Glacier Ultra",
+          "distanceKm": 87,
+          "elevationGain": 5200,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "pitz-alpine-glacier-trail-2027-63k",
+          "name": "P60 Trail Experience",
+          "distanceKm": 63,
+          "elevationGain": 4300,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "pitz-alpine-glacier-trail-2027-45k",
+          "name": "P45 Glacier Trail",
+          "distanceKm": 45,
+          "elevationGain": 2900,
+          "date": "2027-07-31",
+          "gpx": null
+        },
+        {
+          "id": "pitz-alpine-glacier-trail-2027-43k",
+          "name": "P45 Rifflsee Trail",
+          "distanceKm": 43,
+          "elevationGain": 2100,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "pitz-alpine-glacier-trail-2027-27k",
+          "name": "P30 Taschachferner Trail",
+          "distanceKm": 27,
+          "elevationGain": 1300,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "pitz-alpine-glacier-trail-2027-16k",
+          "name": "P15 Zirbensteig Trail",
+          "distanceKm": 16,
+          "elevationGain": 800,
+          "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "kat100-by-utmb-2027",
+      "name": "KAT100 by UTMB",
+      "city": "Fieberbrunn",
+      "region": "Tyrol",
+      "lat": 47.476,
+      "lng": 12.545,
+      "coordsApprox": true,
+      "startDate": "2027-08-05",
+      "endDate": "2027-08-07",
+      "status": "confirmé",
+      "website": "https://kat.utmb.world/en",
+      "source": "https://kat.utmb.world/en",
+      "country": "Autriche",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "kat100-by-utmb-2027-169k",
+          "name": "100 Miles",
+          "distanceKm": 169,
+          "elevationGain": 9000,
+          "date": "2027-08-05",
+          "gpx": null
+        },
+        {
+          "id": "kat100-by-utmb-2027-75k",
+          "name": "Endurance Trail",
+          "distanceKm": 75,
+          "elevationGain": 4100,
+          "date": "2027-08-06",
+          "gpx": null
+        },
+        {
+          "id": "kat100-by-utmb-2027-52k",
+          "name": "Marathon Trail",
+          "distanceKm": 52,
+          "elevationGain": 3100,
+          "date": "2027-08-07",
+          "gpx": null
+        },
+        {
+          "id": "kat100-by-utmb-2027-24k",
+          "name": "Speed Trail",
+          "distanceKm": 24,
+          "elevationGain": 1650,
+          "date": "2027-08-07",
+          "gpx": null
+        },
+        {
+          "id": "kat100-by-utmb-2027-8k",
+          "name": "Easy Trail",
+          "distanceKm": 8,
+          "elevationGain": 250,
+          "date": "2027-08-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-louron-2027",
       "name": "Trail du Louron",
       "city": "Génos",
@@ -11079,6 +12820,32 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": 800,
+          "date": "2027-08-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "sierre-zinal-2027",
+      "name": "Sierre-Zinal",
+      "city": "Sierre",
+      "region": "Valais",
+      "country": "Suisse",
+      "lat": 46.2919,
+      "lng": 7.5356,
+      "coordsApprox": true,
+      "startDate": "2027-08-07",
+      "endDate": "2027-08-07",
+      "status": "confirmé",
+      "website": "https://www.sierre-zinal.com/",
+      "source": "https://www.sierre-zinal.com/",
+      "lastVerified": "2026-12-21",
+      "races": [
+        {
+          "id": "sierre-zinal-2027-31k",
+          "name": "Sierre-Zinal",
+          "distanceKm": 31,
+          "elevationGain": 2200,
           "date": "2027-08-07",
           "gpx": null
         }
@@ -12044,6 +13811,56 @@
           "distanceKm": 9,
           "elevationGain": 320,
           "date": "2027-10-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "coordsApprox": true,
+      "lastVerified": "2026-12-21",
+      "id": "ultra-pirineu-2027",
+      "name": "Salomon Ultra Pirineu",
+      "city": "Bagà",
+      "region": "Catalogne",
+      "country": "Espagne",
+      "lat": 42.2533,
+      "lng": 1.8606,
+      "startDate": "2027-10-01",
+      "endDate": "2027-10-03",
+      "status": "confirmé",
+      "website": "https://www.ultrapirineu.com/",
+      "source": "https://www.ultrapirineu.com/",
+      "races": [
+        {
+          "id": "ultra-pirineu-2027-100k",
+          "name": "Ultra Pirineu 100K",
+          "distanceKm": 100,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ultra-pirineu-2027-42k",
+          "name": "Marató Pirineu 42K",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ultra-pirineu-2027-21k",
+          "name": "Mitja Pirineu 21K",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": null,
+          "gpx": null
+        },
+        {
+          "id": "ultra-pirineu-2027-10k",
+          "name": "Pirineu 10K",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": null,
           "gpx": null
         }
       ]

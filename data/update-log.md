@@ -2,6 +2,29 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-21 — groupe 1 : Italie, Suisse, Autriche (+ pays prioritaires ; Espagne, Portugal, Andorre en complément)
+
+- Passage Europe du lundi, après le passage France (zone 6). Recherches en langue locale ; toutes les sources retenues sont des sites d'organisateurs ou leurs pages d'inscription officielles (stopandgo.net pour le Portugal, trailrun.be pour quatre courses belges). Environ 80 pages consultées, **au-delà de la soixantaine prévue** par la procédure, car le passage a porté sur deux groupes de pays.
+- **Erreur de groupe :** `nextGroup` valait 1 (Italie, Suisse, Autriche), mais une collecte a d'abord porté sur le groupe 0 (Espagne, Portugal, Andorre), déjà traité le 14/12. Ses ajouts, vérifiés, sont conservés. L'Autriche a ensuite été traitée et Italie et Suisse l'étaient au titre des pays prioritaires : le groupe 1 est donc couvert. `nextGroup` passe à 2.
+- Revérification : aucun événement hors France dans les 90 prochains jours n'a de `lastVerified` de plus de 30 jours.
+- **Ajouts : 32 événements**, 154 parcours : Suisse 4 (Swiss Canyon Trail, Trail Verbier St-Bernard, Montreux Trail Festival, Sierre-Zinal), Belgique 6 (Houffa Trail, Godefroy Bouillon Winter, Legends Trail, Trail des Sangliers, Grand Trail des Lacs & Châteaux, Chouffe Trail), Italie 4 (S1 Corsa della Bora, Trail del Marchesato, Chianti Ultra Trail, Dolomiti Extreme Trail), Autriche 7 (Pitz Alpine Snow Trail, Rosalia Trail Challenge, Innsbruck Alpine Trailrun Festival, Holytrail Mariazell, Großglockner Ultra-Trail, Pitz Alpine Glacier Trail, KAT100), Espagne 5 (Tenerife Bluetrail, Penyagolosa Trails, Zegama-Aizkorri, Gran Trail Aneto-Posets, Ultra Pirineu), Portugal 5 (Vouga Trail, Trail Serra D'Aire, Santa Maria Trail, Terras do Ancião Ultra Trail, MIUT), Andorre 1 (Comapedrosa). **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 7.** Chianti Ultra Trail 123 km (122 mesurés, fichier de 13,7 Mo) ; Zegama 42 km (42,4 ; tracé 2020 de l'organisateur) ; Rosalia 80 km (81,9), 53 km (52,9), 38 km (38,3), 22 km (21,9) ; Innsbruck K42 (43,0 pour 43,4 annoncés ; tracé 2026, départ à Mutters, d'où les coordonnées de l'événement).
+- Statut « annoncé » : Gran Trail Aneto-Posets et Pitz Alpine Snow Trail (distances 2026).
+- Terras do Ancião : parcours de 500 km retiré (le validateur refuse 500 km et plus) ; dates des autres parcours non publiées.
+- Sites inaccessibles : montreuxtrailfestival.com, chouffetrail.be, utlac.it et canfranc-canfranc.com (non résolus par le réseau de la session), urbantrail.ch et trailmenorca.com (503), werun.world (403), milesrepublic (429), utsm.pt et horizontes.pt (anti-robot).
+- Non ajoutés, à revoir :
+  - Pas de date 2027 officielle : Tor des Géants / TORX, Ehunmilak (organisation arrêtée), Acantilados del Norte, Dynafit Andorra Trail, Wachau Trail, Douro Montemuro, Figueira Ultra Trail.
+  - Pas de site officiel trouvé : Bossen van Vlaanderen Trail, Trail Ryckevelde, Trail du Mirwart, Mons'Trail, Granadella, Grazalema, Guzmán el Bueno, Torla Ordesa, Travessa Mallorca, Wienerwald Ultra Trail, Dunkelsteiner Wald Trail.
+  - Non vérifiés faute de budget : Swiss Peaks (24/08-05/09, distances non lues), Trail des Fantômes, Urban Trail Lausanne, UTLAC, Ultra Trail Mugello, SciaccheTrail, Portes de l'Ardenne, autres courses trailrun.be (Polar Bear, De Schorre, Kluisberg, North C, Baraque de Fraiture, Chimay, Trail de l'Ours, Bouillon Summer), Klewenalp-Trail, Trail Run Einsiedeln, Schnalstal Alpine Trail, Ultra Trail do Marão, Menorca Camí de Cavalls, Vall de Boí, Trilhos dos Reis, Terra de Gigantes, Ebbser Koasamarsch, Vienna Trail Run, Gaisbergtrail, Infinite Trails Gastein.
+  - Exclus : challenges combinant plusieurs courses, randonnées et courses enfants, backyards, courses à obstacles (Tauern Circle, Wienerwaldkraxler), formats de moins de 5 km.
+- **À vérifier à la main :**
+  - Lieux de départ non lus sur la page officielle (communes retenues par défaut) : Ultra Pirineu (Bagà), Legends Trail (Bernardfagne), Grand Trail des Lacs & Châteaux (Ovifat), Tenerife Bluetrail (Puerto de la Cruz). Trail Verbier : villes de départ non indiquées.
+  - Zegama : date du 6 juin lue sur l'accueil (la page de la course affiche encore 2026) ; D+ 2 736 m (moitié du dénivelé cumulé de 5 472 m, cohérent avec le GPX).
+  - Légitimité de trailrun.be comme source (organisateur ou plateforme) pour Houffa, Bouillon, Sangliers et Chouffe Trail.
+  - Données partielles : Montreux (seule la MXALPS ; MXINFINITY, MXTREME, MXSKY à ajouter), Legends Trail (date de fin et D+), Swiss Canyon Trail et Ultra Pirineu (D+ et jours), Trail del Marchesato (jours), Großglockner, Pitz Glacier, Innsbruck et Pitz Snow (la plupart des jours de course), Holytrail (D+ « 500+ », 70 km peut-être modifié).
+  - Écarts de chiffres : Chouffe 100 Miles D+ 4 769 ou 5 500 m ; Comapedrosa D+ Skyrace 2 184 ou 2 375 m, Marathon 3 028 ou 3 322 m ; Vouga Trail Longo 38 ou 35 km ; TAUT 240 et 160 km convertis depuis des miles.
+  - S1 Trail : les courses du dimanche partent de Portopiccolo (Sistiana) ; MIUT placé au départ du 110 km (Porto Moniz) ; Penyagolosa placé à Castelló (départ du CSP).
+
 ## 2026-12-21 — France – Occitanie hors Pyrénées (zone 6)
 
 - Passage du lundi (phase d'amorçage) : passage France, puis passage Europe (entrée séparée).
