@@ -2,6 +2,32 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-22 — France – Nouvelle-Aquitaine sud (zone 7)
+
+- Passage du mardi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
+- Découverte : agenda u-Trail (départements 64, 40, 33, 47, 24 ; 198 courses listées, délai de 3 s respecté) et recherches web. Vérification sur les sites officiels ou les pages d'inscription et de chronométrage officielles (Klikego, Pyrénées Chrono, ProTiming, Njuko/PB Organisation, Chrono-Start). Environ 147 pages consultées sur un plafond de 150, **hors fiches u-Trail** (environ 120 fiches lues en plus, pour la seule découverte). **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 56 événements**, 145 parcours (Pyrénées-Atlantiques 20, Gironde 16, Dordogne 14, Landes 3, Lot-et-Garonne 3). Dont Montan'Aspe, BK Trail, Senpereko Trail, Course des Crêtes du Pays Basque, Périgord Grand Trail, La Sarladaise, les quatre Marathons Trail du Périgord. **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 5**, tous pour Montan'Aspe (tracés 2026 de l'organisateur) : 108 km (105,3 mesurés), 60 km (56,8), 35 km (34,3), 16 km (15,8), 9 km (8,9).
+- Statut « annoncé » : KantaTrail (distances 2026).
+- GPX publiés mais non téléchargés : Trail de la Vézère et Layrac Trail (fichiers sous `/documents/` de Klikego, interdit par robots.txt) ; La Foulée des Baïnes (tracés Openrunner, pas de fichier).
+- Sites inaccessibles : dordogne.prochaines.courses, page Njuko de la Bixintxo (parcours vides).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - **Pas d'édition 2027 :** L'Épouvan'trail de Sauvagnon (annoncé par le club, retour envisagé en 2028).
+  - Pas de date 2027 officielle : Euskal Trails, Grand Trail de la Vallée d'Ossau, Trail du Taillan (mai), Caucas'Trail, eSCAPade Exotique, Run in Fargues, Foulées Lindoises, La Vitracoise, Trail du Lébérou, Jazz Trail Montastruc, La Raisin d'Or, Nuit du Prince Noir, Trail des Loupiottes, Trail des Étangs, Trail du Lourden, Trail des Coteaux (Prayssas). La Skyrhune serait arrêtée (article de presse, non confirmé).
+  - Date 2027 chez PB Organisation mais distances non publiées : Trail de la Bixintxo (Ciboure, 23/01), Course de la Bixintxo (Briscous, 23/01), Hiruzango (Hasparren, 21/03), La Traversée des Barjots (23/05).
+  - Pas de site officiel trouvé : Festival Trail du Cœur des Landes, Marathon Trail des Forts du Périgord, Trail des Plus Beaux Villages du 47, Aire Trail, Trail du Pays d'Orthe, Ocean Race Mimizan.
+  - Non vérifiés faute de budget : Grand Cœur Nature (Martillac, 16/01), Boucles du Soubestre (28/02), Trace du Boucau (30/05, nature du parcours à préciser), Course Nature des Trois Plateaux (Tonneins, 19/09), La Thomas Boudat, Trail de la Fougère, et la plupart des courses u-Trail « à confirmer » du second semestre. Fiches u-Trail non lues : une partie des Landes, du Lot-et-Garonne et des Pyrénées-Atlantiques.
+  - Exclus : route (Hivernale des Lacs, Foulées Saint-Selvaises…), backyards et formats en durée (Infinity Trail, 10 h de Chiberta), bike & run, relais, combinés, marches, courses réservées aux jeunes, 7 km non classé d'Espelette.
+- **À vérifier à la main :**
+  - Montan'Aspe : dates du 4 au 6 juin sur Pyrénées Chrono, mais toutes les courses sont les 4 et 5 juin (fin retenue : 5 juin) ; 60 ou 61 km pour le Raid Aspois.
+  - Moulis Trail : ProTiming affiche le 6 juin ; d'autres sites donnent le 15 mai.
+  - La Sarladaise : 30 km sur Chrono-Start, 28 km sur le site de la course. Trail des Galopins : 32 ou 31 km. Trace du Cingle : 20 km sur Klikego, 18 km dans le titre de la page de l'organisateur (D+ non renseigné).
+  - Authentic Barjots Trail : dates du 20-21 février, mais le texte de la page cite encore les 21 et 22 février.
+  - Marathon Trail Périgord Vert : départ à Saint-Pardoux-la-Rivière ou à Mialet selon les lignes de la page officielle.
+  - Course des Crêtes : D+ non renseignés, car la page ne les rattache pas clairement à chaque course.
+  - Trail Blanc étoilé : 300 ou 350 m de D+ pour le 7 km ; position de la station placée à la main. Trail Los Bourrous : 12 ou 13 km.
+  - Hors Montan'Aspe et la station de La Pierre-Saint-Martin, les coordonnées sont celles des mairies (approximatives).
+
 ## 2026-12-21 — groupe 1 : Italie, Suisse, Autriche (+ pays prioritaires ; Espagne, Portugal, Andorre en complément)
 
 - Passage Europe du lundi, après le passage France (zone 6). Recherches en langue locale ; toutes les sources retenues sont des sites d'organisateurs ou leurs pages d'inscription officielles (stopandgo.net pour le Portugal, trailrun.be pour quatre courses belges). Environ 80 pages consultées, **au-delà de la soixantaine prévue** par la procédure, car le passage a porté sur deux groupes de pays.
