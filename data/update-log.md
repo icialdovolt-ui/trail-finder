@@ -2,6 +2,29 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-23 — France – Nouvelle-Aquitaine nord (zone 8)
+
+- Passage du mercredi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
+- Découverte : recherche Klikego par département, listes gotrail.run, agenda u-Trail et recherches web. Vérification sur les pages d'inscription et de chronométrage officielles (Klikego, onsinscrit, Chrono-Start, Ikinoa, ProTiming, Njuko, Chronom, chronometrage.com, Jorganize, Adeorun) ou les sites des organisateurs. Environ 150 pages consultées, plus 29 pages u-Trail pour la seule découverte (soit **un peu plus que le plafond de 150** tout compris). La lecture des fiches u-Trail a été arrêtée après la Corrèze et une partie de la Creuse. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 61 événements**, 160 parcours (Charente-Maritime 14, Charente 12, Vienne 11, Corrèze 8, Haute-Vienne 7, Deux-Sèvres 7, Creuse 2). **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 0.** Des tracés existent pour La Mosnacotoise, le Trail des Châtaigniers, l'Ultra Trail de l'île d'Oléron, le Trail des Côteaux de Voutezac, Les Pieds Salés et Bussière-Poitevine, mais sous `/documents/` de Klikego, interdit par robots.txt.
+- Sites inaccessibles : la-mosnacotoise.com (injoignable), traildescoteauxvoutezac.e-monsite.com (403), HelloAsso (403, Trail Découverte de Corignac), page de Noblat Running Evasion (404).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 officielle (Courir36) mais distances non publiées : Le Passage du Viaduc (Glénic, 25/04), Les Foulées du Rail (Dun-le-Palestel, 06/06), La Foulée des Vieilles Pierres (Saint-Silvain-Bas-le-Roc, 20/06).
+  - Distances absentes de la page officielle : Corrida du Cloître (Bellac, 23/01).
+  - Pas de source officielle avec date 2027 : Miaulétou Trail (01/05), Sarabande (Airvault, 04/04 ou juin selon les agrégateurs), Trail Découverte de Corignac (07/03).
+  - Nature du parcours à préciser : L'Orignollaise (11/04, ProTiming : 5, 10 et 20 km, classée « running »), Course du Pont du Diable (28/03, chemins côtiers et route), Foulées de Nieuil-l'Espoir (route et chemins).
+  - Non vérifiés faute de budget : Les Kms du Cœur (Fléac, 21/02), Explor'Run Clion (25/04), La Saulgéenne (04/04), Un P'tit Trail en Plus (Ligugé, 20/03), et les courses du second semestre (Aquaterra, X Trail Corrèze Dordogne, Trail du Confolentais, Trail Diabolique, etc.). Fiches u-Trail non lues pour les départements 87, 16, 17, 79, 86 et la fin de la Creuse.
+  - Exclus : route, backyards et formats en durée (8 h du Coiroux, 6 h de la Tonnelle, 12 h de l'Happyrun, Tic Tac Trail…), courses d'orientation (Trail'O de l'Abbaye, trail-O de La Couronne), canicross, relais, combinés, marches, La Sapurienne (non chronométrée), moins de 5 km.
+- **À vérifier à la main :**
+  - TRAMACA : Klikego indique Brive et « autour du lac du Causse » ; la commune de Lissac-sur-Couze vient d'un agrégateur.
+  - Les Boucles d'Aureil : 11 km dans la liste des épreuves (valeur retenue), 15 km dans le texte de la même page.
+  - Trail des Châtaigniers : le texte de la page cite encore le 8 mars 2026 ; date retenue : 7 mars 2027 (en-tête et épreuves).
+  - Night'Ura Bessines : la page écrit « jeudi 30 avril », or le 30 avril 2027 est un vendredi.
+  - Trail Passe Partout : passages chez des propriétaires encore à confirmer selon l'organisateur.
+  - Ronde des Vignes et Foulées du Maraisthon : part de route ou de chemins roulants à préciser. Gendarmes et Voleurs de Temps, Trail des Verts : jour de chaque course non renseigné.
+  - Coordonnées des mairies (approximatives), sauf le Trail du Miosson.
+
 ## 2026-12-22 — France – Nouvelle-Aquitaine sud (zone 7)
 
 - Passage du mardi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.

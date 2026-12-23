@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "events": [
     {
       "id": "trail-de-mozac-2026",
@@ -173,6 +173,41 @@
       ]
     },
     {
+      "id": "la-mosnacoturne-2027",
+      "name": "La Mosnacoturne",
+      "city": "Mosnac-Saint-Simeux",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.6185,
+      "lng": -0.0192,
+      "coordsApprox": true,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "status": "confirmé",
+      "website": "https://sport.ikinoa.com/fr/evt/lamosnacoturne2027",
+      "source": "https://sport.ikinoa.com/fr/evt/lamosnacoturne2027",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "la-mosnacoturne-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 100,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "la-mosnacoturne-2027-8-5k",
+          "name": "8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": 50,
+          "date": "2027-01-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-nocturne-de-puyferrat-2027",
       "name": "La Nocturne de Puyferrat",
       "city": "Saint-Astier",
@@ -277,6 +312,49 @@
           "distanceKm": 5.5,
           "elevationGain": 186,
           "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-urbain-nocturne-de-la-cite-de-l-ecrit-2027",
+      "name": "Trail Urbain Nocturne de la Cité de l'Écrit",
+      "city": "Montmorillon",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.4249,
+      "lng": 0.868,
+      "coordsApprox": true,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "status": "confirmé",
+      "website": "https://urban-trail-montmorillon-2027.onsinscrit.com/accueil.php?lang=fr",
+      "source": "https://urban-trail-montmorillon-2027.onsinscrit.com/accueil.php?lang=fr",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-urbain-nocturne-de-la-cite-de-l-ecrit-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-urbain-nocturne-de-la-cite-de-l-ecrit-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-urbain-nocturne-de-la-cite-de-l-ecrit-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-01-09",
           "gpx": null
         }
       ]
@@ -559,6 +637,49 @@
       ]
     },
     {
+      "id": "trail-hivernal-les-mathes-la-palmyre-2027",
+      "name": "Trail Hivernal Les Mathes - La Palmyre",
+      "city": "Les Mathes",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.7161,
+      "lng": -1.1439,
+      "coordsApprox": true,
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "status": "confirmé",
+      "website": "https://www.trail-lesmathes-lapalmyre.com/",
+      "source": "https://www.klikego.com/inscription/trail-hivernal-les-mathes-la-palmyre-2027/running-course-a-pied/1691113218274-6",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-hivernal-les-mathes-la-palmyre-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-hivernal-les-mathes-la-palmyre-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-hivernal-les-mathes-la-palmyre-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "belier-blanc-2027",
       "name": "Le Bélier Blanc",
       "city": "La Clusaz",
@@ -595,6 +716,41 @@
           "id": "belier-blanc-2027-8k",
           "name": "Trail 8 km",
           "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-marcillaise-2027",
+      "name": "La Marcillaise",
+      "city": "Marcillé",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "country": "France",
+      "lat": 46.181,
+      "lng": -0.1361,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://www.la-pampa.org",
+      "source": "https://www.klikego.com/inscription/la-marcillaise-2027/running-course-a-pied/1735688535956-3",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "la-marcillaise-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 300,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "la-marcillaise-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
           "elevationGain": null,
           "date": "2027-01-16",
           "gpx": null
@@ -690,6 +846,41 @@
           "name": "42 km",
           "distanceKm": 42,
           "elevationGain": 1650,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "nocturne-de-la-foret-des-loges-2027",
+      "name": "Nocturne de la Forêt des Loges",
+      "city": "Saint-Priest-sous-Aixe",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "country": "France",
+      "lat": 45.8176,
+      "lng": 1.1011,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://www.verneuiloxygene-vo2.fr/nocturne-de-la-foret-des-loges/",
+      "source": "https://www.verneuiloxygene-vo2.fr/nocturne-de-la-foret-des-loges/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "nocturne-de-la-foret-des-loges-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "nocturne-de-la-foret-des-loges-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-01-16",
           "gpx": null
         }
@@ -1242,6 +1433,49 @@
       ]
     },
     {
+      "id": "trail-insolite-de-liguge-2027",
+      "name": "Trail Insolite de Ligugé",
+      "city": "Ligugé",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.5177,
+      "lng": 0.3305,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://trail-insolite-de-liguge-2027.onsinscrit.com/",
+      "source": "https://trail-insolite-de-liguge-2027.onsinscrit.com/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-insolite-de-liguge-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-insolite-de-liguge-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-insolite-de-liguge-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ocres-et-limons-2027",
       "name": "Trail Ocres et Limons",
       "city": "Mormoiron",
@@ -1272,6 +1506,49 @@
           "distanceKm": 13,
           "elevationGain": null,
           "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "l-hivernale-de-la-grande-champagne-2027",
+      "name": "L'Hivernale de la Grande Champagne",
+      "city": "Lignières-Ambleville",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.5579,
+      "lng": -0.1826,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://trailgrandechampagne.com/",
+      "source": "https://www.klikego.com/inscription/lhivernale-de-la-grande-champagne-2027/running-course-a-pied/1666821547546-8",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "l-hivernale-de-la-grande-champagne-2027-32k",
+          "name": "La Darkstar",
+          "distanceKm": 32,
+          "elevationGain": 900,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "l-hivernale-de-la-grande-champagne-2027-20k",
+          "name": "La Darkside",
+          "distanceKm": 20,
+          "elevationGain": 450,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "l-hivernale-de-la-grande-champagne-2027-12k",
+          "name": "Nuit Noire",
+          "distanceKm": 12,
+          "elevationGain": 200,
+          "date": "2027-01-23",
           "gpx": null
         }
       ]
@@ -1499,6 +1776,41 @@
       ]
     },
     {
+      "id": "urban-trail-la-rochelle-2027",
+      "name": "Urban Trail La Rochelle",
+      "city": "La Rochelle",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 46.1596,
+      "lng": -1.1513,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://www.utlr.fr/",
+      "source": "https://www.klikego.com/inscription/urban-trail-la-rochelle-2027/running-course-a-pied/1744329685968-2",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "urban-trail-la-rochelle-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-la-rochelle-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "cannes-urban-trail-2027",
       "name": "Cannes Urban Trail",
       "city": "Cannes",
@@ -1570,6 +1882,41 @@
           "id": "trail-des-neiges-saint-regis-2027-14k",
           "name": "Trail des Neiges 14 km",
           "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-potiers-2027",
+      "name": "Trail des Potiers",
+      "city": "La Chapelle-des-Pots",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.7595,
+      "lng": -0.5413,
+      "coordsApprox": true,
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "status": "confirmé",
+      "website": "https://chrono-start.com/events/trail-des-potiers/",
+      "source": "https://chrono-start.com/events/trail-des-potiers/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-des-potiers-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-potiers-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-01-24",
           "gpx": null
@@ -1697,6 +2044,41 @@
       ]
     },
     {
+      "id": "nocturne-de-l-ile-madame-2027",
+      "name": "Nocturne de l'Île Madame",
+      "city": "Port-des-Barques",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.9474,
+      "lng": -1.0796,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "status": "confirmé",
+      "website": "https://chronom.org/?page=manifestation&id_manif=497",
+      "source": "https://chronom.org/?page=manifestation&id_manif=497",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "nocturne-de-l-ile-madame-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "nocturne-de-l-ile-madame-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-01-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "roc-trail-2027",
       "name": "Roc'trail",
       "city": "Paussac-et-Saint-Vivien",
@@ -1794,6 +2176,49 @@
           "distanceKm": 7,
           "elevationGain": 360,
           "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-chandeleur-2027",
+      "name": "Trail de la Chandeleur",
+      "city": "La Couronne",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.6084,
+      "lng": 0.1014,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "status": "confirmé",
+      "website": "https://cof16.fr/presentation-trail/",
+      "source": "https://sport.ikinoa.com/fr/evt/la-couronne-trail-de-la-chandeleur-2027",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-de-la-chandeleur-2027-18k",
+          "name": "18 km nocturne",
+          "distanceKm": 18,
+          "elevationGain": 300,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-chandeleur-2027-10k",
+          "name": "10 km nocturne",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-chandeleur-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-01-30",
           "gpx": null
         }
       ]
@@ -2110,6 +2535,84 @@
       ]
     },
     {
+      "id": "trail-du-miosson-2027",
+      "name": "Trail du Miosson",
+      "city": "Saint-Benoît",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.5401,
+      "lng": 0.3743,
+      "coordsApprox": false,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.poitiersco.org/courses/trail-du-miosson-2027",
+      "source": "https://www.poitiersco.org/courses/trail-du-miosson-2027",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-du-miosson-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 422,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-miosson-2027-15-6k",
+          "name": "15,6 km",
+          "distanceKm": 15.6,
+          "elevationGain": 280,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-miosson-2027-8-8k",
+          "name": "8,8 km",
+          "distanceKm": 8.8,
+          "elevationGain": 162,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "hivern-xtrail-2027",
+      "name": "Hivern XTrail",
+      "city": "Servières-le-Château",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "country": "France",
+      "lat": 45.132,
+      "lng": 2.0229,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "status": "confirmé",
+      "website": "https://www.xtrail-correze-dordogne.com/course/hivern-xtrail/",
+      "source": "https://chrono-start.com/events/hivern-xtrail/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "hivern-xtrail-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 1250,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "hivern-xtrail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 750,
+          "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "l-estrail-chure-2027",
       "name": "L'Estrail'chure",
       "city": "L'Estréchure",
@@ -2147,6 +2650,41 @@
           "name": "Trail 12 km",
           "distanceKm": 12,
           "elevationGain": 500,
+          "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-noctutrail-du-lambon-2027",
+      "name": "La Noctutrail du Lambon",
+      "city": "Aigondigné",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "country": "France",
+      "lat": 46.2945,
+      "lng": -0.2885,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "status": "confirmé",
+      "website": "https://chrono-start.com/events/la-noctutrail-du-lambon/",
+      "source": "https://chrono-start.com/events/la-noctutrail-du-lambon/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "la-noctutrail-du-lambon-2027-31k",
+          "name": "31 km",
+          "distanceKm": 31,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "la-noctutrail-du-lambon-2027-14-5k",
+          "name": "14,5 km",
+          "distanceKm": 14.5,
+          "elevationGain": null,
           "date": "2027-02-06",
           "gpx": null
         }
@@ -2825,6 +3363,41 @@
       ]
     },
     {
+      "id": "trail-du-bois-charmant-2027",
+      "name": "Trail du Bois Charmant",
+      "city": "Archingeay",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.932,
+      "lng": -0.7056,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://trailduboischarmant.wordpress.com",
+      "source": "https://chrono-start.com/events/trail-du-bois-charmant/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-du-bois-charmant-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bois-charmant-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-givre-2027",
       "name": "Trail Givré",
       "city": "Montanay",
@@ -3109,6 +3682,49 @@
       ]
     },
     {
+      "id": "la-galopade-des-amoureux-2027",
+      "name": "La Galopade des Amoureux",
+      "city": "Vouillé",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.6387,
+      "lng": 0.165,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://galopade-des-amoureux-2027.onsinscrit.com/",
+      "source": "https://galopade-des-amoureux-2027.onsinscrit.com/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "la-galopade-des-amoureux-2027-24k",
+          "name": "La Sérénade",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "la-galopade-des-amoureux-2027-16k",
+          "name": "La Galopade",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "la-galopade-des-amoureux-2027-7-5k",
+          "name": "La Balade",
+          "distanceKm": 7.5,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "le-trailou-2027",
       "name": "Le Trailou",
       "city": "Saint-Rome-de-Tarn",
@@ -3256,6 +3872,103 @@
           "distanceKm": 13,
           "elevationGain": 370,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-cote-sauvage-2027",
+      "name": "Trail Côte Sauvage",
+      "city": "La Tremblade",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.7706,
+      "lng": -1.1404,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "http://www.club-co17.com/",
+      "source": "https://www.klikego.com/inscription/trail-cote-sauvage-14-fevrier-2027/running-course-a-pied/1507376567885-10",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-cote-sauvage-2027-28-5k",
+          "name": "28,5 km",
+          "distanceKm": 28.5,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-cote-sauvage-2027-18-5k",
+          "name": "18,5 km",
+          "distanceKm": 18.5,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-saint-valentin-d-aubusson-2027",
+      "name": "Trail de la Saint-Valentin d'Aubusson",
+      "city": "Aubusson",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Creuse",
+      "country": "France",
+      "lat": 45.9566,
+      "lng": 2.17,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-saint-valentin-2027/running-course-a-pied/1700012433865-4",
+      "source": "https://www.klikego.com/inscription/trail-de-la-saint-valentin-2027/running-course-a-pied/1700012433865-4",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-de-la-saint-valentin-d-aubusson-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-saint-valentin-d-aubusson-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-g2a-2027",
+      "name": "Trail du G2A",
+      "city": "Ruelle-sur-Touvre",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.6791,
+      "lng": 0.2302,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://www.g2athle.com/crosstraildug2a",
+      "source": "https://sport.ikinoa.com/fr/evt/traildug2a2027",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-du-g2a-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 200,
+          "date": "2027-02-14",
           "gpx": null
         }
       ]
@@ -3710,6 +4423,49 @@
       ]
     },
     {
+      "id": "le-feu-au-lac-2027",
+      "name": "Le Feu au Lac",
+      "city": "Châtellerault",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.818,
+      "lng": 0.5466,
+      "coordsApprox": true,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "status": "confirmé",
+      "website": "https://le-feu-au-lac-2027.onsinscrit.com/accueil.php?lang=fr",
+      "source": "https://le-feu-au-lac-2027.onsinscrit.com/accueil.php?lang=fr",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "le-feu-au-lac-2027-24k",
+          "name": "La Rainette",
+          "distanceKm": 24,
+          "elevationGain": 152,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "le-feu-au-lac-2027-16k",
+          "name": "La Kermit",
+          "distanceKm": 16,
+          "elevationGain": 115,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "le-feu-au-lac-2027-9k",
+          "name": "La Caméléon",
+          "distanceKm": 9,
+          "elevationGain": 77,
+          "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-in-simorre-2027",
       "name": "Trail in Simorre",
       "city": "Simorre",
@@ -3847,6 +4603,92 @@
       ]
     },
     {
+      "id": "trail-du-val-d-egray-2027",
+      "name": "Trail du Val d'Egray",
+      "city": "Champdeniers",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "country": "France",
+      "lat": 46.4839,
+      "lng": -0.4058,
+      "coordsApprox": true,
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://www.la-legrays-club.fr/",
+      "source": "https://chrono-start.com/events/trail-du-val-degray/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-du-val-d-egray-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-val-d-egray-2027-18-5k",
+          "name": "18,5 km nocturne",
+          "distanceKm": 18.5,
+          "elevationGain": null,
+          "date": "2027-02-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-val-d-egray-2027-11-5k",
+          "name": "11,5 km",
+          "distanceKm": 11.5,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "le-trail-des-buis-2027",
+      "name": "Le Trail des Buis",
+      "city": "Buxerolles",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.5982,
+      "lng": 0.353,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://trail-des-buis-2027.onsinscrit.com/",
+      "source": "https://trail-des-buis-2027.onsinscrit.com/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "le-trail-des-buis-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "le-trail-des-buis-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "le-trail-des-buis-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-alpilles-glanum-2027",
       "name": "Trail Alpilles Glanum",
       "city": "Saint-Rémy-de-Provence",
@@ -3884,6 +4726,49 @@
           "name": "Alpillette course 10 km",
           "distanceKm": 10,
           "elevationGain": 280,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-truffe-2027",
+      "name": "Trail de la Truffe",
+      "city": "Chartrier-Ferrière",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "country": "France",
+      "lat": 45.0709,
+      "lng": 1.4516,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://jorganize.fr/jlive",
+      "source": "https://jorganize.fr/jlive",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-de-la-truffe-2027-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-truffe-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-truffe-2027-13k",
+          "name": "Course nature 13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
           "date": "2027-02-28",
           "gpx": null
         }
@@ -3962,6 +4847,41 @@
           "name": "Course nature 12 km",
           "distanceKm": 12,
           "elevationGain": 530,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-via-agrippa-2027",
+      "name": "Trail Via Agrippa",
+      "city": "Saint-Auvent",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "country": "France",
+      "lat": 45.8047,
+      "lng": 0.9321,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-via-agrippa-2027/running-course-a-pied/1609449728320-7",
+      "source": "https://www.klikego.com/inscription/trail-via-agrippa-2027/running-course-a-pied/1609449728320-7",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-via-agrippa-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-via-agrippa-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
           "date": "2027-02-28",
           "gpx": null
         }
@@ -4715,6 +5635,49 @@
       ]
     },
     {
+      "id": "le-trefle-a-4-feuilles-2027",
+      "name": "Le Trèfle à 4 Feuilles",
+      "city": "Vivonne",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.4263,
+      "lng": 0.2585,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://trefle-a-4-feuilles-2027.onsinscrit.com/",
+      "source": "https://trefle-a-4-feuilles-2027.onsinscrit.com/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "le-trefle-a-4-feuilles-2027-24-5k",
+          "name": "24,5 km",
+          "distanceKm": 24.5,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "le-trefle-a-4-feuilles-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "le-trefle-a-4-feuilles-2027-6-8k",
+          "name": "6,8 km",
+          "distanceKm": 6.8,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "louts-trail-2027",
       "name": "Louts Trail",
       "city": "Louer",
@@ -4814,6 +5777,119 @@
           "name": "La Grenette",
           "distanceKm": 13,
           "elevationGain": 420,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-chataigniers-2027",
+      "name": "Trail des Châtaigniers",
+      "city": "Beynat",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "country": "France",
+      "lat": 45.124,
+      "lng": 1.7232,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-chataigniers-2027/running-course-a-pied/1638911564531-6",
+      "source": "https://www.klikego.com/inscription/trail-des-chataigniers-2027/running-course-a-pied/1638911564531-6",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-des-chataigniers-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1350,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-chataigniers-2027-26k",
+          "name": "À la conquête de Roche de Vic",
+          "distanceKm": 26,
+          "elevationGain": 750,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-chataigniers-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 500,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-foulees-chapelaises-2027",
+      "name": "Trail des Foulées Chapelaises",
+      "city": "La Chapelle-Saint-Laurent",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "country": "France",
+      "lat": 46.7462,
+      "lng": -0.477,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-les-foulees-chapelaises-2027/running-course-a-pied/1677015040086-4",
+      "source": "https://www.klikego.com/inscription/trail-les-foulees-chapelaises-2027/running-course-a-pied/1677015040086-4",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-des-foulees-chapelaises-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-foulees-chapelaises-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-chateau-de-la-gataudiere-2027",
+      "name": "Trail du Château de la Gataudière",
+      "city": "Marennes-Hiers-Brouage",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.8237,
+      "lng": -1.104,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://chronometrage.com/events/trailduchateaudelagateaudiere",
+      "source": "https://chronometrage.com/events/trailduchateaudelagateaudiere",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-du-chateau-de-la-gataudiere-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-chateau-de-la-gataudiere-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-03-07",
           "gpx": null
         }
@@ -4943,6 +6019,65 @@
           "name": "Trail Man 7 km",
           "distanceKm": 7,
           "elevationGain": 360,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-urbain-angoumoisin-2027",
+      "name": "Trail Urbain Angoumoisin",
+      "city": "Angoulême",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.6485,
+      "lng": 0.1561,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://in.njuko.com/tua-2027?currentPage=select-competition",
+      "source": "https://in.njuko.com/tua-2027?currentPage=select-competition",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-urbain-angoumoisin-2027-88k",
+          "name": "L'Ultra 88 km",
+          "distanceKm": 88,
+          "elevationGain": 1461,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-urbain-angoumoisin-2027-44k",
+          "name": "44 km",
+          "distanceKm": 44,
+          "elevationGain": 888,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-urbain-angoumoisin-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 377,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-urbain-angoumoisin-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 257,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-urbain-angoumoisin-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": 128,
           "date": "2027-03-07",
           "gpx": null
         }
@@ -5198,6 +6333,33 @@
       ]
     },
     {
+      "id": "15-km-des-garennes-2027",
+      "name": "15 km des Garennes",
+      "city": "Cozes",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.5843,
+      "lng": -0.8298,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.courir17.fr",
+      "source": "https://www.klikego.com/inscription/15-km-des-garennes-2027/running-course-a-pied/1526090707691-8",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "15-km-des-garennes-2027-15-4k",
+          "name": "15,4 km",
+          "distanceKm": 15.4,
+          "elevationGain": 140,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "caluire-urban-trail-2027",
       "name": "Caluire Urban Trail",
       "city": "Caluire-et-Cuire",
@@ -5320,6 +6482,84 @@
           "id": "gambade-du-loubatas-2027-10k",
           "name": "Gambade du Loubatas 10 km",
           "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-ronde-des-vignes-2027",
+      "name": "La Ronde des Vignes",
+      "city": "Saint-Sornin",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.6923,
+      "lng": 0.4382,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://sport.ikinoa.com/fr/evt/larondedesvignes",
+      "source": "https://sport.ikinoa.com/fr/evt/larondedesvignes",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "la-ronde-des-vignes-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 400,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "la-ronde-des-vignes-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 200,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-runaudot-2027",
+      "name": "La Runaudot",
+      "city": "Loudun",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 47.0104,
+      "lng": 0.0823,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.runaudot.fr/",
+      "source": "https://www.runaudot.fr/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "la-runaudot-2027-17k",
+          "name": "La Martray",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "la-runaudot-2027-8k",
+          "name": "La Cornay",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "la-runaudot-2027-5k",
+          "name": "La Théophraste",
+          "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
@@ -6118,6 +7358,95 @@
       ]
     },
     {
+      "id": "trail-passe-partout-triouzoune-2027",
+      "name": "Trail Passe Partout Triouzoune",
+      "city": "Neuvic",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "country": "France",
+      "lat": 45.3827,
+      "lng": 2.2726,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://trail-passe-partout.fr/",
+      "source": "https://www.klikego.com/inscription/le-passe-partout-triouzoune-2027/running-course-a-pied/1728587084967-3",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-passe-partout-triouzoune-2027-28k",
+          "name": "La Patrick Champaney",
+          "distanceKm": 28,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-passe-partout-triouzoune-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 300,
+          "date": "2027-03-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "croissant-trail-2027",
+      "name": "Croissant Trail",
+      "city": "Niort",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "country": "France",
+      "lat": 46.3237,
+      "lng": -0.4648,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://chrono-start.com/events/croissant-trail/",
+      "source": "https://chrono-start.com/events/croissant-trail/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "croissant-trail-2027-7-5k",
+          "name": "Trail urbain 7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulees-de-bussiere-poitevine-2027",
+      "name": "Foulées de Bussière-Poitevine",
+      "city": "Val-d'Oire-et-Gartempe",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "country": "France",
+      "lat": 46.2341,
+      "lng": 0.9061,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-35emes-foulees-de-bussiere-poitevine-2027/running-course-a-pied/1636670109933-5",
+      "source": "https://www.klikego.com/inscription/les-35emes-foulees-de-bussiere-poitevine-2027/running-course-a-pied/1636670109933-5",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "foulees-de-bussiere-poitevine-2027-18k",
+          "name": "Course nature 18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grand-trail-du-garlaban-2027",
       "name": "Grand Trail du Garlaban",
       "city": "Roquevaire",
@@ -6233,6 +7562,49 @@
           "name": "Course nature 17 km",
           "distanceKm": 17,
           "elevationGain": 480,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-chemins-des-cloitres-2027",
+      "name": "Les Chemins des Cloîtres",
+      "city": "Lencloître",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.8136,
+      "lng": 0.3268,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://chemins-des-cloitres-2027.onsinscrit.com/accueil.php?lang=fr",
+      "source": "https://chemins-des-cloitres-2027.onsinscrit.com/accueil.php?lang=fr",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "les-chemins-des-cloitres-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "les-chemins-des-cloitres-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "les-chemins-des-cloitres-2027-9k",
+          "name": "Course nature 9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
           "date": "2027-03-21",
           "gpx": null
         }
@@ -6532,6 +7904,49 @@
       ]
     },
     {
+      "id": "les-pieds-sales-de-l-ile-de-re-2027",
+      "name": "Les Pieds Salés de l'île de Ré",
+      "city": "Ars-en-Ré",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 46.2085,
+      "lng": -1.5158,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-pieds-sales-de-lile-de-re-2027/running-course-a-pied/1767214390657-2",
+      "source": "https://www.klikego.com/inscription/les-pieds-sales-de-lile-de-re-2027/running-course-a-pied/1767214390657-2",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "les-pieds-sales-de-l-ile-de-re-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "les-pieds-sales-de-l-ile-de-re-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "les-pieds-sales-de-l-ile-de-re-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "runlagnes-2027",
       "name": "RunLagnes",
       "city": "Lagnes",
@@ -6621,6 +8036,60 @@
           "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-03-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-verts-2027",
+      "name": "Trail des Verts",
+      "city": "Fontcouverte",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.7724,
+      "lng": -0.5923,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://chronom.org/?page=manifestation&id_manif=495",
+      "source": "https://chronom.org/?page=manifestation&id_manif=495",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-des-verts-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-verts-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-verts-2027-14k",
+          "name": "14 km nocturne",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-verts-2027-9k",
+          "name": "9 km nocturne",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-verts-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
           "gpx": null
         }
       ]
@@ -6980,6 +8449,33 @@
       ]
     },
     {
+      "id": "ultra-trail-de-l-ile-d-oleron-2027",
+      "name": "Ultra Trail de l'île d'Oléron",
+      "city": "Le Château-d'Oléron",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.8856,
+      "lng": -1.1953,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://ut-oleron.fr/",
+      "source": "https://www.klikego.com/inscription/ultra-trail-de-lile-doleron-2027/running-course-a-pied/1695760050266-4",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "ultra-trail-de-l-ile-d-oleron-2027-100k",
+          "name": "100 km",
+          "distanceKm": 100,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grenoble-vizille-2027",
       "name": "Grenoble Vizille",
       "city": "Eybens",
@@ -7008,6 +8504,41 @@
           "id": "grenoble-vizille-2027-20k",
           "name": "Trail Court 20 km (solo ou relais)",
           "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "l-agglomeree-2027",
+      "name": "L'Agglomérée",
+      "city": "Tulle",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "country": "France",
+      "lat": 45.2658,
+      "lng": 1.7717,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://lagglomeree.agglo-tulle.fr/",
+      "source": "https://www.klikego.com/inscription/agglomeree-2027/running-course-a-pied/1669340202895-4",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "l-agglomeree-2027-28k",
+          "name": "Lagraulière-Tulle",
+          "distanceKm": 28,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "l-agglomeree-2027-11k",
+          "name": "Naves-Tulle",
+          "distanceKm": 11,
           "elevationGain": null,
           "date": "2027-04-04",
           "gpx": null
@@ -7165,6 +8696,49 @@
           "name": "Trail découverte",
           "distanceKm": 9,
           "elevationGain": 300,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "monts-de-blond-nature-trail-2027",
+      "name": "Monts de Blond Nature Trail",
+      "city": "Cieux",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "country": "France",
+      "lat": 45.9907,
+      "lng": 1.0472,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/monts-de-blond-nature-trail-2027/running-course-a-pied/1793067943093-1",
+      "source": "https://www.klikego.com/inscription/monts-de-blond-nature-trail-2027/running-course-a-pied/1793067943093-1",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "monts-de-blond-nature-trail-2027-43-61k",
+          "name": "La ronde des puys",
+          "distanceKm": 43.61,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "monts-de-blond-nature-trail-2027-22-76k",
+          "name": "Les cimes",
+          "distanceKm": 22.76,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "monts-de-blond-nature-trail-2027-11-06k",
+          "name": "La source",
+          "distanceKm": 11.06,
+          "elevationGain": null,
           "date": "2027-04-04",
           "gpx": null
         }
@@ -7776,6 +9350,41 @@
       ]
     },
     {
+      "id": "chermi-trail-2027",
+      "name": "Chermi'Trail",
+      "city": "Chermignac",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.6832,
+      "lng": -0.6716,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/chermitrail-2027/running-course-a-pied/1795743324492-1",
+      "source": "https://www.klikego.com/inscription/chermitrail-2027/running-course-a-pied/1795743324492-1",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "chermi-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "chermi-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "course-de-la-trevaresse-2027",
       "name": "Course de la Trévaresse",
       "city": "Saint-Cannat",
@@ -7882,6 +9491,49 @@
           "id": "ronde-de-chateau-gombert-2027-7k",
           "name": "L'Inoubliable 7,2 km",
           "distanceKm": 7.2,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-foret-de-lenfant-2027",
+      "name": "Trail de la Forêt de Lenfant",
+      "city": "Saint-Gence",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "country": "France",
+      "lat": 45.9217,
+      "lng": 1.1381,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "http://www.saint-gence-athle.fr",
+      "source": "https://www.klikego.com/inscription/trail-de-la-foret-de-lenfant-2027/running-course-a-pied/1792551458725-1",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-de-la-foret-de-lenfant-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-foret-de-lenfant-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-foret-de-lenfant-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-04-11",
           "gpx": null
@@ -8268,6 +9920,41 @@
       ]
     },
     {
+      "id": "trail-du-golf-de-la-pree-2027",
+      "name": "Trail du Golf de La Prée",
+      "city": "Marsilly",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 46.2295,
+      "lng": -1.1347,
+      "coordsApprox": true,
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-golf-de-la-pree-2027/running-course-a-pied/1781557636983-2",
+      "source": "https://www.klikego.com/inscription/trail-du-golf-de-la-pree-2027/running-course-a-pied/1781557636983-2",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-du-golf-de-la-pree-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-golf-de-la-pree-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trans-aubrac-2027",
       "name": "Trans Aubrac",
       "city": "Bertholène",
@@ -8375,6 +10062,92 @@
           "name": "Course nature 12 km",
           "distanceKm": 12,
           "elevationGain": 350,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-hippodrome-2027",
+      "name": "Trail de l'Hippodrome",
+      "city": "Montignac-Charente",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.7627,
+      "lng": 0.1239,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://www.traildelhippodrome.fr/",
+      "source": "https://www.klikego.com/inscription/trail-de-lhippodrome-2027/running-course-a-pied/1791255945997-1",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-de-l-hippodrome-2027-19k",
+          "name": "Le Prix de La Boixe",
+          "distanceKm": 19,
+          "elevationGain": 240,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-hippodrome-2027-13-5k",
+          "name": "La Foulée des Jockeys",
+          "distanceKm": 13.5,
+          "elevationGain": 200,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-hippodrome-2027-9k",
+          "name": "L'Échappée des Pur-Sang",
+          "distanceKm": 9,
+          "elevationGain": 160,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-fee-melusine-2027",
+      "name": "Trail de la Fée Mélusine",
+      "city": "Lusignan",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.4349,
+      "lng": 0.1228,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://trail-de-la-fee-melusine-2027.onsinscrit.com/accueil.php?lang=fr",
+      "source": "https://trail-de-la-fee-melusine-2027.onsinscrit.com/accueil.php?lang=fr",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-de-la-fee-melusine-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-fee-melusine-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-fee-melusine-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
           "date": "2027-04-18",
           "gpx": null
         }
@@ -8503,6 +10276,57 @@
       ]
     },
     {
+      "id": "course-de-la-vallee-des-fresques-2027",
+      "name": "Course de la Vallée des Fresques",
+      "city": "Saint-Savin",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "country": "France",
+      "lat": 46.5653,
+      "lng": 0.8653,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://la-vallee-des-fresques-2027.onsinscrit.com/accueil.php?lang=fr",
+      "source": "https://la-vallee-des-fresques-2027.onsinscrit.com/accueil.php?lang=fr",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "course-de-la-vallee-des-fresques-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "course-de-la-vallee-des-fresques-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "course-de-la-vallee-des-fresques-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "course-de-la-vallee-des-fresques-2027-7-5k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "duo-trail-sainte-baume-2027",
       "name": "Duo Trail Sainte Baume",
       "city": "Méounes-lès-Montrieux",
@@ -8612,6 +10436,57 @@
           "distanceKm": 15,
           "elevationGain": null,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "millevaches-monedieres-trail-2027",
+      "name": "Millevaches Monédières Trail",
+      "city": "Bugeat",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "country": "France",
+      "lat": 45.597,
+      "lng": 1.9274,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://mmrt.fr/",
+      "source": "https://www.klikego.com/inscription/trail-des-millevaches-monedieres-2027/running-course-a-pied-marche-nordique/1638997816334-6",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "millevaches-monedieres-trail-2027-57k",
+          "name": "Olympic Trail Alain Mimoun",
+          "distanceKm": 57,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "millevaches-monedieres-trail-2027-27k",
+          "name": "Trail des 1000 Sources",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "millevaches-monedieres-trail-2027-19k",
+          "name": "Cross-country Trail",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "millevaches-monedieres-trail-2027-7k",
+          "name": "Trail des Furieux",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-24",
           "gpx": null
         }
       ]
@@ -9150,6 +11025,33 @@
       ]
     },
     {
+      "id": "night-ura-2027",
+      "name": "Night'Ura",
+      "city": "Bessines",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "country": "France",
+      "lat": 46.3017,
+      "lng": -0.5142,
+      "coordsApprox": true,
+      "startDate": "2027-04-30",
+      "endDate": "2027-04-30",
+      "status": "confirmé",
+      "website": "https://chronometrage.com/events/nighturabessines30avril2027",
+      "source": "https://chronometrage.com/events/nighturabessines30avril2027",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "night-ura-2027-10k",
+          "name": "Course nature semi-nocturne 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "les-foulees-du-vignoble-martillacais-2027",
       "name": "Les Foulées du Vignoble Martillacais",
       "city": "Martillac",
@@ -9238,6 +11140,84 @@
           "name": "25 km",
           "distanceKm": 25,
           "elevationGain": 1950,
+          "date": "2027-05-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-coteaux-de-voutezac-2027",
+      "name": "Trail des Côteaux de Voutezac",
+      "city": "Voutezac",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "country": "France",
+      "lat": 45.2919,
+      "lng": 1.4368,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "confirmé",
+      "website": "http://traildescoteauxvoutezac.e-monsite.com",
+      "source": "https://www.klikego.com/inscription/trail-et-rando-des-coteaux-voutezac-2027/running-course-a-pied/1643665602486-10",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-des-coteaux-de-voutezac-2027-49k",
+          "name": "49 km",
+          "distanceKm": 49,
+          "elevationGain": 2000,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-coteaux-de-voutezac-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 1000,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-coteaux-de-voutezac-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 400,
+          "date": "2027-05-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-boucles-d-aureil-2027",
+      "name": "Les Boucles d'Aureil",
+      "city": "Aureil",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "country": "France",
+      "lat": 45.8064,
+      "lng": 1.3929,
+      "coordsApprox": true,
+      "startDate": "2027-05-02",
+      "endDate": "2027-05-02",
+      "status": "confirmé",
+      "website": "https://www.lesbouclesdaureil.fr/",
+      "source": "https://www.klikego.com/inscription/38eme-boucles-daureil-2027/running-course-a-pied/1671070927730-5",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "les-boucles-d-aureil-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "les-boucles-d-aureil-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
           "date": "2027-05-02",
           "gpx": null
         }
@@ -9960,6 +11940,92 @@
       ]
     },
     {
+      "id": "la-mosnacotoise-2027",
+      "name": "La Mosnacotoise",
+      "city": "Mosnac-Saint-Simeux",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.6185,
+      "lng": -0.0192,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "http://www.la-mosnacotoise.com",
+      "source": "https://www.klikego.com/inscription/la-mosnacotoise-trail-du-vignoble-cognacais-2027/running-course-a-pied/1411443328742-2",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "la-mosnacotoise-2027-29k",
+          "name": "Grand Prix de Mosnac",
+          "distanceKm": 29,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "la-mosnacotoise-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "la-mosnacotoise-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-foulees-du-maraisthon-2027",
+      "name": "Les Foulées du Maraisthon",
+      "city": "Sansais",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "country": "France",
+      "lat": 46.2743,
+      "lng": -0.5855,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://fouleesdumaraisthon.fr",
+      "source": "https://fouleesdumaraisthon.fr",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "les-foulees-du-maraisthon-2027-42k",
+          "name": "Marathon",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "les-foulees-du-maraisthon-2027-21k",
+          "name": "Semi-marathon",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "les-foulees-du-maraisthon-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-barousse-2027",
       "name": "Trail de la Barousse",
       "city": "Ferrère",
@@ -10089,6 +12155,53 @@
           "distanceKm": 8.59,
           "elevationGain": 606,
           "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-gendarmes-et-les-voleurs-de-temps-2027",
+      "name": "Les Gendarmes et les Voleurs de Temps",
+      "city": "Ambazac",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "country": "France",
+      "lat": 45.9582,
+      "lng": 1.4021,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://gendarmes-et-voleurs.com/",
+      "source": "https://gendarmes-et-voleurs.com/epreuves/",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "les-gendarmes-et-les-voleurs-de-temps-2027-32k",
+          "name": "Les Voleurs de Temps",
+          "distanceKm": 32,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "les-gendarmes-et-les-voleurs-de-temps-2027-20k",
+          "name": "Trail des Hureaux",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "les-gendarmes-et-les-voleurs-de-temps-2027-10k",
+          "name": "Trail découverte",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "les-gendarmes-et-les-voleurs-de-temps-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
           "gpx": null
         }
       ]
@@ -10342,6 +12455,57 @@
           "distanceKm": 10.4,
           "elevationGain": 450,
           "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "grand-trail-de-la-folle-blanche-2027",
+      "name": "Grand Trail de la Folle Blanche",
+      "city": "Val-de-Cognac",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.744,
+      "lng": -0.3568,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.teamouinsouins.com",
+      "source": "https://www.klikego.com/inscription/grand-trail-de-la-folle-blanche-2027/running-course-a-pied/1640123873256-6",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "grand-trail-de-la-folle-blanche-2027-35k",
+          "name": "Le Défi de l'Antenne",
+          "distanceKm": 35,
+          "elevationGain": 1000,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-de-la-folle-blanche-2027-25k",
+          "name": "Grand Tour de l'Abaca",
+          "distanceKm": 25,
+          "elevationGain": 600,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-de-la-folle-blanche-2027-16k",
+          "name": "Boucle du Chêne Vert",
+          "distanceKm": 16,
+          "elevationGain": 300,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "grand-trail-de-la-folle-blanche-2027-9k",
+          "name": "Petit Tour de la Cheminée",
+          "distanceKm": 9,
+          "elevationGain": 150,
+          "date": "2027-05-16",
           "gpx": null
         }
       ]
@@ -11273,6 +13437,49 @@
       ]
     },
     {
+      "id": "roc-n-run-2027",
+      "name": "Roc N Run",
+      "city": "Sers",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.5987,
+      "lng": 0.3222,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://sport.ikinoa.com/fr/evt/rocnrun2027",
+      "source": "https://sport.ikinoa.com/fr/evt/rocnrun2027",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "roc-n-run-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 400,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "roc-n-run-2027-15k",
+          "name": "L'Australopithèque",
+          "distanceKm": 15,
+          "elevationGain": 350,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "roc-n-run-2027-9k",
+          "name": "La Cro-Magnon",
+          "distanceKm": 9,
+          "elevationGain": 200,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-mimet-2027",
       "name": "Trail de Mimet",
       "city": "Mimet",
@@ -11510,6 +13717,49 @@
           "date": "2027-05-29",
           "gpx": "data/gpx/trails-du-hautacam-2027-24k.gpx",
           "gpxSource": "https://www.trails-hautacam.com/files/27/24km/30/Trail-Hautacam-24-km.gpx"
+        }
+      ]
+    },
+    {
+      "id": "tramaca-2027",
+      "name": "TRAMACA",
+      "city": "Lissac-sur-Couze",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "country": "France",
+      "lat": 45.1032,
+      "lng": 1.4606,
+      "coordsApprox": true,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-30",
+      "status": "confirmé",
+      "website": "https://assolimouvinstaps.wixsite.com/website",
+      "source": "https://www.klikego.com/inscription/tramaca-2027/running-course-a-pied/1762205062649-2",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "tramaca-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "tramaca-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "tramaca-2027-11k",
+          "name": "11 km semi-nocturne",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
         }
       ]
     },
@@ -12134,6 +14384,49 @@
       ]
     },
     {
+      "id": "trail-des-borderies-2027",
+      "name": "Trail des Borderies",
+      "city": "Saint-Laurent-de-Cognac",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.6964,
+      "lng": -0.4083,
+      "coordsApprox": true,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8700-trail-des-borderies",
+      "source": "https://protiming.fr/events/8700-trail-des-borderies",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-des-borderies-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-borderies-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-borderies-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-06-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-cagire-2027",
       "name": "Trail du Cagire",
       "city": "Juzet-d'Izaut",
@@ -12533,6 +14826,49 @@
       ]
     },
     {
+      "id": "trail-des-aqueducs-2027",
+      "name": "Trail des Aqueducs",
+      "city": "Vénérand",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "country": "France",
+      "lat": 45.7935,
+      "lng": -0.5563,
+      "coordsApprox": true,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-aqueducs-2027/running-course-a-pied/1785975002608-1",
+      "source": "https://www.klikego.com/inscription/trail-des-aqueducs-2027/running-course-a-pied/1785975002608-1",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-des-aqueducs-2027-22k",
+          "name": "Le Grand Aqueduc",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-aqueducs-2027-13k",
+          "name": "Le Moyen Aqueduc",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-aqueducs-2027-6k",
+          "name": "Le Petit Aqueduc",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-grands-crus-2027",
       "name": "Trail des Grands Crus",
       "city": "Pauillac",
@@ -12750,6 +15086,41 @@
       ]
     },
     {
+      "id": "la-course-aux-etoiles-2027",
+      "name": "La Course aux Étoiles",
+      "city": "Flayat",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Creuse",
+      "country": "France",
+      "lat": 45.775,
+      "lng": 2.3818,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-19",
+      "status": "confirmé",
+      "website": "https://la-course-aux-etoiles.adeorun.com",
+      "source": "https://la-course-aux-etoiles.adeorun.com",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "la-course-aux-etoiles-2027-10-7k",
+          "name": "10,7 km",
+          "distanceKm": 10.7,
+          "elevationGain": null,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "la-course-aux-etoiles-2027-7-1k",
+          "name": "7,1 km",
+          "distanceKm": 7.1,
+          "elevationGain": null,
+          "date": "2027-06-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "drayes-du-vercors-2027",
       "name": "Les Drayes du Vercors",
       "city": "La Chapelle-en-Vercors",
@@ -12851,6 +15222,65 @@
           "date": "2027-06-19",
           "gpx": "data/gpx/runthrough-trails-morzine-avoriaz-2027-10k.gpx",
           "gpxSource": "https://www.runthrough.co.uk/api/gpx/1241"
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-grande-champagne-2027",
+      "name": "Trail de la Grande Champagne",
+      "city": "Segonzac",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "country": "France",
+      "lat": 45.6178,
+      "lng": -0.2183,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-19",
+      "status": "confirmé",
+      "website": "https://trailgrandechampagne.com/",
+      "source": "https://www.klikego.com/inscription/trail-de-la-grande-champagne-2027/running-course-a-pied/1666821547546-9",
+      "lastVerified": "2026-12-23",
+      "races": [
+        {
+          "id": "trail-de-la-grande-champagne-2027-85k",
+          "name": "L'Alambic",
+          "distanceKm": 85,
+          "elevationGain": 2500,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-grande-champagne-2027-55k",
+          "name": "La Caburotte",
+          "distanceKm": 55,
+          "elevationGain": 1400,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-grande-champagne-2027-30k",
+          "name": "La Bataille",
+          "distanceKm": 30,
+          "elevationGain": 800,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-grande-champagne-2027-15k",
+          "name": "L'Orchis",
+          "distanceKm": 15,
+          "elevationGain": 450,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-grande-champagne-2027-9k",
+          "name": "La Mignonette",
+          "distanceKm": 9,
+          "elevationGain": 300,
+          "date": "2027-06-19",
+          "gpx": null
         }
       ]
     },
