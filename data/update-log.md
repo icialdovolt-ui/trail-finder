@@ -2,6 +2,32 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-24 — France – Bretagne (zone 9)
+
+- Passage du jeudi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
+- Découverte : recherche Klikego par département (environ 240 événements), agenda u-Trail de la région (11 pages de liste, délai de 3 s respecté) et recherches web. Vérification sur 105 fiches d'inscription Klikego, 4 fiches NextRun et les sites des organisateurs. Environ 145 pages consultées sur un plafond de 150, hors requêtes de recherche web. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 104 événements**, 320 parcours (Morbihan 30, Finistère 29, Côtes-d'Armor 23, Ille-et-Vilaine 22). Dont Ultra Marin, Grand Raid du Finistère, Trail des Vallées, Trail du Kreiz Breizh, Ultra Tour des Côtes d'Armor, UTMA, Trail de Guerlédan (championnats de France), Rennes et Brest Urban Trail. **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 0.** Des tracés existent pour le Trail du Kreiz Breizh, la Course Nature du Valais, le Trail entre Mer et Terre, le Trail de la Vallée du Couesnon, le Trail des Landes du Loup et quelques autres, mais sous `/documents/` de Klikego, interdit par robots.txt.
+- Sites inaccessibles : aucun site officiel trouvé à l'adresse essayée pour le Bretagne Ultra Trail, le Trail du Bout du Monde, le Trail d'Auray, le Trail des Abers et la Traversée de la Baie de Saint-Brieuc (adresses supposées, à rechercher).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Pas de date 2027 officielle trouvée : Bretagne Ultra Trail (24/04 selon les agrégateurs), Trail du Bout du Monde, Trail des Abers, Trail d'Auray (06/06 selon u-Trail), Traversée de la Baie de Saint-Brieuc (7-8/05 selon u-Trail), Trail de la Côte d'Émeraude et Trail du Géant (pages NextRun encore sur 2026).
+  - Date 2027 sur Klikego mais fiche non lue, faute de budget : Trail Team du Pélem (25/04), Trail des Cerises et La Lampaulaise (21/03), Trail du Gouessant (27/03), Trail de Kerellon (11/04), Trail du Véléry (29/03), Trail de la Salamandre (01/05), Melec Trail (25/04), Trail du Bouëxic (15/05), Trail des Moulins (14/03), Roc'han Tour (14/03), Thérèse fait son trail (21/03), Le FCLP fait son trail (27/03), Trail solidaire de Saint-Donan (28/03), Trail Breizh Reder (03/07), La Govenaise Nature (23/05), Rando/Trail des Talus (23/05), Rando-Trail de Plounévézel (11/04), Courses nature de Parigné (11/04), La Boucle de la Forge (Meilars, 11/04), Trail des Fermes (19/09), Course Nature du Petit-Fougeray, La Boucle du Pavail et LB Trail Urbain (26/09), Les Boucles d'Anast (5-6/06), Troll de Course (06/06), Entre Terre et Golfe (12/06), La Chauvignéenne (30/05).
+  - Nature du parcours à préciser (fiche non lue) : 30 km d'Arradon, La Course au Large (Fouesnant), La Moussterlinoise, La Bas La Laïta (Guidel), Foulées de Saint-Divy, de Plougoumelen et du Guerno, Courses du lac (Bourg-Blanc), Montert'run, Les Défoulés de Miniac-Morvan, La Sillandaise, La Samaritaine, La Trévousienne, Les Boucles de Lanvollon.
+  - Fiches u-Trail non lues : la plupart des courses de juin à novembre n'y ont qu'une date « à confirmer ».
+  - Exclus : épreuves non chronométrées (RURban Noz Trail de Daoulas, Trail de Merdrignac, Allirun & Saveurs, Au Clair de Plum, La Foulée des Peintres, Trail des Petits Sardiniers, Trail de Spézet, Trail des Montagnes Noires), course à obstacles (Roz'Run Aventure), course à élimination (Les Boucles Mauves), route et chemin (Tro Pleskob), backyards et formats en boucle (Poker Trail Mont Garrot, défi infini d'Apiruntour…), relais, défis cumulés, marches, moins de 5 km.
+- **À vérifier à la main :**
+  - Intrail-Muros (Saint-Malo) : seule l'épreuve par équipes est chronométrée et classée ; l'individuelle ne l'est pas.
+  - Belle-Île en Trail Face B : équipes de 4 seulement, arrivée commune ; relayeurs sur 80, 67, 36 et 16 km (seul le parcours complet de 80 km est saisi). Le Belle-Île en Trail classique n'a lieu que les années paires.
+  - Pondi Urban Trail : 10 km dans le nom de l'épreuve (valeur retenue), 12 km dans le champ distance. Dz Urban Trail : 11 km dans le texte (retenu), 10 km dans la liste. S'Ty Trail : 24 km (retenu) ou 25 km. Trail du Pays des Fous : 25 km (retenu), la page cite aussi 20 km.
+  - TKB : 105 km dans la liste, « 100 km » dans le texte ; départ dans la nuit du 26 au 27 mars.
+  - Trail de Lorette : D+ du 7 et du 21 km non renseignés (170 ou 180 m, 600 ou 650 m sur la même page).
+  - Trail de Pléchâtel : La Mystérieuse fait « entre 30 et 40 km » (30 saisi).
+  - Trail en Guirec et Trail de l'ADN : le texte cite encore des dates 2026 ; dates 2027 prises dans l'en-tête et les épreuves.
+  - Roz Kastellin : 7 km surtout goudronné, non saisi. Poy Poy Trail : 40 % de route sur le 16 km.
+  - Grand Raid du Finistère : jour de chaque course non renseigné ; commune de départ (Telgruc-sur-Mer) issue d'agrégateurs, le site dit « presqu'île de Crozon ».
+  - Trail de Guerlédan : départs à Bon-Repos ou à Mûr-de-Bretagne selon les courses.
+  - Coordonnées des mairies (approximatives) pour toutes les courses.
+
 ## 2026-12-23 — France – Nouvelle-Aquitaine nord (zone 8)
 
 - Passage du mercredi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.

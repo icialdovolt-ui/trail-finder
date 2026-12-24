@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "events": [
     {
       "id": "trail-de-mozac-2026",
@@ -173,6 +173,76 @@
       ]
     },
     {
+      "id": "entre-chien-et-loup-2027",
+      "name": "Entre Chien et Loup",
+      "city": "Le Cloître-Saint-Thégonnec",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.4794,
+      "lng": -3.7938,
+      "coordsApprox": true,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/entre-chien-et-loup-2027/running-course-a-pied/1484685134217-18",
+      "source": "https://www.klikego.com/inscription/entre-chien-et-loup-2027/running-course-a-pied/1484685134217-18",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "entre-chien-et-loup-2027-15-1k",
+          "name": "15,1 km",
+          "distanceKm": 15.1,
+          "elevationGain": 340,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "entre-chien-et-loup-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 200,
+          "date": "2027-01-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-folle-netei-2027",
+      "name": "La Folle Nétéï",
+      "city": "Hillion",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.5133,
+      "lng": -2.6677,
+      "coordsApprox": true,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/la-folle-netei-2027/running-course-a-pied/1537865935587-16",
+      "source": "https://www.klikego.com/inscription/la-folle-netei-2027/running-course-a-pied/1537865935587-16",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "la-folle-netei-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "la-folle-netei-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-01-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-mosnacoturne-2027",
       "name": "La Mosnacoturne",
       "city": "Mosnac-Saint-Simeux",
@@ -237,6 +307,33 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": 250,
+          "date": "2027-01-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "noz-trail-du-nouvel-an-2027",
+      "name": "Noz Trail du Nouvel An",
+      "city": "Cléguer",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.8533,
+      "lng": -3.3847,
+      "coordsApprox": true,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/noz-trail-du-nouvel-an-2027/running-course-a-pied/1776796331243-4",
+      "source": "https://www.klikego.com/inscription/noz-trail-du-nouvel-an-2027/running-course-a-pied/1776796331243-4",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "noz-trail-du-nouvel-an-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
           "date": "2027-01-09",
           "gpx": null
         }
@@ -758,6 +855,49 @@
       ]
     },
     {
+      "id": "la-pote-trail-2027",
+      "name": "La Pote'Trail",
+      "city": "Lamballe-Armor",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.4687,
+      "lng": -2.5171,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/la-potetrail-2027/running-course-a-pied/1572987998880-7",
+      "source": "https://www.klikego.com/inscription/la-potetrail-2027/running-course-a-pied/1572987998880-7",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "la-pote-trail-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 180,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "la-pote-trail-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 110,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "la-pote-trail-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": 80,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-romeufontaine-2027",
       "name": "La RomeuFontaine",
       "city": "Font-Romeu-Odeillo-Via",
@@ -881,6 +1021,49 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": null,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "snow-trail-by-utma-2027",
+      "name": "Snow Trail by UTMA",
+      "city": "Commana",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.4138,
+      "lng": -3.9564,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/snow-trail-by-utma-2027/running-course-a-pied/1748916984787-3",
+      "source": "https://www.klikego.com/inscription/snow-trail-by-utma-2027/running-course-a-pied/1748916984787-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "snow-trail-by-utma-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 650,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "snow-trail-by-utma-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 320,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "snow-trail-by-utma-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 150,
           "date": "2027-01-16",
           "gpx": null
         }
@@ -1398,6 +1581,49 @@
       ]
     },
     {
+      "id": "trail-de-la-pierre-fendue-2027",
+      "name": "Trail de la Pierre Fendue",
+      "city": "Le Sourn",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 48.0438,
+      "lng": -2.9896,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-pierre-fendue-2027/running-course-a-pied/1474596215398-11",
+      "source": "https://www.klikego.com/inscription/trail-de-la-pierre-fendue-2027/running-course-a-pied/1474596215398-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-pierre-fendue-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 800,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-pierre-fendue-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 500,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-pierre-fendue-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 220,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-dauphine-2027",
       "name": "Trail du Dauphiné",
       "city": "Beauregard-Baret (Meymans)",
@@ -1741,6 +1967,33 @@
       ]
     },
     {
+      "id": "trail-nocturne-de-graces-2027",
+      "name": "Trail nocturne de Grâces",
+      "city": "Grâces",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.557,
+      "lng": -3.1846,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-nocturne-de-graces-2027/running-course-a-pied/1756078590644-4",
+      "source": "https://www.klikego.com/inscription/trail-nocturne-de-graces-2027/running-course-a-pied/1756078590644-4",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-nocturne-de-graces-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 100,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-nocturne-du-taillan-2027",
       "name": "Trail Nocturne du Taillan",
       "city": "Le Taillan-Médoc",
@@ -1918,6 +2171,41 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-clocher-tors-2027",
+      "name": "Trail du Clocher Tors",
+      "city": "Québriac",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.3447,
+      "lng": -1.8275,
+      "coordsApprox": true,
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-clocher-tors-2027/running-course-a-pied/1430427100346-12",
+      "source": "https://www.klikego.com/inscription/trail-du-clocher-tors-2027/running-course-a-pied/1430427100346-12",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-clocher-tors-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 450,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-clocher-tors-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 250,
           "date": "2027-01-24",
           "gpx": null
         }
@@ -2406,6 +2694,84 @@
       ]
     },
     {
+      "id": "trail-de-guip-2027",
+      "name": "Trail de Guip'",
+      "city": "Guipavas",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.4362,
+      "lng": -4.401,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-guip-2027/running-course-a-pied/1628977837201-7",
+      "source": "https://www.klikego.com/inscription/trail-de-guip-2027/running-course-a-pied/1628977837201-7",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-guip-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1000,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-guip-2027-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": 650,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-guip-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 270,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-ankou-2027",
+      "name": "Trail de l'Ankou",
+      "city": "Ploumilliau",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.6793,
+      "lng": -3.5232,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-lankou-2027/running-course-a-pied/1795639835155-1",
+      "source": "https://www.klikego.com/inscription/trail-de-lankou-2027/running-course-a-pied/1795639835155-1",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-l-ankou-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-ankou-2027-7-5k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-cestadaise-2027",
       "name": "Trail de la Cestadaise",
       "city": "Cestas",
@@ -2529,6 +2895,41 @@
           "name": "11 km",
           "distanceKm": 11,
           "elevationGain": 300,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-pirates-2027",
+      "name": "Trail des Pirates",
+      "city": "Lanester",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.7636,
+      "lng": -3.3473,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-pirates-challenge-bro-an-oriant-2027/running-course-a-pied/1637397469806-12",
+      "source": "https://www.klikego.com/inscription/trail-des-pirates-challenge-bro-an-oriant-2027/running-course-a-pied/1637397469806-12",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-pirates-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-pirates-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
           "date": "2027-01-31",
           "gpx": null
         }
@@ -2837,6 +3238,73 @@
           "id": "trail-des-lucioles-2027-32k",
           "name": "32 km",
           "distanceKm": 32,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-glazig-2027",
+      "name": "Trail Glazig",
+      "city": "Plourhan",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.6305,
+      "lng": -2.8692,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-glazig-2027/running-course-a-pied/1352933103191-17",
+      "source": "https://www.klikego.com/inscription/trail-glazig-2027/running-course-a-pied/1352933103191-17",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-glazig-2027-63k",
+          "name": "63 km",
+          "distanceKm": 63,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-glazig-2027-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-glazig-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-glazig-2027-20k",
+          "name": "Noz Trail 20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-glazig-2027-10k",
+          "name": "Noz Trail 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-glazig-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-02-06",
           "gpx": null
@@ -3250,6 +3718,49 @@
       ]
     },
     {
+      "id": "trail-de-la-ria-et-de-l-ocean-2027",
+      "name": "Trail de la Ria et de l'Océan",
+      "city": "Plouhinec",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.6975,
+      "lng": -3.252,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://nextrun.fr/events/trail-de-la-ria-et-de-l-ocean",
+      "source": "https://nextrun.fr/events/trail-de-la-ria-et-de-l-ocean",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-ria-et-de-l-ocean-2027-28-5k",
+          "name": "28,5 km",
+          "distanceKm": 28.5,
+          "elevationGain": 130,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-ria-et-de-l-ocean-2027-18-3k",
+          "name": "18,3 km",
+          "distanceKm": 18.3,
+          "elevationGain": 94,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-ria-et-de-l-ocean-2027-8-4k",
+          "name": "8,4 km",
+          "distanceKm": 8.4,
+          "elevationGain": 43,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-souque-2027",
       "name": "Trail de la Souque",
       "city": "Montferrer",
@@ -3270,6 +3781,49 @@
           "id": "trail-de-la-souque-2027-20k",
           "name": "Trail 20 km",
           "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-trevarez-2027",
+      "name": "Trail de Trévarez",
+      "city": "Châteauneuf-du-Faou",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.1862,
+      "lng": -3.8128,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/19eme-trail-de-trevarez-2027/running-course-a-pied/1511225561595-9",
+      "source": "https://www.klikego.com/inscription/19eme-trail-de-trevarez-2027/running-course-a-pied/1511225561595-9",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-trevarez-2027-31k",
+          "name": "31 km",
+          "distanceKm": 31,
+          "elevationGain": 800,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-trevarez-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 400,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-trevarez-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
           "elevationGain": null,
           "date": "2027-02-07",
           "gpx": null
@@ -3427,6 +3981,49 @@
           "name": "La Montanoise",
           "distanceKm": 9.5,
           "elevationGain": 132,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-les-nathurialaises-2027",
+      "name": "Trail Les Nathurialaises",
+      "city": "Saint-Thuriau",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 48.0162,
+      "lng": -2.9495,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-les-nathurialaises-2027/running-course-a-pied/1478020464777-22",
+      "source": "https://www.klikego.com/inscription/trail-les-nathurialaises-2027/running-course-a-pied/1478020464777-22",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-les-nathurialaises-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 550,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-les-nathurialaises-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 300,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-les-nathurialaises-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 120,
           "date": "2027-02-07",
           "gpx": null
         }
@@ -3677,6 +4274,41 @@
           "distanceKm": 20,
           "elevationGain": 736,
           "date": "2027-02-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "course-nature-de-la-choinette-2027",
+      "name": "Course nature de la Choinette",
+      "city": "Chasné-sur-Illet",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.2371,
+      "lng": -1.5652,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/course-nature-de-la-choinette-2027/running-course-a-pied/1357856887792-14",
+      "source": "https://www.klikego.com/inscription/course-nature-de-la-choinette-2027/running-course-a-pied/1357856887792-14",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "course-nature-de-la-choinette-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-de-la-choinette-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-02-14",
           "gpx": null
         }
       ]
@@ -3974,6 +4606,49 @@
       ]
     },
     {
+      "id": "trail-du-mont-bel-air-2027",
+      "name": "Trail du Mont Bel-Air",
+      "city": "Trébry",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.355,
+      "lng": -2.5536,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-mont-bel-air-2027/running-course-a-pied/1573480568503-9",
+      "source": "https://www.klikego.com/inscription/trail-du-mont-bel-air-2027/running-course-a-pied/1573480568503-9",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-mont-bel-air-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-mont-bel-air-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-mont-bel-air-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "albatrail-2027",
       "name": "AlbaTrail",
       "city": "Alban",
@@ -4118,6 +4793,41 @@
           "name": "7,5 km féminin",
           "distanceKm": 7.5,
           "elevationGain": 340,
+          "date": "2027-02-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-nocturnes-du-pain-chaud-2027",
+      "name": "Les Nocturnes du Pain Chaud",
+      "city": "Lanfains",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.3515,
+      "lng": -2.9143,
+      "coordsApprox": true,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-nocturnes-du-pain-chaud-2027/running-course-a-pied/1476755844632-11",
+      "source": "https://www.klikego.com/inscription/les-nocturnes-du-pain-chaud-2027/running-course-a-pied/1476755844632-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "les-nocturnes-du-pain-chaud-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 450,
+          "date": "2027-02-20",
+          "gpx": null
+        },
+        {
+          "id": "les-nocturnes-du-pain-chaud-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 200,
           "date": "2027-02-20",
           "gpx": null
         }
@@ -4423,6 +5133,41 @@
       ]
     },
     {
+      "id": "la-guengataise-2027",
+      "name": "La Guengataise",
+      "city": "Guengat",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.0427,
+      "lng": -4.2056,
+      "coordsApprox": true,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/la-guengataise-2027/running-course-a-pied/1482479888423-11",
+      "source": "https://www.klikego.com/inscription/la-guengataise-2027/running-course-a-pied/1482479888423-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "la-guengataise-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 300,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "la-guengataise-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "le-feu-au-lac-2027",
       "name": "Le Feu au Lac",
       "city": "Châtellerault",
@@ -4460,6 +5205,49 @@
           "name": "La Caméléon",
           "distanceKm": 9,
           "elevationGain": 77,
+          "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "pondi-urban-trail-2027",
+      "name": "Pondi Urban Trail",
+      "city": "Pontivy",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 48.0645,
+      "lng": -2.9678,
+      "coordsApprox": true,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/pondi-urban-trail-2027/course-a-pied-running/1378717780457-26",
+      "source": "https://www.klikego.com/inscription/pondi-urban-trail-2027/course-a-pied-running/1378717780457-26",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "pondi-urban-trail-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "pondi-urban-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "pondi-urban-trail-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
           "date": "2027-02-21",
           "gpx": null
         }
@@ -4598,6 +5386,49 @@
           "distanceKm": 15,
           "elevationGain": null,
           "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-rostrenen-2027",
+      "name": "Trail de Rostrenen",
+      "city": "Rostrenen",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.2367,
+      "lng": -3.3215,
+      "coordsApprox": true,
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-rostrenen-2027/course-a-pied-running/1764982477891-2",
+      "source": "https://www.klikego.com/inscription/trail-rostrenen-2027/course-a-pied-running/1764982477891-2",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-rostrenen-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-02-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-rostrenen-2027-9-5k",
+          "name": "9,5 km",
+          "distanceKm": 9.5,
+          "elevationGain": null,
+          "date": "2027-02-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-rostrenen-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-02-27",
           "gpx": null
         }
       ]
@@ -4888,6 +5719,81 @@
       ]
     },
     {
+      "id": "ultra-tour-des-cotes-d-armor-2027",
+      "name": "Ultra Tour des Côtes d'Armor",
+      "city": "Lannion",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.7321,
+      "lng": -3.4593,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/ultra-tour-des-cotes-darmor-2027/running-course-a-pied/1536975359188-25",
+      "source": "https://www.klikego.com/inscription/ultra-tour-des-cotes-darmor-2027/running-course-a-pied/1536975359188-25",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "ultra-tour-des-cotes-d-armor-2027-100k",
+          "name": "100 km",
+          "distanceKm": 100,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "ultra-tour-des-cotes-d-armor-2027-81k",
+          "name": "81 km",
+          "distanceKm": 81,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "ultra-tour-des-cotes-d-armor-2027-67k",
+          "name": "67 km",
+          "distanceKm": 67,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "ultra-tour-des-cotes-d-armor-2027-55k",
+          "name": "55 km",
+          "distanceKm": 55,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "ultra-tour-des-cotes-d-armor-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "ultra-tour-des-cotes-d-armor-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "ultra-tour-des-cotes-d-armor-2027-11-5k",
+          "name": "11,5 km",
+          "distanceKm": 11.5,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "winter-trail-d-alix-2027",
       "name": "Winter Trail d'Alix",
       "city": "Alix",
@@ -5076,6 +5982,33 @@
         {
           "id": "ceven-trail-2027-12k",
           "name": "Trail du Pays Viganais",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "intrail-muros-2027",
+      "name": "Intrail-Muros",
+      "city": "Saint-Malo",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.6515,
+      "lng": -2.0228,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/intrail-muros-2027/running-course-a-pied/1413880064129-22",
+      "source": "https://www.klikego.com/inscription/intrail-muros-2027/running-course-a-pied/1413880064129-22",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "intrail-muros-2027-12k",
+          "name": "12 km",
           "distanceKm": 12,
           "elevationGain": null,
           "date": "2027-03-06",
@@ -5557,6 +6490,57 @@
       ]
     },
     {
+      "id": "trail-du-bro-reoz-2027",
+      "name": "Trail du Bro Reoz",
+      "city": "Rieux",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.5978,
+      "lng": -2.1071,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-bro-reoz-56-rieux-2027/running-course-a-pied/1478424292546-10",
+      "source": "https://www.klikego.com/inscription/trail-du-bro-reoz-56-rieux-2027/running-course-a-pied/1478424292546-10",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-bro-reoz-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 650,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bro-reoz-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 400,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bro-reoz-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 270,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bro-reoz-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 170,
+          "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "forez-trails-2027",
       "name": "Forez Trails",
       "city": "Augerolles",
@@ -5748,6 +6732,146 @@
       ]
     },
     {
+      "id": "poy-poy-trail-2027",
+      "name": "Poy Poy Trail",
+      "city": "Poilley",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.4664,
+      "lng": -1.2622,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/poy-poy-trail-2027/course-a-pied-running/1769652016970-2",
+      "source": "https://www.klikego.com/inscription/poy-poy-trail-2027/course-a-pied-running/1769652016970-2",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "poy-poy-trail-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "poy-poy-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "roz-kastellin-2027",
+      "name": "Roz Kastellin",
+      "city": "Châteaulin",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.1955,
+      "lng": -4.0942,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/roz-kastellin-2027/running-course-a-pied/1764051038374-2",
+      "source": "https://www.klikego.com/inscription/roz-kastellin-2027/running-course-a-pied/1764051038374-2",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "roz-kastellin-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "roz-kastellin-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "saint-e-trail-2027",
+      "name": "Saint-E Trail",
+      "city": "Saint-Évarzec",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 47.9367,
+      "lng": -4.0218,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/saint-e-trail-2027/running-course-a-pied/1472852825424-12",
+      "source": "https://www.klikego.com/inscription/saint-e-trail-2027/running-course-a-pied/1472852825424-12",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "saint-e-trail-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "saint-e-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-caudan-2027",
+      "name": "Trail de Caudan",
+      "city": "Caudan",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.8104,
+      "lng": -3.34,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-caudan-chemins-de-traverse-et-chemins-buissonniers-2027/running-course-a-pied/1479765681679-10",
+      "source": "https://www.klikego.com/inscription/trail-de-caudan-chemins-de-traverse-et-chemins-buissonniers-2027/running-course-a-pied/1479765681679-10",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-caudan-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-caudan-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-pierre-sanglante-2027",
       "name": "Trail de la Pierre Sanglante",
       "city": "Grâne",
@@ -5855,6 +6979,49 @@
           "name": "12 km",
           "distanceKm": 12,
           "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-cap-pointe-du-raz-2027",
+      "name": "Trail du Cap - Pointe du Raz",
+      "city": "Cléden-Cap-Sizun",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.049,
+      "lng": -4.6484,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-cap-pointe-du-raz-2027/running-course-a-pied/1540877566210-11",
+      "source": "https://www.klikego.com/inscription/trail-du-cap-pointe-du-raz-2027/running-course-a-pied/1540877566210-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-cap-pointe-du-raz-2027-52k",
+          "name": "52 km",
+          "distanceKm": 52,
+          "elevationGain": 970,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-cap-pointe-du-raz-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 579,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-cap-pointe-du-raz-2027-17-5k",
+          "name": "17,5 km",
+          "distanceKm": 17.5,
+          "elevationGain": 360,
           "date": "2027-03-07",
           "gpx": null
         }
@@ -6079,6 +7246,57 @@
           "distanceKm": 7,
           "elevationGain": 128,
           "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "apollo-trail-2027",
+      "name": "Apollo Trail",
+      "city": "Bohal",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.7814,
+      "lng": -2.4377,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/apollo-trail-2027/running-course-a-pied/1588202295637-6",
+      "source": "https://www.klikego.com/inscription/apollo-trail-2027/running-course-a-pied/1588202295637-6",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "apollo-trail-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": 650,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "apollo-trail-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 450,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "apollo-trail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 330,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "apollo-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 220,
+          "date": "2027-03-13",
           "gpx": null
         }
       ]
@@ -6333,6 +7551,57 @@
       ]
     },
     {
+      "id": "trail-du-menhir-2027",
+      "name": "Trail du Menhir",
+      "city": "Val-d'Izé",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.177,
+      "lng": -1.302,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-menhir-2027/running-course-a-pied/1636749592253-6",
+      "source": "https://www.klikego.com/inscription/trail-du-menhir-2027/running-course-a-pied/1636749592253-6",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-menhir-2027-55k",
+          "name": "55 km",
+          "distanceKm": 55,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-menhir-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-menhir-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-menhir-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "15-km-des-garennes-2027",
       "name": "15 km des Garennes",
       "city": "Cozes",
@@ -6448,6 +7717,41 @@
           "name": "Défi Vellave 30 km",
           "distanceKm": 30,
           "elevationGain": 840,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "dz-urban-trail-2027",
+      "name": "Dz Urban Trail",
+      "city": "Douarnenez",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.0918,
+      "lng": -4.3305,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/dz-urban-trail-2027/running-course-a-pied/1631562700618-11",
+      "source": "https://www.klikego.com/inscription/dz-urban-trail-2027/running-course-a-pied/1631562700618-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "dz-urban-trail-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "dz-urban-trail-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
         }
@@ -6604,6 +7908,49 @@
           "name": "La TCN 9",
           "distanceKm": 9,
           "elevationGain": 290,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "le-trail-bien-chausse-2027",
+      "name": "Le Trail Bien Chaussé",
+      "city": "La Chapelle-Chaussée",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.271,
+      "lng": -1.8533,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/le-trail-bien-chausse-2027-tbc/running-course-a-pied/1361664460576-16",
+      "source": "https://www.klikego.com/inscription/le-trail-bien-chausse-2027-tbc/running-course-a-pied/1361664460576-16",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "le-trail-bien-chausse-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": 500,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "le-trail-bien-chausse-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 200,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "le-trail-bien-chausse-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": 50,
           "date": "2027-03-14",
           "gpx": null
         }
@@ -6790,6 +8137,41 @@
       ]
     },
     {
+      "id": "trail-du-pays-des-fous-2027",
+      "name": "Trail du Pays des Fous",
+      "city": "Saint-Senoux",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 47.9046,
+      "lng": -1.7878,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-pays-des-fous-2027/running-course-a-pied/1672172333679-5",
+      "source": "https://www.klikego.com/inscription/trail-du-pays-des-fous-2027/running-course-a-pied/1672172333679-5",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-pays-des-fous-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 650,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-des-fous-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 250,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-sou-des-ecoles-pelussin-2027",
       "name": "Trail du Sou des écoles de Pélussin",
       "city": "Pélussin",
@@ -6854,6 +8236,41 @@
           "name": "Los Bourrous",
           "distanceKm": 12,
           "elevationGain": 450,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-vilin-2027",
+      "name": "Trail Vilin",
+      "city": "Lampaul-Guimiliau",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.4931,
+      "lng": -4.0414,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-vilin-2027/running-course-a-pied/1754366465353-2",
+      "source": "https://www.klikego.com/inscription/trail-vilin-2027/running-course-a-pied/1754366465353-2",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-vilin-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-vilin-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
         }
@@ -6981,6 +8398,41 @@
           "distanceKm": 11,
           "elevationGain": 250,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "course-nature-du-valais-2027",
+      "name": "Course Nature du Valais",
+      "city": "Saint-Brieuc",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.5137,
+      "lng": -2.7641,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/course-nature-du-valais-4eme-edition-2027/running-course-a-pied/1687207399659-4",
+      "source": "https://www.klikego.com/inscription/course-nature-du-valais-4eme-edition-2027/running-course-a-pied/1687207399659-4",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "course-nature-du-valais-2027-12-5k",
+          "name": "12,5 km",
+          "distanceKm": 12.5,
+          "elevationGain": 300,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-du-valais-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-03-20",
           "gpx": null
         }
       ]
@@ -7198,6 +8650,57 @@
       ]
     },
     {
+      "id": "trail-des-3-chapelles-2027",
+      "name": "Trail des 3 Chapelles",
+      "city": "Bains-sur-Oust",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 47.7054,
+      "lng": -2.0717,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-3-chapelles-2027/running-course-a-pied-marche-nordique/1384381705860-15",
+      "source": "https://www.klikego.com/inscription/trail-des-3-chapelles-2027/running-course-a-pied-marche-nordique/1384381705860-15",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-3-chapelles-2027-43k",
+          "name": "43 km",
+          "distanceKm": 43,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-chapelles-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-chapelles-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-chapelles-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-galopins-2027",
       "name": "Trail des Galopins",
       "city": "Soulac-sur-Mer",
@@ -7318,6 +8821,89 @@
           "distanceKm": 13,
           "elevationGain": 435,
           "date": "2027-03-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-vallees-2027",
+      "name": "Trail des Vallées",
+      "city": "Mesnil Roc'h",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.4468,
+      "lng": -1.913,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://traildesvallees.com/",
+      "source": "https://traildesvallees.com/",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-vallees-2027-130k",
+          "name": "130 km",
+          "distanceKm": 130,
+          "elevationGain": 3500,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-2027-80k",
+          "name": "80 km",
+          "distanceKm": 80,
+          "elevationGain": 2200,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-2027-66-6k",
+          "name": "66,6 km",
+          "distanceKm": 66.6,
+          "elevationGain": 1500,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-2027-43-6k",
+          "name": "43,6 km",
+          "distanceKm": 43.6,
+          "elevationGain": 800,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-2027-34-6k",
+          "name": "34,6 km",
+          "distanceKm": 34.6,
+          "elevationGain": 650,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 450,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 250,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 170,
+          "date": "2027-03-21",
           "gpx": null
         }
       ]
@@ -7611,6 +9197,41 @@
       ]
     },
     {
+      "id": "pop-in-trail-2027",
+      "name": "Pop'In Trail",
+      "city": "Questembert",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.66,
+      "lng": -2.4507,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/popin-trail-2027/running-course-a-pied/1794204767454-1",
+      "source": "https://www.klikego.com/inscription/popin-trail-2027/running-course-a-pied/1794204767454-1",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "pop-in-trail-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "pop-in-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-d-agen-2027",
       "name": "Trail d'Agen",
       "city": "Agen",
@@ -7783,6 +9404,135 @@
       ]
     },
     {
+      "id": "trail-de-la-flora-2027",
+      "name": "Trail de la Flora",
+      "city": "Saint-Alban",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.5574,
+      "lng": -2.5329,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-flora-2027/running-course-a-pied/1483067403115-9",
+      "source": "https://www.klikego.com/inscription/trail-de-la-flora-2027/running-course-a-pied/1483067403115-9",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-flora-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 550,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-flora-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 260,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-flora-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 180,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-forge-2027",
+      "name": "Trail de la Forge",
+      "city": "Martigné-Ferchaud",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 47.8313,
+      "lng": -1.3175,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-forge-9eme-edition-2027/running-course-a-pied/1547497906237-7",
+      "source": "https://www.klikego.com/inscription/trail-de-la-forge-9eme-edition-2027/running-course-a-pied/1547497906237-7",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-forge-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 536,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-forge-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": 310,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-forge-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-lorette-2027",
+      "name": "Trail de Lorette",
+      "city": "Le Quillio",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.2409,
+      "lng": -2.8843,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-lorette-2027/running-course-a-pied/1670899933015-5",
+      "source": "https://www.klikego.com/inscription/trail-de-lorette-2027/running-course-a-pied/1670899933015-5",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-lorette-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-lorette-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 400,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-lorette-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-3-combes-2027",
       "name": "Trail des 3 Combes",
       "city": "Montbrun",
@@ -7861,6 +9611,41 @@
       ]
     },
     {
+      "id": "trail-du-bois-de-tremelin-2027",
+      "name": "Trail du Bois de Trémelin",
+      "city": "Inzinzac-Lochrist",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.8439,
+      "lng": -3.2666,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-bois-de-tremelin-challenge-bro-an-oriant-2027/running-course-a-pied/1478592497101-11",
+      "source": "https://www.klikego.com/inscription/trail-du-bois-de-tremelin-challenge-bro-an-oriant-2027/running-course-a-pied/1478592497101-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-bois-de-tremelin-2027-16-5k",
+          "name": "16,5 km",
+          "distanceKm": 16.5,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bois-de-tremelin-2027-8-5k",
+          "name": "8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-retournacois-2027",
       "name": "Trail Retournacois",
       "city": "Retournac",
@@ -7899,6 +9684,116 @@
           "distanceKm": 24,
           "elevationGain": 1100,
           "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "brest-urban-trail-2027",
+      "name": "Brest Urban Trail",
+      "city": "Brest",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.3913,
+      "lng": -4.485,
+      "coordsApprox": true,
+      "startDate": "2027-03-26",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://bresturbantrail.fr/",
+      "source": "https://bresturbantrail.fr/",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "brest-urban-trail-2027-40k",
+          "name": "40 km",
+          "distanceKm": 40,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "brest-urban-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "brest-urban-trail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "brest-urban-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "brest-urban-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "le-bard-oiz-trail-2027",
+      "name": "Le Bard'oiz Trail",
+      "city": "Sainte-Marie",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 47.6943,
+      "lng": -2.0008,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/le-bardoiz-trail-2027/running-course-a-pied/1761997591209-3",
+      "source": "https://www.klikego.com/inscription/le-bardoiz-trail-2027/running-course-a-pied/1761997591209-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "le-bard-oiz-trail-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "le-bard-oiz-trail-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "le-bard-oiz-trail-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "le-bard-oiz-trail-2027-8-5k",
+          "name": "8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": null,
+          "date": "2027-03-27",
           "gpx": null
         }
       ]
@@ -7984,6 +9879,116 @@
           "name": "Fun Lagnes 9 km",
           "distanceKm": 9,
           "elevationGain": 400,
+          "date": "2027-03-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "tkb-trail-du-kreiz-breizh-2027",
+      "name": "TKB - Trail du Kreiz Breizh",
+      "city": "Pontivy",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 48.0645,
+      "lng": -2.9678,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/tkb-trail-du-kreiz-breizh-2027/running-course-a-pied/1477908279468-12",
+      "source": "https://www.klikego.com/inscription/tkb-trail-du-kreiz-breizh-2027/running-course-a-pied/1477908279468-12",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "tkb-trail-du-kreiz-breizh-2027-105k",
+          "name": "105 km",
+          "distanceKm": 105,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "tkb-trail-du-kreiz-breizh-2027-66k",
+          "name": "66 km",
+          "distanceKm": 66,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "tkb-trail-du-kreiz-breizh-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "tkb-trail-du-kreiz-breizh-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "tkb-trail-du-kreiz-breizh-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "tkb-trail-du-kreiz-breizh-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-foret-de-camors-2027",
+      "name": "Trail de la forêt de Camors",
+      "city": "Camors",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.8458,
+      "lng": -3.0002,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-foret-de-camors-56400-2027/running-course-a-pied-trail-marche-nordique/1471379362162-21",
+      "source": "https://www.klikego.com/inscription/trail-de-la-foret-de-camors-56400-2027/running-course-a-pied-trail-marche-nordique/1471379362162-21",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-foret-de-camors-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 430,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-foret-de-camors-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-foret-de-camors-2027-7-5k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": null,
           "date": "2027-03-27",
           "gpx": null
         }
@@ -8090,6 +10095,49 @@
           "name": "8 km",
           "distanceKm": 8,
           "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-entre-mer-et-terre-2027",
+      "name": "Trail entre Mer et Terre",
+      "city": "Ploemeur",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.7368,
+      "lng": -3.4263,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-entre-mer-et-terre-2027/running-course-a-pied/1729481588698-3",
+      "source": "https://www.klikego.com/inscription/trail-entre-mer-et-terre-2027/running-course-a-pied/1729481588698-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-entre-mer-et-terre-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-entre-mer-et-terre-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-entre-mer-et-terre-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-03-27",
           "gpx": null
         }
       ]
@@ -8203,6 +10251,108 @@
           "distanceKm": 10,
           "elevationGain": 300,
           "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-la-trace-2027",
+      "name": "Trail La Trace",
+      "city": "Trégunc",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 47.8549,
+      "lng": -3.8524,
+      "coordsApprox": true,
+      "startDate": "2027-03-28",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-la-trace-2027/running-course-a-pied/1674092775837-6",
+      "source": "https://www.klikego.com/inscription/trail-la-trace-2027/running-course-a-pied/1674092775837-6",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-la-trace-2027-65k",
+          "name": "65 km",
+          "distanceKm": 65,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-la-trace-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-la-trace-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-la-trace-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-verda-trail-de-berric-2027",
+      "name": "La Verda - Trail de Berric",
+      "city": "Berric",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.6329,
+      "lng": -2.5256,
+      "coordsApprox": true,
+      "startDate": "2027-04-02",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/la-verda-trail-de-berric-2027/running-course-a-pied/1417677835604-14",
+      "source": "https://www.klikego.com/inscription/la-verda-trail-de-berric-2027/running-course-a-pied/1417677835604-14",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "la-verda-trail-de-berric-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1150,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "la-verda-trail-de-berric-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 600,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "la-verda-trail-de-berric-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "la-verda-trail-de-berric-2027-9k",
+          "name": "La Verda Night 9 km",
+          "distanceKm": 9,
+          "elevationGain": 200,
+          "date": "2027-04-02",
           "gpx": null
         }
       ]
@@ -8355,6 +10505,132 @@
       ]
     },
     {
+      "id": "ti-trail-de-guer-2027",
+      "name": "Ti Trail de Guer",
+      "city": "Guer",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.9037,
+      "lng": -2.12,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/ti-trail-de-guer-2027/running-marche-nordique/1741816674799-3",
+      "source": "https://www.klikego.com/inscription/ti-trail-de-guer-2027/running-marche-nordique/1741816674799-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "ti-trail-de-guer-2027-46k",
+          "name": "46 km",
+          "distanceKm": 46,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "ti-trail-de-guer-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "ti-trail-de-guer-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "ti-trail-de-guer-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-aber-wrac-h-2027",
+      "name": "Trail de l'Aber Wrac'h",
+      "city": "Le Folgoët",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.5621,
+      "lng": -4.3343,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-laber-wrach-2027/running-course-a-pied/1440013577697-14",
+      "source": "https://www.klikego.com/inscription/trail-de-laber-wrach-2027/running-course-a-pied/1440013577697-14",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-l-aber-wrac-h-2027-90k",
+          "name": "90 km",
+          "distanceKm": 90,
+          "elevationGain": 1400,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-aber-wrac-h-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": 1200,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-aber-wrac-h-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 800,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-aber-wrac-h-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 250,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-aber-wrac-h-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 950,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-aber-wrac-h-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-aber-wrac-h-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-ayes-2027",
       "name": "Trail des Ayes",
       "city": "Toulaud",
@@ -8476,6 +10752,41 @@
       ]
     },
     {
+      "id": "ar-meilhou-glaz-trail-2027",
+      "name": "Ar Meilhoù Glaz Trail",
+      "city": "Quimper",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 47.9965,
+      "lng": -4.1019,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/ar-meilhou-glaz-trail-kemper-2027/running-course-a-pied/1470183506201-13",
+      "source": "https://www.klikego.com/inscription/ar-meilhou-glaz-trail-kemper-2027/running-course-a-pied/1470183506201-13",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "ar-meilhou-glaz-trail-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 400,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "ar-meilhou-glaz-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grenoble-vizille-2027",
       "name": "Grenoble Vizille",
       "city": "Eybens",
@@ -8574,6 +10885,41 @@
           "id": "la-campsoise-2027-7k",
           "name": "La Campsoise 7 km",
           "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-perdrilaise-2027",
+      "name": "La Perdrilaise",
+      "city": "Pipriac",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 47.8092,
+      "lng": -1.9464,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/la-perdrilaise-2027/course-a-pied-running/1761343389544-3",
+      "source": "https://www.klikego.com/inscription/la-perdrilaise-2027/course-a-pied-running/1761343389544-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "la-perdrilaise-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "la-perdrilaise-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
           "elevationGain": null,
           "date": "2027-04-04",
           "gpx": null
@@ -8788,6 +11134,100 @@
       ]
     },
     {
+      "id": "trail-coeur-morbihan-2027",
+      "name": "Trail Cœur Morbihan",
+      "city": "Locminé",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.889,
+      "lng": -2.8356,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-coeur-morbihan-2027/running-course-a-pied/1794877762768-1",
+      "source": "https://www.klikego.com/inscription/trail-coeur-morbihan-2027/running-course-a-pied/1794877762768-1",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-coeur-morbihan-2027-56k",
+          "name": "56 km",
+          "distanceKm": 56,
+          "elevationGain": 1200,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-coeur-morbihan-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": 700,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-coeur-morbihan-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 450,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-coeur-morbihan-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 400,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-coeur-morbihan-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 200,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-abbaye-2027",
+      "name": "Trail de l'Abbaye",
+      "city": "Montfort-sur-Meu",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.139,
+      "lng": -1.9575,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-labbaye-2027/running-course-a-pied/1455511794685-13",
+      "source": "https://www.klikego.com/inscription/trail-de-labbaye-2027/running-course-a-pied/1455511794685-13",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-l-abbaye-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-abbaye-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-la-londe-les-maures-2027",
       "name": "Trail de La Londe-les-Maures",
       "city": "La Londe-les-Maures",
@@ -8938,6 +11378,41 @@
           "name": "Petit Trail des Grottes",
           "distanceKm": 11,
           "elevationGain": 450,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-portes-de-bretagne-2027",
+      "name": "Trail des Portes de Bretagne",
+      "city": "La Chapelle-Janson",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.3387,
+      "lng": -1.091,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-portes-de-bretagne-tpb-2027/running-course-a-pied-marche-nordique/1739236914083-3",
+      "source": "https://www.klikego.com/inscription/trail-des-portes-de-bretagne-tpb-2027/running-course-a-pied-marche-nordique/1739236914083-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-portes-de-bretagne-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-portes-de-bretagne-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
           "date": "2027-04-04",
           "gpx": null
         }
@@ -9167,6 +11642,33 @@
       ]
     },
     {
+      "id": "le-vallion-2027",
+      "name": "Le Vallion",
+      "city": "Saint-Jouan-des-Guérets",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.5992,
+      "lng": -1.9721,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://nextrun.fr/events/le-vallion",
+      "source": "https://nextrun.fr/events/le-vallion",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "le-vallion-2027-12-2k",
+          "name": "12,2 km",
+          "distanceKm": 12.2,
+          "elevationGain": 131,
+          "date": "2027-04-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "pibeste-integral-2027",
       "name": "Pibeste Intégral",
       "city": "Argelès-Gazost",
@@ -9252,6 +11754,100 @@
           "date": "2027-04-10",
           "gpx": "data/gpx/rosalia-trail-challenge-2027-22k.gpx",
           "gpxSource": "https://www.rosaliatrailchallenge.at/downloads/rosalia-sprint-22km.gpx"
+        }
+      ]
+    },
+    {
+      "id": "trail-des-ajoncs-2027",
+      "name": "Trail des Ajoncs",
+      "city": "Malguénac",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 48.081,
+      "lng": -3.0531,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-ajoncs-malguenac-2027/running-course-a-pied/1480997015259-11",
+      "source": "https://www.klikego.com/inscription/trail-des-ajoncs-malguenac-2027/running-course-a-pied/1480997015259-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-ajoncs-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": 1150,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-ajoncs-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 700,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-ajoncs-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 400,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-ajoncs-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 200,
+          "date": "2027-04-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-ecureuils-de-kergrist-2027",
+      "name": "Trail des Écureuils de Kergrist",
+      "city": "Kergrist-Moëlou",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.3105,
+      "lng": -3.3178,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-ecureuils-de-kergrist-2027/course-a-pied-running/1729587843870-4",
+      "source": "https://www.klikego.com/inscription/trail-des-ecureuils-de-kergrist-2027/course-a-pied-running/1729587843870-4",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-ecureuils-de-kergrist-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-ecureuils-de-kergrist-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-ecureuils-de-kergrist-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
         }
       ]
     },
@@ -9428,6 +12024,84 @@
       ]
     },
     {
+      "id": "courses-nature-entre-lande-et-ocean-2027",
+      "name": "Courses nature Entre Lande et Océan",
+      "city": "Quiberon",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.4818,
+      "lng": -3.121,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/courses-nature-entre-lande-et-ocean-2027/running-course-a-pied/1703736633709-4",
+      "source": "https://www.klikego.com/inscription/courses-nature-entre-lande-et-ocean-2027/running-course-a-pied/1703736633709-4",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "courses-nature-entre-lande-et-ocean-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "courses-nature-entre-lande-et-ocean-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "kelan-trail-2027",
+      "name": "Kelan Trail",
+      "city": "Calan",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.8749,
+      "lng": -3.3236,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/kelan-trail-2027/running-course-a-pied/1767595544661-3",
+      "source": "https://www.klikego.com/inscription/kelan-trail-2027/running-course-a-pied/1767595544661-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "kelan-trail-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "kelan-trail-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "kelan-trail-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-cabriade-2027",
       "name": "La Cabriade",
       "city": "Sénas",
@@ -9448,6 +12122,49 @@
           "id": "la-cabriade-2027-11k",
           "name": "La Cabriade 11 km",
           "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-diagonale-du-four-2027",
+      "name": "La Diagonale du Four",
+      "city": "Porspoder",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.5089,
+      "lng": -4.7659,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/la-diagonale-du-four-2027/running-course-a-pied/1575452541791-9",
+      "source": "https://www.klikego.com/inscription/la-diagonale-du-four-2027/running-course-a-pied/1575452541791-9",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "la-diagonale-du-four-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "la-diagonale-du-four-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "la-diagonale-du-four-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-04-11",
           "gpx": null
@@ -9491,6 +12208,92 @@
           "id": "ronde-de-chateau-gombert-2027-7k",
           "name": "L'Inoubliable 7,2 km",
           "distanceKm": 7.2,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "rennes-urban-trail-2027",
+      "name": "Rennes Urban Trail",
+      "city": "Rennes",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.1114,
+      "lng": -1.6801,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.rennesurbantrail.bzh/",
+      "source": "https://www.rennesurbantrail.bzh/",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "rennes-urban-trail-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "rennes-urban-trail-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "rennes-urban-trail-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-aven-2027",
+      "name": "Trail de l'Aven",
+      "city": "Melgven",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 47.9062,
+      "lng": -3.835,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-laven-challenge-armor-argoat-2027/running-course-a-pied/1495048339189-19",
+      "source": "https://www.klikego.com/inscription/trail-de-laven-challenge-armor-argoat-2027/running-course-a-pied/1495048339189-19",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-l-aven-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-aven-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-aven-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
           "elevationGain": null,
           "date": "2027-04-11",
           "gpx": null
@@ -9920,6 +12723,132 @@
       ]
     },
     {
+      "id": "tiken-trail-2027",
+      "name": "Tiken Trail",
+      "city": "Saint-Vincent-sur-Oust",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.6999,
+      "lng": -2.1465,
+      "coordsApprox": true,
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/tiken-trail-2027/running-course-a-pied/1717731190286-5",
+      "source": "https://www.klikego.com/inscription/tiken-trail-2027/running-course-a-pied/1717731190286-5",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "tiken-trail-2027-56k",
+          "name": "56 km",
+          "distanceKm": 56,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "tiken-trail-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "tiken-trail-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "tiken-trail-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "tiken-trail-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "tiken-trail-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-by-apiruntour-2027",
+      "name": "Trail by Apiruntour",
+      "city": "Liffré",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.214,
+      "lng": -1.5054,
+      "coordsApprox": true,
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-by-apiruntour-2027/running-course-a-pied/1624160890633-8",
+      "source": "https://www.klikego.com/inscription/trail-by-apiruntour-2027/running-course-a-pied/1624160890633-8",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-by-apiruntour-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-by-apiruntour-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-by-apiruntour-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-by-apiruntour-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-by-apiruntour-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-golf-de-la-pree-2027",
       "name": "Trail du Golf de La Prée",
       "city": "Marsilly",
@@ -10001,6 +12930,84 @@
           "distanceKm": 13,
           "elevationGain": 525,
           "date": "2027-04-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "urban-trail-de-la-cite-de-moncontour-2027",
+      "name": "Urban Trail de la Cité de Moncontour",
+      "city": "Moncontour",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.3615,
+      "lng": -2.6315,
+      "coordsApprox": true,
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/urban-trail-de-la-cite-de-moncontour-utcm-2027/running-course-a-pied/1733699290291-3",
+      "source": "https://www.klikego.com/inscription/urban-trail-de-la-cite-de-moncontour-utcm-2027/running-course-a-pied/1733699290291-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "urban-trail-de-la-cite-de-moncontour-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-de-la-cite-de-moncontour-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "breizh-oxygene-trail-2027",
+      "name": "Breizh Oxygène Trail",
+      "city": "Plounéventer",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.5149,
+      "lng": -4.2124,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/breizh-oxygene-trail-2027/running-course-a-pied/1635982842080-6",
+      "source": "https://www.klikego.com/inscription/breizh-oxygene-trail-2027/running-course-a-pied/1635982842080-6",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "breizh-oxygene-trail-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "breizh-oxygene-trail-2027-10-5k",
+          "name": "10,5 km",
+          "distanceKm": 10.5,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "breizh-oxygene-trail-2027-6-5k",
+          "name": "6,5 km",
+          "distanceKm": 6.5,
+          "elevationGain": null,
+          "date": "2027-04-18",
           "gpx": null
         }
       ]
@@ -10154,6 +13161,41 @@
       ]
     },
     {
+      "id": "trail-du-moulin-de-la-mer-2027",
+      "name": "Trail du Moulin de la Mer",
+      "city": "Matignon",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.5945,
+      "lng": -2.288,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-moulin-de-la-mer-2027/running-course-a-pied/1705390232196-3",
+      "source": "https://www.klikego.com/inscription/trail-du-moulin-de-la-mer-2027/running-course-a-pied/1705390232196-3",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-moulin-de-la-mer-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-moulin-de-la-mer-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grand-raid-ventoux-2027",
       "name": "Grand Raid Ventoux by UTMB",
       "city": "Malaucène",
@@ -10276,6 +13318,65 @@
       ]
     },
     {
+      "id": "ultra-trail-des-monts-d-arree-2027",
+      "name": "Ultra Trail des Monts d'Arrée (UTMA)",
+      "city": "Commana",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.4138,
+      "lng": -3.9564,
+      "coordsApprox": true,
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/ultra-trail-des-monts-darree-utma-2027/running-course-a-pied/1748916984787-4",
+      "source": "https://www.klikego.com/inscription/ultra-trail-des-monts-darree-utma-2027/running-course-a-pied/1748916984787-4",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "ultra-trail-des-monts-d-arree-2027-65k",
+          "name": "65 km",
+          "distanceKm": 65,
+          "elevationGain": 1862,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-des-monts-d-arree-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": 1200,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-des-monts-d-arree-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 600,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-des-monts-d-arree-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 360,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "ultra-trail-des-monts-d-arree-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 300,
+          "date": "2027-04-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "course-de-la-vallee-des-fresques-2027",
       "name": "Course de la Vallée des Fresques",
       "city": "Saint-Savin",
@@ -10357,6 +13458,49 @@
           "name": "Duo Trail 11 km (duo ou solo)",
           "distanceKm": 11,
           "elevationGain": 503,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "landes-bruyeres-cap-d-erquy-cap-frehel-2027",
+      "name": "Landes & Bruyères Cap d'Erquy - Cap Fréhel",
+      "city": "Erquy",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.6285,
+      "lng": -2.4657,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/landes--bruyeres-cap-derquy-cap-frehel-2027/running-course-a-pied-marche-nordique/1571797478057-10",
+      "source": "https://www.klikego.com/inscription/landes--bruyeres-cap-derquy-cap-frehel-2027/running-course-a-pied-marche-nordique/1571797478057-10",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "landes-bruyeres-cap-d-erquy-cap-frehel-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "landes-bruyeres-cap-d-erquy-cap-frehel-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "landes-bruyeres-cap-d-erquy-cap-frehel-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
           "date": "2027-04-24",
           "gpx": null
         }
@@ -10740,6 +13884,49 @@
       ]
     },
     {
+      "id": "gwened-avantur-2027",
+      "name": "Gwened'Avantur",
+      "city": "Vannes",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.6584,
+      "lng": -2.7609,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/gwenedavantur-2027/running-course-a-pied-marche-nordique/1479177961393-14",
+      "source": "https://www.klikego.com/inscription/gwenedavantur-2027/running-course-a-pied-marche-nordique/1479177961393-14",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "gwened-avantur-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "gwened-avantur-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "gwened-avantur-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-course-des-lions-de-saint-emilion-2027",
       "name": "La Course des Lions de Saint-Émilion",
       "city": "Saint-Christophe-des-Bardes",
@@ -10853,6 +14040,92 @@
       ]
     },
     {
+      "id": "trail-de-la-micheline-2027",
+      "name": "Trail de la Micheline",
+      "city": "Saint-Barnabé",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.1366,
+      "lng": -2.7026,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-micheline-2027/running-course-a-pied/1481476307794-15",
+      "source": "https://www.klikego.com/inscription/trail-de-la-micheline-2027/running-course-a-pied/1481476307794-15",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-micheline-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-micheline-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-micheline-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-plouguin-2027",
+      "name": "Trail de Plouguin",
+      "city": "Plouguin",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.5251,
+      "lng": -4.5982,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-plouguin-9eme-edition-2027/course-a-pied-running/1481329263531-10",
+      "source": "https://www.klikego.com/inscription/trail-de-plouguin-9eme-edition-2027/course-a-pied-running/1481329263531-10",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-plouguin-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 400,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-plouguin-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 200,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-plouguin-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 160,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-dingos-2027",
       "name": "Trail des Dingos",
       "city": "Bruguières",
@@ -10959,6 +14232,57 @@
           "id": "trail-natura-sioule-2027-53k",
           "name": "Trail 53 km",
           "distanceKm": 53,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "un-souffle-pour-la-muco-2027",
+      "name": "Un Souffle pour la Muco",
+      "city": "Belle-Isle-en-Terre",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.5435,
+      "lng": -3.3955,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/un-souffle-pour-la-muco-2027/running-course-a-pied/1796440076219-1",
+      "source": "https://www.klikego.com/inscription/un-souffle-pour-la-muco-2027/running-course-a-pied/1796440076219-1",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "un-souffle-pour-la-muco-2027-38k",
+          "name": "38 km",
+          "distanceKm": 38,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "un-souffle-pour-la-muco-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "un-souffle-pour-la-muco-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "un-souffle-pour-la-muco-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-04-25",
           "gpx": null
@@ -11189,6 +14513,57 @@
       ]
     },
     {
+      "id": "trail-des-landes-du-loup-2027",
+      "name": "Trail des Landes du Loup",
+      "city": "Cournon",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.7463,
+      "lng": -2.1046,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-landes-du-loup-2027/running-course-a-pied/1472863352649-20",
+      "source": "https://www.klikego.com/inscription/trail-des-landes-du-loup-2027/running-course-a-pied/1472863352649-20",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-landes-du-loup-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-landes-du-loup-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-landes-du-loup-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-landes-du-loup-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "les-boucles-d-aureil-2027",
       "name": "Les Boucles d'Aureil",
       "city": "Aureil",
@@ -11218,6 +14593,57 @@
           "name": "6 km",
           "distanceKm": 6,
           "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-plechatel-2027",
+      "name": "Trail de Pléchâtel",
+      "city": "Pléchâtel",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 47.8962,
+      "lng": -1.7511,
+      "coordsApprox": true,
+      "startDate": "2027-05-02",
+      "endDate": "2027-05-02",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-plechatel-2027/running-course-a-pied/1766908410967-2",
+      "source": "https://www.klikego.com/inscription/trail-de-plechatel-2027/running-course-a-pied/1766908410967-2",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-plechatel-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-plechatel-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 600,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-plechatel-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 300,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-plechatel-2027-6-7k",
+          "name": "6,7 km",
+          "distanceKm": 6.7,
+          "elevationGain": 185,
           "date": "2027-05-02",
           "gpx": null
         }
@@ -11377,6 +14803,68 @@
           "distanceKm": 7.4,
           "elevationGain": 1330,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "endurance-trail-des-corsaires-2027",
+      "name": "Endurance Trail des Corsaires",
+      "city": "Plévenon",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.6551,
+      "lng": -2.3313,
+      "coordsApprox": true,
+      "startDate": "2027-05-06",
+      "endDate": "2027-05-06",
+      "status": "confirmé",
+      "website": "https://nextrun.fr/events/endurance-trail-des-corsaires",
+      "source": "https://nextrun.fr/events/endurance-trail-des-corsaires",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "endurance-trail-des-corsaires-2027-170k",
+          "name": "170 km",
+          "distanceKm": 170,
+          "elevationGain": null,
+          "date": "2027-05-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-la-presqu-ilienne-2027",
+      "name": "Trail La Presqu'ilienne",
+      "city": "Crozon",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.2453,
+      "lng": -4.4889,
+      "coordsApprox": true,
+      "startDate": "2027-05-06",
+      "endDate": "2027-05-06",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-la-presquilienne-2027/running-course-a-pied/1485325915060-9",
+      "source": "https://www.klikego.com/inscription/trail-la-presquilienne-2027/running-course-a-pied/1485325915060-9",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-la-presqu-ilienne-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 614,
+          "date": "2027-05-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-la-presqu-ilienne-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 243,
+          "date": "2027-05-06",
           "gpx": null
         }
       ]
@@ -11878,6 +15366,100 @@
       ]
     },
     {
+      "id": "trail-de-l-adn-2027",
+      "name": "Trail de l'ADN",
+      "city": "Gueltas",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 48.094,
+      "lng": -2.7951,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-ladn-2027/running-course-a-pied/1484021834759-11",
+      "source": "https://www.klikego.com/inscription/trail-de-ladn-2027/running-course-a-pied/1484021834759-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-l-adn-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 250,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-adn-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 220,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-adn-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 120,
+          "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-vallee-du-couesnon-2027",
+      "name": "Trail de la Vallée du Couesnon",
+      "city": "Mézières-sur-Couesnon",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.2945,
+      "lng": -1.4322,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-vallee-du-couesnon-2027/running-course-a-pied/1472022993106-19",
+      "source": "https://www.klikego.com/inscription/trail-de-la-vallee-du-couesnon-2027/running-course-a-pied/1472022993106-19",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-vallee-du-couesnon-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 900,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-du-couesnon-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 450,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-du-couesnon-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 250,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-du-couesnon-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-eaux-vives-2027",
       "name": "Trail des Eaux Vives",
       "city": "Marseille",
@@ -11908,6 +15490,49 @@
           "distanceKm": 14,
           "elevationGain": null,
           "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "bubry-trail-du-brandifout-2027",
+      "name": "Bubry Trail du Brandifout",
+      "city": "Bubry",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.964,
+      "lng": -3.1726,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/bubry-trail-du-brandifout-challenge-armor-argoat-2027/running-course-a-pied/1515471093360-9",
+      "source": "https://www.klikego.com/inscription/bubry-trail-du-brandifout-challenge-armor-argoat-2027/running-course-a-pied/1515471093360-9",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "bubry-trail-du-brandifout-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 450,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "bubry-trail-du-brandifout-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 220,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "bubry-trail-du-brandifout-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 110,
+          "date": "2027-05-09",
           "gpx": null
         }
       ]
@@ -12339,6 +15964,81 @@
       ]
     },
     {
+      "id": "trail-de-guerledan-2027",
+      "name": "Trail de Guerlédan",
+      "city": "Bon Repos sur Blavet",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.2416,
+      "lng": -3.1233,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-guerledan-2027/course-a-pied-running/1701485071110-4",
+      "source": "https://www.klikego.com/inscription/trail-de-guerledan-2027/course-a-pied-running/1701485071110-4",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-guerledan-2027-72k",
+          "name": "72 km",
+          "distanceKm": 72,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-guerledan-2027-35k",
+          "name": "35 km (Championnat de France de trail court)",
+          "distanceKm": 35,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-guerledan-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-guerledan-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-guerledan-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-guerledan-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-guerledan-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-monts-d-ardeche-2027",
       "name": "Trail des Monts d'Ardèche",
       "city": "Saint-Agrève",
@@ -12611,6 +16311,84 @@
           "name": "Le Lynx 12 km",
           "distanceKm": 12,
           "elevationGain": 500,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-maison-du-loup-2027",
+      "name": "Trail de la Maison du Loup",
+      "city": "Trédion",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.7926,
+      "lng": -2.5913,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-maison-du-loup-2027/running-course-a-pied/1642544827988-6",
+      "source": "https://www.klikego.com/inscription/trail-de-la-maison-du-loup-2027/running-course-a-pied/1642544827988-6",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-maison-du-loup-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 600,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-maison-du-loup-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 320,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-maison-du-loup-2027-8-5k",
+          "name": "8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": 160,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-embruns-2027",
+      "name": "Trail des Embruns",
+      "city": "Trébeurden",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.7692,
+      "lng": -3.5661,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-embruns-2027/running-course-a-pied/1766983865076-2",
+      "source": "https://www.klikego.com/inscription/trail-des-embruns-2027/running-course-a-pied/1766983865076-2",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-embruns-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-embruns-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
           "date": "2027-05-16",
           "gpx": null
         }
@@ -13140,6 +16918,49 @@
       ]
     },
     {
+      "id": "trail-du-lac-2027",
+      "name": "Trail du Lac",
+      "city": "Taupont",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.9578,
+      "lng": -2.4392,
+      "coordsApprox": true,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "status": "confirmé",
+      "website": "https://nextrun.fr/events/trail-du-lac",
+      "source": "https://nextrun.fr/events/trail-du-lac",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-lac-2027-25-8k",
+          "name": "25,8 km",
+          "distanceKm": 25.8,
+          "elevationGain": 490,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-lac-2027-14-9k",
+          "name": "14,9 km",
+          "distanceKm": 14.9,
+          "elevationGain": 295,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-lac-2027-8-1k",
+          "name": "8,1 km",
+          "distanceKm": 8.1,
+          "elevationGain": 150,
+          "date": "2027-05-22",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "vallespir-skyrace-2027",
       "name": "Vallespir Skyrace",
       "city": "Amélie-les-Bains-Palalda",
@@ -13262,6 +17083,49 @@
       ]
     },
     {
+      "id": "la-passagere-2027",
+      "name": "La Passagère",
+      "city": "Saint-Malo",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.6515,
+      "lng": -2.0228,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.lapassagere.fr/",
+      "source": "https://www.lapassagere.fr/",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "la-passagere-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "la-passagere-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "la-passagere-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "traversee-vinsoise-2027",
       "name": "La Traversée Vinsoise",
       "city": "Vins-sur-Caramy",
@@ -13299,6 +17163,41 @@
           "name": "8 km",
           "distanceKm": 8,
           "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-echappees-nature-2027",
+      "name": "Les Échappées Nature",
+      "city": "La Chapelle-des-Fougeretz",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 48.1771,
+      "lng": -1.7326,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-echappees-nature-2027/running-course-a-pied/1263347181219-19",
+      "source": "https://www.klikego.com/inscription/les-echappees-nature-2027/running-course-a-pied/1263347181219-19",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "les-echappees-nature-2027-21-8k",
+          "name": "21,8 km",
+          "distanceKm": 21.8,
+          "elevationGain": 161,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "les-echappees-nature-2027-10-1k",
+          "name": "10,1 km",
+          "distanceKm": 10.1,
+          "elevationGain": 75,
           "date": "2027-05-23",
           "gpx": null
         }
@@ -13410,6 +17309,49 @@
       ]
     },
     {
+      "id": "moelan-sur-trail-2027",
+      "name": "Moëlan sur Trail",
+      "city": "Moëlan-sur-Mer",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 47.815,
+      "lng": -3.629,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/moelan-sur-trail--9-km--15-km--45-km-solo-ou-duo-2027/running-course-a-pied/1482355349198-10",
+      "source": "https://www.klikego.com/inscription/moelan-sur-trail--9-km--15-km--45-km-solo-ou-duo-2027/running-course-a-pied/1482355349198-10",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "moelan-sur-trail-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": 700,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "moelan-sur-trail-2027-15-5k",
+          "name": "15,5 km",
+          "distanceKm": 15.5,
+          "elevationGain": 130,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "moelan-sur-trail-2027-9-9k",
+          "name": "9,9 km",
+          "distanceKm": 9.9,
+          "elevationGain": 80,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "montee-du-ventoux-2027",
       "name": "Montée du Ventoux",
       "city": "Bédoin",
@@ -13474,6 +17416,49 @@
           "name": "La Cro-Magnon",
           "distanceKm": 9,
           "elevationGain": 200,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-keriolet-2027",
+      "name": "Trail de Kériolet",
+      "city": "Concarneau",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 47.8709,
+      "lng": -3.9195,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-keriolet-2027/running-course-a-pied/1516332895860-12",
+      "source": "https://www.klikego.com/inscription/trail-de-keriolet-2027/running-course-a-pied/1516332895860-12",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-keriolet-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 500,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-keriolet-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 250,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-keriolet-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 100,
           "date": "2027-05-23",
           "gpx": null
         }
@@ -13552,6 +17537,49 @@
           "name": "La Pigasse 14 km",
           "distanceKm": 14,
           "elevationGain": 250,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-rives-du-blavet-2027",
+      "name": "Trail des Rives du Blavet",
+      "city": "Hennebont",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.806,
+      "lng": -3.2752,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-rives-du-blavet-2027/running-course-a-pied/1476152242590-13",
+      "source": "https://www.klikego.com/inscription/trail-des-rives-du-blavet-2027/running-course-a-pied/1476152242590-13",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-rives-du-blavet-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 750,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-rives-du-blavet-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 400,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-rives-du-blavet-2027-9-5k",
+          "name": "9,5 km",
+          "distanceKm": 9.5,
+          "elevationGain": 200,
+          "date": "2027-05-23",
           "gpx": null
         }
       ]
@@ -13910,6 +17938,41 @@
       ]
     },
     {
+      "id": "trail-en-guirec-2027",
+      "name": "Trail en Guirec",
+      "city": "Perros-Guirec",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.8155,
+      "lng": -3.4448,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-en-guirec-2027/running-course-a-pied/1696301742328-6",
+      "source": "https://www.klikego.com/inscription/trail-en-guirec-2027/running-course-a-pied/1696301742328-6",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-en-guirec-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 510,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-en-guirec-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 230,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "montan-aspe-2027",
       "name": "Montan'Aspe",
       "city": "Bedous",
@@ -14163,6 +18226,41 @@
           "name": "Parcours XL",
           "distanceKm": 36,
           "elevationGain": 1800,
+          "date": "2027-06-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ruzbou-trail-2027",
+      "name": "Ruzbou'Trail",
+      "city": "Plougasnou",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.6954,
+      "lng": -3.7901,
+      "coordsApprox": true,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-05",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/ruzboutrail-2027/running-course-a-pied/1486387694041-11",
+      "source": "https://www.klikego.com/inscription/ruzboutrail-2027/running-course-a-pied/1486387694041-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "ruzbou-trail-2027-17-5k",
+          "name": "17,5 km",
+          "distanceKm": 17.5,
+          "elevationGain": 570,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "ruzbou-trail-2027-8-5k",
+          "name": "8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": 230,
           "date": "2027-06-05",
           "gpx": null
         }
@@ -14826,6 +18924,100 @@
       ]
     },
     {
+      "id": "trail-de-l-odet-2027",
+      "name": "Trail de l'Odet",
+      "city": "Ergué-Gabéric",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 47.9976,
+      "lng": -4.0264,
+      "coordsApprox": true,
+      "startDate": "2027-06-12",
+      "endDate": "2027-06-12",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/22eme-trail-de-lodet-challenge-armor-argoat-2027/running-course-a-pied/1517384121920-10",
+      "source": "https://www.klikego.com/inscription/22eme-trail-de-lodet-challenge-armor-argoat-2027/running-course-a-pied/1517384121920-10",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-l-odet-2027-53k",
+          "name": "53 km",
+          "distanceKm": 53,
+          "elevationGain": 1100,
+          "date": "2027-06-12",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-odet-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 700,
+          "date": "2027-06-12",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-odet-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 350,
+          "date": "2027-06-12",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-odet-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-06-12",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ltb-la-ty-bonheur-2027",
+      "name": "LTB - La Ty Bonheur",
+      "city": "Plougonvelin",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.3404,
+      "lng": -4.7185,
+      "coordsApprox": true,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/ltb-la-ty-bonheur-2027/running-course-a-pied/1795146662202-1",
+      "source": "https://www.klikego.com/inscription/ltb-la-ty-bonheur-2027/running-course-a-pied/1795146662202-1",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "ltb-la-ty-bonheur-2027-40k",
+          "name": "40 km",
+          "distanceKm": 40,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "ltb-la-ty-bonheur-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "ltb-la-ty-bonheur-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-aqueducs-2027",
       "name": "Trail des Aqueducs",
       "city": "Vénérand",
@@ -15285,6 +19477,49 @@
       ]
     },
     {
+      "id": "s-ty-trail-2027",
+      "name": "S'Ty Trail",
+      "city": "Saint-Yvi",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 47.9672,
+      "lng": -3.9372,
+      "coordsApprox": true,
+      "startDate": "2027-06-20",
+      "endDate": "2027-06-20",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/6eme-sty-trail-saint-yvi--challenge-armor-argoat--2027/running-course-a-pied/1630172428307-6",
+      "source": "https://www.klikego.com/inscription/6eme-sty-trail-saint-yvi--challenge-armor-argoat--2027/running-course-a-pied/1630172428307-6",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "s-ty-trail-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "s-ty-trail-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "s-ty-trail-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-06-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-haut-forez-2027",
       "name": "Trail du Haut-Forez",
       "city": "Montarcher",
@@ -15385,6 +19620,73 @@
           "distanceKm": 10,
           "elevationGain": 300,
           "date": "2027-06-23"
+        }
+      ]
+    },
+    {
+      "id": "ultra-marin-2027",
+      "name": "Ultra Marin",
+      "city": "Vannes",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.6584,
+      "lng": -2.7609,
+      "coordsApprox": true,
+      "startDate": "2027-06-23",
+      "endDate": "2027-06-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/kinetik-ultra-marin-2027/running-course-a-pied-marche-nordique/1605741692033-7",
+      "source": "https://www.klikego.com/inscription/kinetik-ultra-marin-2027/running-course-a-pied-marche-nordique/1605741692033-7",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "ultra-marin-2027-175k",
+          "name": "175 km",
+          "distanceKm": 175,
+          "elevationGain": 1430,
+          "date": "2027-06-25",
+          "gpx": null
+        },
+        {
+          "id": "ultra-marin-2027-100k",
+          "name": "100 km",
+          "distanceKm": 100,
+          "elevationGain": 800,
+          "date": "2027-06-24",
+          "gpx": null
+        },
+        {
+          "id": "ultra-marin-2027-70k",
+          "name": "70 km",
+          "distanceKm": 70,
+          "elevationGain": 500,
+          "date": "2027-06-26",
+          "gpx": null
+        },
+        {
+          "id": "ultra-marin-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": 500,
+          "date": "2027-06-26",
+          "gpx": null
+        },
+        {
+          "id": "ultra-marin-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": 330,
+          "date": "2027-06-27",
+          "gpx": null
+        },
+        {
+          "id": "ultra-marin-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-06-26",
+          "gpx": null
         }
       ]
     },
@@ -15584,6 +19886,33 @@
           "name": "T3P S 10 km",
           "distanceKm": 10,
           "elevationGain": 500,
+          "date": "2027-06-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-naufrageurs-2027",
+      "name": "Trail des Naufrageurs (La Transléonarde)",
+      "city": "Guissény",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.6338,
+      "lng": -4.4113,
+      "coordsApprox": true,
+      "startDate": "2027-06-27",
+      "endDate": "2027-06-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/la-transleonarde-2027/running-course-a-pied/1474660297541-13",
+      "source": "https://www.klikego.com/inscription/la-transleonarde-2027/running-course-a-pied/1474660297541-13",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-des-naufrageurs-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
           "date": "2027-06-27",
           "gpx": null
         }
@@ -16170,6 +20499,57 @@
           "distanceKm": 44,
           "elevationGain": 2300,
           "date": "2027-07-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-tertre-gris-2027",
+      "name": "Trail du Tertre Gris (TTG)",
+      "city": "Pancé",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "country": "France",
+      "lat": 47.8828,
+      "lng": -1.6626,
+      "coordsApprox": true,
+      "startDate": "2027-07-03",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-tertre-gris-ttg-2027/running-course-a-pied/1361437218343-22",
+      "source": "https://www.klikego.com/inscription/trail-du-tertre-gris-ttg-2027/running-course-a-pied/1361437218343-22",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-du-tertre-gris-2027-48k",
+          "name": "48 km",
+          "distanceKm": 48,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-tertre-gris-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-tertre-gris-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-tertre-gris-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-07-04",
           "gpx": null
         }
       ]
@@ -17132,6 +21512,41 @@
       ]
     },
     {
+      "id": "le-grand-roseau-2027",
+      "name": "Le Grand Roseau",
+      "city": "Plougastel-Daoulas",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.3725,
+      "lng": -4.3706,
+      "coordsApprox": true,
+      "startDate": "2027-07-24",
+      "endDate": "2027-07-24",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/le-grand-roseau-2027/running-course-a-pied/1669420255564-5",
+      "source": "https://www.klikego.com/inscription/le-grand-roseau-2027/running-course-a-pied/1669420255564-5",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "le-grand-roseau-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 240,
+          "date": "2027-07-24",
+          "gpx": null
+        },
+        {
+          "id": "le-grand-roseau-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-07-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "montreux-trail-festival-2027",
       "name": "Montreux Trail Festival",
       "city": "Montreux",
@@ -17795,6 +22210,49 @@
       ]
     },
     {
+      "id": "trail-de-la-vallee-de-l-urne-2027",
+      "name": "Trail de la Vallée de l'Urne",
+      "city": "Trégueux",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "country": "France",
+      "lat": 48.49,
+      "lng": -2.7371,
+      "coordsApprox": true,
+      "startDate": "2027-09-04",
+      "endDate": "2027-09-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-la-vallee-de-lurne-2027/running-course-a-pied/1663749929985-11",
+      "source": "https://www.klikego.com/inscription/trail-de-la-vallee-de-lurne-2027/running-course-a-pied/1663749929985-11",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "trail-de-la-vallee-de-l-urne-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": 400,
+          "date": "2027-09-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-de-l-urne-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 250,
+          "date": "2027-09-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-de-l-urne-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 100,
+          "date": "2027-09-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-margeride-2027",
       "name": "Trail Margeride",
       "city": "Le Malzieu-Ville",
@@ -17847,6 +22305,53 @@
       ]
     },
     {
+      "id": "grand-raid-du-finistere-2027",
+      "name": "Grand Raid du Finistère",
+      "city": "Telgruc-sur-Mer",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "country": "France",
+      "lat": 48.2312,
+      "lng": -4.355,
+      "coordsApprox": true,
+      "startDate": "2027-09-17",
+      "endDate": "2027-09-18",
+      "status": "confirmé",
+      "website": "https://grandraiddufinistere.bzh/",
+      "source": "https://grandraiddufinistere.bzh/",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "grand-raid-du-finistere-2027-173k",
+          "name": "173 km",
+          "distanceKm": 173,
+          "elevationGain": 3550,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-du-finistere-2027-92k",
+          "name": "92 km",
+          "distanceKm": 92,
+          "elevationGain": 2100,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-du-finistere-2027-56k",
+          "name": "56 km",
+          "distanceKm": 56,
+          "elevationGain": 1200,
+          "gpx": null
+        },
+        {
+          "id": "grand-raid-du-finistere-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 300,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "le-belier-trail-2027",
       "name": "Le Bélier Trail & Rando",
       "city": "La Clusaz",
@@ -17893,6 +22398,33 @@
           "distanceKm": 42,
           "elevationGain": null,
           "date": "2027-09-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "belle-ile-en-trail-face-b-2027",
+      "name": "Belle-Île en Trail Face B",
+      "city": "Le Palais",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "country": "France",
+      "lat": 47.3472,
+      "lng": -3.1571,
+      "coordsApprox": true,
+      "startDate": "2027-09-18",
+      "endDate": "2027-09-18",
+      "status": "confirmé",
+      "website": "https://www.belle-ile-en-trail.com/biet-face-b/",
+      "source": "https://www.belle-ile-en-trail.com/biet-face-b/",
+      "lastVerified": "2026-12-24",
+      "races": [
+        {
+          "id": "belle-ile-en-trail-face-b-2027-80k",
+          "name": "80 km (équipe de 4 à départs échelonnés)",
+          "distanceKm": 80,
+          "elevationGain": null,
+          "date": "2027-09-18",
           "gpx": null
         }
       ]
