@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "events": [
     {
       "id": "trail-de-mozac-2026",
@@ -40,6 +40,41 @@
           "distanceKm": 11,
           "elevationGain": 143,
           "date": "2026-12-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "christmas-run-2026",
+      "name": "Christmas Run",
+      "city": "Sablé-sur-Sarthe",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 47.8406,
+      "lng": -0.3334,
+      "coordsApprox": true,
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/christmas-run-2026-trail-nocturne-semi-urbain-de-8km-ou-16km-et-marche-de-8km/running-course-a-pied/1768267476778-1",
+      "source": "https://www.klikego.com/inscription/christmas-run-2026-trail-nocturne-semi-urbain-de-8km-ou-16km-et-marche-de-8km/running-course-a-pied/1768267476778-1",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "christmas-run-2026-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2026-12-26",
+          "gpx": null
+        },
+        {
+          "id": "christmas-run-2026-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2026-12-26",
           "gpx": null
         }
       ]
@@ -777,6 +812,49 @@
       ]
     },
     {
+      "id": "trail-january-2027",
+      "name": "Trail'January",
+      "city": "Sèvremoine (Le Longeron)",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.1241,
+      "lng": -0.9941,
+      "coordsApprox": true,
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3645/trail-january-le-longeron",
+      "source": "https://www.timepulse.fr/evenements/voir/3645/trail-january-le-longeron",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-january-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-january-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-january-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "belier-blanc-2027",
       "name": "Le Bélier Blanc",
       "city": "La Clusaz",
@@ -815,6 +893,49 @@
           "distanceKm": 8,
           "elevationGain": null,
           "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "bol-d-air-de-saint-avertin-2027",
+      "name": "Bol d'Air de Saint-Avertin",
+      "city": "Saint-Avertin",
+      "region": "Centre-Val de Loire",
+      "department": "Indre-et-Loire",
+      "country": "France",
+      "lat": 47.3678,
+      "lng": 0.7269,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/inscription-bol-dair-2027/course-a-pied-running/1740975965646-5",
+      "source": "https://www.klikego.com/inscription/inscription-bol-dair-2027/course-a-pied-running/1740975965646-5",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "bol-d-air-de-saint-avertin-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "bol-d-air-de-saint-avertin-2027-9k",
+          "name": "9 km nocturne",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "bol-d-air-de-saint-avertin-2027-6-5k",
+          "name": "6,5 km",
+          "distanceKm": 6.5,
+          "elevationGain": null,
+          "date": "2027-01-17",
           "gpx": null
         }
       ]
@@ -1468,6 +1589,33 @@
       ]
     },
     {
+      "id": "foulees-chaleonnaises-2027",
+      "name": "Les Foulées Chaléonnaises",
+      "city": "Saint-Hilaire-de-Chaléons",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.1026,
+      "lng": -1.8629,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-foulees-chaleonnaises-2027/running-course-a-pied/1790105730298-1",
+      "source": "https://www.klikego.com/inscription/les-foulees-chaleonnaises-2027/running-course-a-pied/1790105730298-1",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "foulees-chaleonnaises-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-beauzacois-2027",
       "name": "Trail Beauzacois",
       "city": "Beauzac",
@@ -1816,6 +1964,33 @@
           "id": "layrac-trail-2027-6k",
           "name": "La Layracaise",
           "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "raidnight-41-2027",
+      "name": "RaidNight 41",
+      "city": "La Ville-aux-Clercs",
+      "region": "Centre-Val de Loire",
+      "department": "Loir-et-Cher",
+      "country": "France",
+      "lat": 47.9189,
+      "lng": 1.0868,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8414-raidnight-41",
+      "source": "https://protiming.fr/events/8414-raidnight-41",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "raidnight-41-2027-41k",
+          "name": "24,5 à 41 km (distance évolutive)",
+          "distanceKm": 41,
           "elevationGain": null,
           "date": "2027-01-23",
           "gpx": null
@@ -2512,6 +2687,41 @@
       ]
     },
     {
+      "id": "trail-du-boivre-2027",
+      "name": "Trail du Boivre",
+      "city": "Saint-Brevin-les-Pins",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.2475,
+      "lng": -2.1678,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "status": "confirmé",
+      "website": "https://timepulsesports.com/calendrier/1021-trail-du-boivre",
+      "source": "https://timepulsesports.com/calendrier/1021-trail-du-boivre",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-boivre-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-boivre-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-01-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "kanboko-rrika-2027",
       "name": "Kanboko'rrika",
       "city": "Cambo-les-Bains",
@@ -2602,6 +2812,57 @@
           "id": "la-llupianenque-2027-13k",
           "name": "Trail 13,2 km",
           "distanceKm": 13.2,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulees-du-mingot-2027",
+      "name": "Les Foulées du Mingot",
+      "city": "Cugand-la-Bernardière",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "country": "France",
+      "lat": 47.0654,
+      "lng": -1.2531,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3626/les-foulees-du-mingot-cugand",
+      "source": "https://www.timepulse.fr/evenements/voir/3626/les-foulees-du-mingot-cugand",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "foulees-du-mingot-2027-36k",
+          "name": "36 km",
+          "distanceKm": 36,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "foulees-du-mingot-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "foulees-du-mingot-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "foulees-du-mingot-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-01-31",
           "gpx": null
@@ -2979,6 +3240,57 @@
       ]
     },
     {
+      "id": "cormaris-trail-2027",
+      "name": "Cormaris Trail",
+      "city": "Cordemais",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.2913,
+      "lng": -1.8767,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://sites.google.com/site/cormaristrail",
+      "source": "https://sites.google.com/site/cormaristrail",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "cormaris-trail-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "cormaris-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "cormaris-trail-2027-15k",
+          "name": "15 km nocturne",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "cormaris-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "hivern-xtrail-2027",
       "name": "Hivern XTrail",
       "city": "Servières-le-Château",
@@ -3153,6 +3465,41 @@
           "name": "7 km",
           "distanceKm": 7,
           "elevationGain": 120,
+          "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ronde-solidaire-du-val-d-amboise-2027",
+      "name": "Ronde Solidaire du Val d'Amboise",
+      "city": "Amboise",
+      "region": "Centre-Val de Loire",
+      "department": "Indre-et-Loire",
+      "country": "France",
+      "lat": 47.4132,
+      "lng": 0.9843,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/10e-edition-de-la-ronde-solidaire-du-val-damboise-rsva-2027/running-marche-nordique/1384548159840-18",
+      "source": "https://www.klikego.com/inscription/10e-edition-de-la-ronde-solidaire-du-val-damboise-rsva-2027/running-marche-nordique/1384548159840-18",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "ronde-solidaire-du-val-d-amboise-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "ronde-solidaire-du-val-d-amboise-2027-10-7k",
+          "name": "10,7 km",
+          "distanceKm": 10.7,
+          "elevationGain": null,
           "date": "2027-02-06",
           "gpx": null
         }
@@ -3374,6 +3721,41 @@
           "distanceKm": 7,
           "elevationGain": 200,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "val-escapades-2027",
+      "name": "Val'Escapades",
+      "city": "Vallet",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.1615,
+      "lng": -1.2664,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3631/val-escapades-trails-nocturnes-vallet",
+      "source": "https://www.timepulse.fr/evenements/voir/3631/val-escapades-trails-nocturnes-vallet",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "val-escapades-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "val-escapades-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-06",
           "gpx": null
         }
       ]
@@ -3917,6 +4299,49 @@
       ]
     },
     {
+      "id": "trail-du-bignon-2027",
+      "name": "Trail du Bignon",
+      "city": "Le Bignon",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.0969,
+      "lng": -1.4915,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3527/trail-run-and-bike-du-bignon-le-bignon",
+      "source": "https://www.timepulse.fr/evenements/voir/3527/trail-run-and-bike-du-bignon-le-bignon",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-bignon-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bignon-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bignon-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-bois-charmant-2027",
       "name": "Trail du Bois Charmant",
       "city": "Archingeay",
@@ -3946,6 +4371,49 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": null,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-free-go-2027",
+      "name": "Trail du Free GO",
+      "city": "Sèvremoine (Montfaucon-Montigné)",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.1241,
+      "lng": -0.9941,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3630/le-free-go-montfaucon-montigne",
+      "source": "https://www.timepulse.fr/evenements/voir/3630/le-free-go-montfaucon-montigne",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-free-go-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 380,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-free-go-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 240,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-free-go-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 120,
           "date": "2027-02-07",
           "gpx": null
         }
@@ -4307,6 +4775,41 @@
           "id": "course-nature-de-la-choinette-2027-8k",
           "name": "8 km",
           "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "fresn-urban-trail-2027",
+      "name": "Fresn'Urban Trail",
+      "city": "Fresnay-sur-Sarthe",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 48.2818,
+      "lng": 0.0185,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/8eme-fresnurban-trail-fresnay-sur-sarthe-72-2027/running-course-a-pied/1508793886813-16",
+      "source": "https://www.klikego.com/inscription/8eme-fresnurban-trail-fresnay-sur-sarthe-72-2027/running-course-a-pied/1508793886813-16",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "fresn-urban-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "fresn-urban-trail-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-02-14",
           "gpx": null
@@ -6145,6 +6648,57 @@
       ]
     },
     {
+      "id": "saumurban-trail-2027",
+      "name": "Saumurban Trail",
+      "city": "Saumur",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.2601,
+      "lng": -0.0756,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.saumurbantrail.com/",
+      "source": "https://www.saumurbantrail.com/parcours",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "saumurban-trail-2027-40k",
+          "name": "40 km",
+          "distanceKm": 40,
+          "elevationGain": 486,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "saumurban-trail-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 341,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "saumurban-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 264,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "saumurban-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 138,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-sainte-baume-2027",
       "name": "Trail de la Sainte Baume",
       "city": "Cuges-les-Pins",
@@ -6541,6 +7095,49 @@
       ]
     },
     {
+      "id": "trail-sud-touraine-2027",
+      "name": "Trail Sud Touraine",
+      "city": "Chambon",
+      "region": "Centre-Val de Loire",
+      "department": "Indre-et-Loire",
+      "country": "France",
+      "lat": 46.8416,
+      "lng": 0.8112,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "status": "confirmé",
+      "website": "https://trailsudtouraine.fr/wordpress/",
+      "source": "https://trailsudtouraine.fr/wordpress/",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-sud-touraine-2027-51k",
+          "name": "51 km",
+          "distanceKm": 51,
+          "elevationGain": 1200,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-sud-touraine-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 500,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-sud-touraine-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 300,
+          "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "forez-trails-2027",
       "name": "Forez Trails",
       "city": "Augerolles",
@@ -6830,6 +7427,41 @@
           "id": "saint-e-trail-2027-8k",
           "name": "8 km",
           "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-cloysien-des-3-rivieres-2027",
+      "name": "Trail Cloysien des 3 Rivières",
+      "city": "Cloyes-les-Trois-Rivières (Montigny-le-Gannelon)",
+      "region": "Centre-Val de Loire",
+      "department": "Eure-et-Loir",
+      "country": "France",
+      "lat": 47.9973,
+      "lng": 1.2335,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8499-trail-cloysien-des-3-rivieres",
+      "source": "https://protiming.fr/events/8499-trail-cloysien-des-3-rivieres",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-cloysien-des-3-rivieres-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-cloysien-des-3-rivieres-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-03-07",
           "gpx": null
@@ -7149,6 +7781,41 @@
       ]
     },
     {
+      "id": "trail-du-ruisseau-2027",
+      "name": "Trail du Ruisseau",
+      "city": "Chaumes-en-Retz",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.116,
+      "lng": -1.9422,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3635/trail-du-ruisseau-arthon-en-retz",
+      "source": "https://www.timepulse.fr/evenements/voir/3635/trail-du-ruisseau-arthon-en-retz",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-ruisseau-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 250,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-ruisseau-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 170,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-man-bras-2027",
       "name": "Trail Man",
       "city": "Bras",
@@ -7296,6 +7963,76 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": 220,
+          "date": "2027-03-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "fun-dettoise-courses-nature-2027",
+      "name": "Fun'Dettoise – courses nature",
+      "city": "Fondettes",
+      "region": "Centre-Val de Loire",
+      "department": "Indre-et-Loire",
+      "country": "France",
+      "lat": 47.4049,
+      "lng": 0.6,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/fundettoise-35eme-foulees-de-fondettes-2027/running-course-a-pied-marche-nordique/1517778380556-13",
+      "source": "https://www.klikego.com/inscription/fundettoise-35eme-foulees-de-fondettes-2027/running-course-a-pied-marche-nordique/1517778380556-13",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "fun-dettoise-courses-nature-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "fun-dettoise-courses-nature-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "petal-ard-by-ard-trail-2027",
+      "name": "Les Pétal'Ard By Ard Trail",
+      "city": "Ardon",
+      "region": "Centre-Val de Loire",
+      "department": "Loiret",
+      "country": "France",
+      "lat": 47.779,
+      "lng": 1.8751,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8705-les-petal-ard-by-ard-trail",
+      "source": "https://protiming.fr/events/8705-les-petal-ard-by-ard-trail",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "petal-ard-by-ard-trail-2027-42k",
+          "name": "Pétal'Ard, de 5 à 42 km au choix",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "petal-ard-by-ard-trail-2027-10k",
+          "name": "Ard Noctem 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-03-13",
           "gpx": null
         }
@@ -7509,6 +8246,41 @@
           "id": "trail-des-resistants-2027-11k",
           "name": "11 km",
           "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-golf-2027",
+      "name": "Trail du Golf",
+      "city": "Bourges",
+      "region": "Centre-Val de Loire",
+      "department": "Cher",
+      "country": "France",
+      "lat": 47.0806,
+      "lng": 2.3989,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8804-trail-du-golf",
+      "source": "https://protiming.fr/events/8804-trail-du-golf",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-golf-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-golf-2027-8-5k",
+          "name": "8,5 km",
+          "distanceKm": 8.5,
           "elevationGain": null,
           "date": "2027-03-13",
           "gpx": null
@@ -7957,6 +8729,92 @@
       ]
     },
     {
+      "id": "trail-de-la-bouzanne-2027",
+      "name": "Le Trail de la Bouzanne",
+      "city": "Aigurande",
+      "region": "Centre-Val de Loire",
+      "department": "Indre",
+      "country": "France",
+      "lat": 46.434,
+      "lng": 1.8288,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.courir36.fr/inscriptions/le-trail-de-la-bouzanne/2027",
+      "source": "https://www.courir36.fr/inscriptions/le-trail-de-la-bouzanne/2027",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-la-bouzanne-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-bouzanne-2027-9-7k",
+          "name": "9,7 km",
+          "distanceKm": 9.7,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-bouzanne-2027-5-5k",
+          "name": "5,5 km",
+          "distanceKm": 5.5,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-potiers-le-fuilet-2027",
+      "name": "Le Trail des Potiers",
+      "city": "Montrevault-sur-Èvre (Le Fuilet)",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.2592,
+      "lng": -1.0472,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3576/le-trail-des-potiers-le-fuilet",
+      "source": "https://www.timepulse.fr/evenements/voir/3576/le-trail-des-potiers-le-fuilet",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-des-potiers-le-fuilet-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 200,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-potiers-le-fuilet-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 160,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-potiers-le-fuilet-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 44,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-chamois-2027",
       "name": "Trail des Chamois",
       "city": "Coligny",
@@ -8270,6 +9128,49 @@
           "id": "trail-vilin-2027-10k",
           "name": "10 km",
           "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "urban-trail-tours-2027",
+      "name": "Urban Trail Tours",
+      "city": "Tours",
+      "region": "Centre-Val de Loire",
+      "department": "Indre-et-Loire",
+      "country": "France",
+      "lat": 47.3908,
+      "lng": 0.6894,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://urbantrailtours.com/",
+      "source": "https://urbantrailtours.com/",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "urban-trail-tours-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-tours-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-tours-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
           "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
@@ -8595,6 +9496,33 @@
           "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-03-21"
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-anjou-2027",
+      "name": "Trail de l'Anjou",
+      "city": "Longuenée-en-Anjou (Le Plessis-Macé)",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.5602,
+      "lng": -0.6716,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3516/trail-de-l-anjou-le-plessis-mace",
+      "source": "https://www.timepulse.fr/evenements/voir/3516/trail-de-l-anjou-le-plessis-mace",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-l-anjou-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
         }
       ]
     },
@@ -8979,6 +9907,41 @@
       ]
     },
     {
+      "id": "urban-trail-nocturne-de-meung-sur-loire-2027",
+      "name": "Urban Trail nocturne de Meung-sur-Loire",
+      "city": "Meung-sur-Loire",
+      "region": "Centre-Val de Loire",
+      "department": "Loiret",
+      "country": "France",
+      "lat": 47.8285,
+      "lng": 1.698,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8591-urban-trail-nocturne-de-meung-sur-loire",
+      "source": "https://protiming.fr/events/8591-urban-trail-nocturne-de-meung-sur-loire",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "urban-trail-nocturne-de-meung-sur-loire-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-nocturne-de-meung-sur-loire-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "croissant-trail-2027",
       "name": "Croissant Trail",
       "city": "Niort",
@@ -9154,6 +10117,49 @@
       ]
     },
     {
+      "id": "mans-urban-trail-2027",
+      "name": "Le Mans Urban Trail",
+      "city": "Le Mans",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 48.0075,
+      "lng": 0.1974,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://timepulsesports.com/calendrier/1033-le-mans-urban-trail",
+      "source": "https://timepulsesports.com/calendrier/1033-le-mans-urban-trail",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "mans-urban-trail-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": 180,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "mans-urban-trail-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 106,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "mans-urban-trail-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": 100,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "les-chemins-des-cloitres-2027",
       "name": "Les Chemins des Cloîtres",
       "city": "Lencloître",
@@ -9190,6 +10196,49 @@
           "id": "les-chemins-des-cloitres-2027-9k",
           "name": "Course nature 9 km",
           "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulees-de-sarrigne-2027",
+      "name": "Les Foulées de Sarrigné",
+      "city": "Sarrigné",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.5018,
+      "lng": -0.3834,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-foulees-de-sarrigne-2027/running-course-a-pied/1451687496346-13",
+      "source": "https://www.klikego.com/inscription/les-foulees-de-sarrigne-2027/running-course-a-pied/1451687496346-13",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "foulees-de-sarrigne-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "foulees-de-sarrigne-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "foulees-de-sarrigne-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
           "elevationGain": null,
           "date": "2027-03-21",
           "gpx": null
@@ -9799,6 +10848,57 @@
       ]
     },
     {
+      "id": "galopades-tranchaises-2027",
+      "name": "Les Galopades Tranchaises",
+      "city": "La Tranche-sur-Mer",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "country": "France",
+      "lat": 46.3431,
+      "lng": -1.4376,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-galopades-tranchaises-2027/running-course-a-pied/1289363737972-24",
+      "source": "https://www.klikego.com/inscription/les-galopades-tranchaises-2027/running-course-a-pied/1289363737972-24",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "galopades-tranchaises-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "galopades-tranchaises-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "galopades-tranchaises-2027-15k-nocturne",
+          "name": "15 km nocturne",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "galopades-tranchaises-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "les-pieds-sales-de-l-ile-de-re-2027",
       "name": "Les Pieds Salés de l'île de Ré",
       "city": "Ars-en-Ré",
@@ -10205,6 +11305,65 @@
       ]
     },
     {
+      "id": "trail-de-la-pierre-qui-tourne-2027",
+      "name": "Trail de la Pierre qui Tourne",
+      "city": "Montrevault-sur-Èvre (Le Fief-Sauvin)",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.2592,
+      "lng": -1.0472,
+      "coordsApprox": true,
+      "startDate": "2027-03-28",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://timepulsesports.com/calendrier/1019-trail-de-la-pierre-qui-tourne",
+      "source": "https://timepulsesports.com/calendrier/1019-trail-de-la-pierre-qui-tourne",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-la-pierre-qui-tourne-2027-92k",
+          "name": "92 km",
+          "distanceKm": 92,
+          "elevationGain": 2200,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-pierre-qui-tourne-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1200,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-pierre-qui-tourne-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 700,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-pierre-qui-tourne-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 250,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-pierre-qui-tourne-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 80,
+          "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-sanglier-2027",
       "name": "Trail du Sanglier",
       "city": "Saint-Igny-de-Vers",
@@ -10302,6 +11461,76 @@
           "distanceKm": 11,
           "elevationGain": null,
           "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trails-de-l-atlantisport-2027",
+      "name": "Trails de l'Atlantisport",
+      "city": "Saint-Herblain",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.2111,
+      "lng": -1.6484,
+      "coordsApprox": true,
+      "startDate": "2027-03-28",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-foulees-atlantisport-trails-2027/running-course-a-pied/1441921694517-22",
+      "source": "https://www.klikego.com/inscription/les-foulees-atlantisport-trails-2027/running-course-a-pied/1441921694517-22",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trails-de-l-atlantisport-2027-11-5k",
+          "name": "11,5 km",
+          "distanceKm": 11.5,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trails-de-l-atlantisport-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-urbain-7-d-honneur-2027",
+      "name": "Trail Urbain 7 d'honneur",
+      "city": "Château-Gontier-sur-Mayenne",
+      "region": "Pays de la Loire",
+      "department": "Mayenne",
+      "country": "France",
+      "lat": 47.8261,
+      "lng": -0.7071,
+      "coordsApprox": true,
+      "startDate": "2027-03-29",
+      "endDate": "2027-03-29",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-urbain-7-dhonneur-2027/running-course-a-pied/1757828106805-2",
+      "source": "https://www.klikego.com/inscription/trail-urbain-7-dhonneur-2027/running-course-a-pied/1757828106805-2",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-urbain-7-d-honneur-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-03-29",
+          "gpx": null
+        },
+        {
+          "id": "trail-urbain-7-d-honneur-2027-5-5k",
+          "name": "5,5 km",
+          "distanceKm": 5.5,
+          "elevationGain": null,
+          "date": "2027-03-29",
           "gpx": null
         }
       ]
@@ -10666,6 +11895,88 @@
       ]
     },
     {
+      "id": "trail-du-dahu-2027",
+      "name": "Trail du Dahu",
+      "city": "Saint-Mars-la-Brière",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 48.0298,
+      "lng": 0.3753,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-dahu-2027/running-course-a-pied/1760342415806-2",
+      "source": "https://www.klikego.com/inscription/trail-du-dahu-2027/running-course-a-pied/1760342415806-2",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-dahu-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 204,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-dahu-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 40,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-pays-des-chateaux-2027",
+      "name": "Trail du Pays des Châteaux",
+      "city": "Cheverny",
+      "region": "Centre-Val de Loire",
+      "department": "Loir-et-Cher",
+      "country": "France",
+      "lat": 47.4996,
+      "lng": 1.4602,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://marathontrailpaysdeschateaux.com/",
+      "source": "https://marathontrailpaysdeschateaux.com/",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-pays-des-chateaux-2027-63k",
+          "name": "63 km",
+          "distanceKm": 63,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-des-chateaux-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-des-chateaux-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-des-chateaux-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-hermes-esterel-2027",
       "name": "Trail Hermès Fréjus-Estérel",
       "city": "Fréjus",
@@ -10719,6 +12030,33 @@
           "name": "Trail 10 km",
           "distanceKm": 10,
           "elevationGain": 220,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-in-chartres-en-lumieres-2027",
+      "name": "Trail in Chartres en Lumières",
+      "city": "Chartres",
+      "region": "Centre-Val de Loire",
+      "department": "Eure-et-Loir",
+      "country": "France",
+      "lat": 48.4439,
+      "lng": 1.4891,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8716-trail-in-chartres-en-lumieres-by-c-cmtri",
+      "source": "https://protiming.fr/events/8716-trail-in-chartres-en-lumieres-by-c-cmtri",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-in-chartres-en-lumieres-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-04-03",
           "gpx": null
         }
@@ -10815,6 +12153,57 @@
           "id": "grenoble-vizille-2027-20k",
           "name": "Trail Court 20 km (solo ou relais)",
           "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "kal-onna-trail-2027",
+      "name": "Kal'Onna Trail",
+      "city": "Chalonnes-sur-Loire",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.3518,
+      "lng": -0.7623,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3580/kal-onna-trail-chalonnes-sur-loire",
+      "source": "https://www.timepulse.fr/evenements/voir/3580/kal-onna-trail-chalonnes-sur-loire",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "kal-onna-trail-2027-48k",
+          "name": "48 km",
+          "distanceKm": 48,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "kal-onna-trail-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "kal-onna-trail-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "kal-onna-trail-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
           "elevationGain": null,
           "date": "2027-04-04",
           "gpx": null
@@ -11193,6 +12582,49 @@
       ]
     },
     {
+      "id": "trail-de-chamerolles-et-rabajou-2027",
+      "name": "Trail de Chamerolles et Rabajou",
+      "city": "Chilleurs-aux-Bois",
+      "region": "Centre-Val de Loire",
+      "department": "Loiret",
+      "country": "France",
+      "lat": 48.071,
+      "lng": 2.1336,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8522-trail-de-chamerolles-et-rabajou",
+      "source": "https://protiming.fr/events/8522-trail-de-chamerolles-et-rabajou",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-chamerolles-et-rabajou-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-chamerolles-et-rabajou-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-chamerolles-et-rabajou-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-l-abbaye-2027",
       "name": "Trail de l'Abbaye",
       "city": "Montfort-sur-Meu",
@@ -11523,6 +12955,49 @@
           "distanceKm": 6.5,
           "elevationGain": 850,
           "date": "2027-04-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "course-nature-des-coevrons-2027",
+      "name": "Course Nature des Coëvrons",
+      "city": "Mézangers",
+      "region": "Pays de la Loire",
+      "department": "Mayenne",
+      "country": "France",
+      "lat": 48.1898,
+      "lng": -0.4331,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/course-nature-des-coevrons-cnc-2027/running-course-a-pied/1720932298665-3",
+      "source": "https://www.klikego.com/inscription/course-nature-des-coevrons-cnc-2027/running-course-a-pied/1720932298665-3",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "course-nature-des-coevrons-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": 1255,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-des-coevrons-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 420,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-des-coevrons-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 15,
+          "date": "2027-04-10",
           "gpx": null
         }
       ]
@@ -11895,6 +13370,73 @@
       ]
     },
     {
+      "id": "trail-du-vignoble-nantais-2027",
+      "name": "Trail du Vignoble Nantais",
+      "city": "Vertou",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.1677,
+      "lng": -1.4734,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3567/trail-du-vignoble-nantais-vertou",
+      "source": "https://www.timepulse.fr/evenements/voir/3567/trail-du-vignoble-nantais-vertou",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-vignoble-nantais-2027-77k",
+          "name": "77 km",
+          "distanceKm": 77,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vignoble-nantais-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vignoble-nantais-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vignoble-nantais-2027-21k",
+          "name": "21 km nocturne",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vignoble-nantais-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vignoble-nantais-2027-9-6k",
+          "name": "9,6 km",
+          "distanceKm": 9.6,
+          "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-balcons-d-azur-2027",
       "name": "XTERRA Trail des Balcons d'Azur",
       "city": "Mandelieu-la-Napoule",
@@ -11941,6 +13483,49 @@
           "distanceKm": 14,
           "elevationGain": null,
           "date": "2027-04-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "chati-trail-2027",
+      "name": "Chati'Trail",
+      "city": "Châtillon-sur-Loire",
+      "region": "Centre-Val de Loire",
+      "department": "Loiret",
+      "country": "France",
+      "lat": 47.5905,
+      "lng": 2.7529,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8566-chati-trail",
+      "source": "https://protiming.fr/events/8566-chati-trail",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "chati-trail-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 290,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "chati-trail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 170,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "chati-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 120,
+          "date": "2027-04-11",
           "gpx": null
         }
       ]
@@ -12017,6 +13602,41 @@
           "id": "course-de-la-trevaresse-2027-7k",
           "name": "7,5 km",
           "distanceKm": 7.5,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "course-nature-aventuroueil-2027",
+      "name": "Course Nature Aventuroueil",
+      "city": "Arquenay",
+      "region": "Pays de la Loire",
+      "department": "Mayenne",
+      "country": "France",
+      "lat": 47.9867,
+      "lng": -0.5694,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/course-nature-aventuroueil-2027/running-course-a-pied/1783149989640-1",
+      "source": "https://www.klikego.com/inscription/course-nature-aventuroueil-2027/running-course-a-pied/1783149989640-1",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "course-nature-aventuroueil-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-aventuroueil-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-04-11",
           "gpx": null
@@ -12344,6 +13964,84 @@
       ]
     },
     {
+      "id": "trail-de-la-grand-pierre-2027",
+      "name": "Trail de la Grand Pierre",
+      "city": "Marolles",
+      "region": "Centre-Val de Loire",
+      "department": "Loir-et-Cher",
+      "country": "France",
+      "lat": 47.6455,
+      "lng": 1.3052,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8632-trail-de-la-grand-pierre",
+      "source": "https://protiming.fr/events/8632-trail-de-la-grand-pierre",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-la-grand-pierre-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-grand-pierre-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-vallees-vertes-2027",
+      "name": "Trail des Vallées Vertes",
+      "city": "Saint-Outrille",
+      "region": "Centre-Val de Loire",
+      "department": "Cher",
+      "country": "France",
+      "lat": 47.144,
+      "lng": 1.8417,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8590-trail-des-vallees-vertes",
+      "source": "https://protiming.fr/events/8590-trail-des-vallees-vertes",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-des-vallees-vertes-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-vertes-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallees-vertes-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-drome-en-baronnies-2027",
       "name": "Trail Drôme en Baronnies",
       "city": "Buis-les-Baronnies",
@@ -12473,6 +14171,41 @@
       ]
     },
     {
+      "id": "urban-trail-des-faluns-2027",
+      "name": "Urban Trail des Faluns",
+      "city": "Doué-en-Anjou",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.1935,
+      "lng": -0.2753,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/urban-trail-des-faluns-2027/running-course-a-pied/1792459289903-1",
+      "source": "https://www.klikego.com/inscription/urban-trail-des-faluns-2027/running-course-a-pied/1792459289903-1",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "urban-trail-des-faluns-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-des-faluns-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "val-durance-trail-2027",
       "name": "Val Durance Trail",
       "city": "Peyruis",
@@ -12570,6 +14303,49 @@
           "distanceKm": 16,
           "elevationGain": 390,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "coudr-trail-2027",
+      "name": "Coudr'Trail",
+      "city": "Coudrecieux",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 47.993,
+      "lng": 0.6308,
+      "coordsApprox": true,
+      "startDate": "2027-04-17",
+      "endDate": "2027-04-17",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/coudrtrail-2027/running-course-a-pied/1755128322989-2",
+      "source": "https://www.klikego.com/inscription/coudrtrail-2027/running-course-a-pied/1755128322989-2",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "coudr-trail-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 550,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "coudr-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 300,
+          "date": "2027-04-17",
+          "gpx": null
+        },
+        {
+          "id": "coudr-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 150,
+          "date": "2027-04-17",
           "gpx": null
         }
       ]
@@ -13154,6 +14930,49 @@
           "id": "trail-de-la-fee-melusine-2027-9k",
           "name": "9 km",
           "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-granit-2027",
+      "name": "Trail du Granit",
+      "city": "Bécon-les-Granits",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.502,
+      "lng": -0.8019,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-granit-2027/running-marche-nordique/1445365261746-12",
+      "source": "https://www.klikego.com/inscription/trail-du-granit-2027/running-marche-nordique/1445365261746-12",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-granit-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-granit-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-granit-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
           "elevationGain": null,
           "date": "2027-04-18",
           "gpx": null
@@ -13962,6 +15781,49 @@
       ]
     },
     {
+      "id": "foulees-du-lions-2027",
+      "name": "Les Foulées du Lions",
+      "city": "Sion-les-Mines",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.7343,
+      "lng": -1.5893,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-foulees-du-lions-2027/running-course-a-pied/1768944136640-2",
+      "source": "https://www.klikego.com/inscription/les-foulees-du-lions-2027/running-course-a-pied/1768944136640-2",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "foulees-du-lions-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "foulees-du-lions-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "foulees-du-lions-2027-21-57k",
+          "name": "21 km",
+          "distanceKm": 21.57,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-l-avenir-2027",
       "name": "Trail de l'Avenir",
       "city": "Moulon",
@@ -13991,6 +15853,49 @@
           "name": "La Chauffe Gambettes",
           "distanceKm": 11,
           "elevationGain": 250,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-carriere-2027",
+      "name": "Trail de la Carrière",
+      "city": "Petit-Mars",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.3956,
+      "lng": -1.4566,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3617/trail-de-la-carriere-petit-mars",
+      "source": "https://www.timepulse.fr/evenements/voir/3617/trail-de-la-carriere-petit-mars",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-la-carriere-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-carriere-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-carriere-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-04-25",
           "gpx": null
         }
@@ -14154,6 +16059,41 @@
           "id": "trail-des-dingos-2027-10k",
           "name": "Trail 10 km",
           "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-fondeurs-2027",
+      "name": "Trail des Fondeurs",
+      "city": "Port-Brillet",
+      "region": "Pays de la Loire",
+      "department": "Mayenne",
+      "country": "France",
+      "lat": 48.1132,
+      "lng": -0.9728,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-fondeurs-2027/running-course-a-pied/1766013258073-2",
+      "source": "https://www.klikego.com/inscription/trail-des-fondeurs-2027/running-course-a-pied/1766013258073-2",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-des-fondeurs-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-fondeurs-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
           "elevationGain": null,
           "date": "2027-04-25",
           "gpx": null
@@ -14695,6 +16635,57 @@
           "name": "40 km",
           "distanceKm": 40,
           "elevationGain": 1550,
+          "date": "2027-05-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-et-fines-herbes-2027",
+      "name": "Trail et Fines Herbes",
+      "city": "Sèvremoine (Montfaucon-Montigné)",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.1241,
+      "lng": -0.9941,
+      "coordsApprox": true,
+      "startDate": "2027-05-02",
+      "endDate": "2027-05-02",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3681/trail-et-fines-herbes-montfaucon-montigne",
+      "source": "https://www.timepulse.fr/evenements/voir/3681/trail-et-fines-herbes-montfaucon-montigne",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-et-fines-herbes-2027-38k",
+          "name": "38 km",
+          "distanceKm": 38,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "trail-et-fines-herbes-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "trail-et-fines-herbes-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "trail-et-fines-herbes-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-05-02",
           "gpx": null
         }
@@ -15727,6 +17718,33 @@
       ]
     },
     {
+      "id": "course-des-2-plages-2027",
+      "name": "Course des 2 Plages",
+      "city": "Saint-Gilles-Croix-de-Vie",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "country": "France",
+      "lat": 46.6979,
+      "lng": -1.9445,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/course-des-2-plages-2027/running-course-a-pied/1620462461483-5",
+      "source": "https://www.klikego.com/inscription/course-des-2-plages-2027/running-course-a-pied/1620462461483-5",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "course-des-2-plages-2027-12-5k",
+          "name": "Course nature 12,5 km",
+          "distanceKm": 12.5,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grand-trail-lacs-chateaux-2027",
       "name": "Grand Trail des Lacs & Châteaux (Summer)",
       "city": "Waimes (Ovifat)",
@@ -16082,6 +18100,41 @@
       ]
     },
     {
+      "id": "trail-du-belvedere-2027",
+      "name": "Trail du Belvédère",
+      "city": "Chemiré-le-Gaudin",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 47.9279,
+      "lng": -0.0143,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-belvedere-2027/running-course-a-pied/1760991579886-2",
+      "source": "https://www.klikego.com/inscription/trail-du-belvedere-2027/running-course-a-pied/1760991579886-2",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-belvedere-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-belvedere-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-marathon-var-provence-verte-2027",
       "name": "Trail du Marathon Var Provence Verte",
       "city": "Rocbaron",
@@ -16155,6 +18208,41 @@
           "distanceKm": 10.4,
           "elevationGain": 450,
           "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "course-nature-le-croisic-2027",
+      "name": "Course Nature Le Croisic",
+      "city": "Le Croisic",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.2936,
+      "lng": -2.5132,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3636/course-nature-le-croisic-le-croisic",
+      "source": "https://www.timepulse.fr/evenements/voir/3636/course-nature-le-croisic-le-croisic",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "course-nature-le-croisic-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-le-croisic-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-16",
           "gpx": null
         }
       ]
@@ -16240,6 +18328,41 @@
           "name": "La Luberonnette 10 km",
           "distanceKm": 10,
           "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "calitrail-2027",
+      "name": "Le Calitrail",
+      "city": "Chaudefonds-sur-Layon",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.3253,
+      "lng": -0.7071,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/le-calitrail-a-chaudefonds-sur-layon-2027/running-course-a-pied/1739522549725-3",
+      "source": "https://www.klikego.com/inscription/le-calitrail-a-chaudefonds-sur-layon-2027/running-course-a-pied/1739522549725-3",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "calitrail-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 500,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "calitrail-2027-12-5k",
+          "name": "12,5 km",
+          "distanceKm": 12.5,
+          "elevationGain": 220,
           "date": "2027-05-16",
           "gpx": null
         }
@@ -16448,6 +18571,49 @@
           "name": "L'Initiation 8,5 km",
           "distanceKm": 8.5,
           "elevationGain": 340,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-moulins-de-la-vallee-de-la-cisse-2027",
+      "name": "Trail des Moulins de la Vallée de la Cisse",
+      "city": "Valencisse (Molineuf)",
+      "region": "Centre-Val de Loire",
+      "department": "Loir-et-Cher",
+      "country": "France",
+      "lat": 47.5775,
+      "lng": 1.2148,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8842-trail-des-moulins-de-la-vallee-de-la-cisse",
+      "source": "https://protiming.fr/events/8842-trail-des-moulins-de-la-vallee-de-la-cisse",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-des-moulins-de-la-vallee-de-la-cisse-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-moulins-de-la-vallee-de-la-cisse-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-moulins-de-la-vallee-de-la-cisse-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-05-16",
           "gpx": null
         }
@@ -16918,6 +19084,49 @@
       ]
     },
     {
+      "id": "trail-des-terres-du-haut-berry-2027",
+      "name": "Trail des Terres du Haut Berry",
+      "city": "Menetou-Salon",
+      "region": "Centre-Val de Loire",
+      "department": "Cher",
+      "country": "France",
+      "lat": 47.2321,
+      "lng": 2.4887,
+      "coordsApprox": true,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8652-trail-des-terres-du-haut-berry",
+      "source": "https://protiming.fr/events/8652-trail-des-terres-du-haut-berry",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-des-terres-du-haut-berry-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": 400,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-terres-du-haut-berry-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 250,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-terres-du-haut-berry-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 170,
+          "date": "2027-05-22",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-lac-2027",
       "name": "Trail du Lac",
       "city": "Taupont",
@@ -17034,6 +19243,57 @@
           "name": "9 km",
           "distanceKm": 9,
           "elevationGain": 200,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "festi-trail-2027",
+      "name": "Festi Trail",
+      "city": "Saint-Malô-du-Bois",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "country": "France",
+      "lat": 46.9297,
+      "lng": -0.9024,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/festi-trail-2027/running-course-a-pied/1731011767451-3",
+      "source": "https://www.klikego.com/inscription/festi-trail-2027/running-course-a-pied/1731011767451-3",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "festi-trail-2027-65k",
+          "name": "65 km",
+          "distanceKm": 65,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "festi-trail-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "festi-trail-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "festi-trail-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
           "date": "2027-05-23",
           "gpx": null
         }
@@ -17703,6 +19963,84 @@
       "department": "Haute-Savoie"
     },
     {
+      "id": "trail-des-3-moutons-2027",
+      "name": "Trail des 3 Moutons",
+      "city": "Saint-Jean-de-la-Motte",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 47.7431,
+      "lng": 0.0561,
+      "coordsApprox": true,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-3-moutons-2027/running-course-a-pied/1665605999976-5",
+      "source": "https://www.klikego.com/inscription/trail-des-3-moutons-2027/running-course-a-pied/1665605999976-5",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-des-3-moutons-2027-17-2k",
+          "name": "17,2 km",
+          "distanceKm": 17.2,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-3-moutons-2027-9-25k",
+          "name": "9,25 km",
+          "distanceKm": 9.25,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-chateaux-2027",
+      "name": "Trail des Châteaux",
+      "city": "Saint-Cyr-en-Val",
+      "region": "Centre-Val de Loire",
+      "department": "Loiret",
+      "country": "France",
+      "lat": 47.8323,
+      "lng": 1.9688,
+      "coordsApprox": true,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8649-trail-des-chateaux-by-harmonie-mutuelle",
+      "source": "https://protiming.fr/events/8649-trail-des-chateaux-by-harmonie-mutuelle",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-des-chateaux-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-chateaux-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-chateaux-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trails-du-hautacam-2027",
       "name": "Trails du Hautacam",
       "city": "Beaucens",
@@ -17904,6 +20242,92 @@
           "id": "la-vizilloise-2027-8k",
           "name": "Course 8,5 km",
           "distanceKm": 8.5,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "naoned-urban-trail-2027",
+      "name": "Naoned Urban Trail",
+      "city": "Nantes",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.2184,
+      "lng": -1.5545,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/naoned-urban-trail-2027/running-course-a-pied/1735693411914-3",
+      "source": "https://www.klikego.com/inscription/naoned-urban-trail-2027/running-course-a-pied/1735693411914-3",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "naoned-urban-trail-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "naoned-urban-trail-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "naoned-urban-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-vallee-du-havre-2027",
+      "name": "Trail de la Vallée du Havre",
+      "city": "Couffé",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.3918,
+      "lng": -1.2916,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "annoncé",
+      "website": "https://www.timepulse.fr/evenements/voir/3473/2eme-edition-du-trail-de-la-vallee-du-havre-couffe",
+      "source": "https://www.timepulse.fr/evenements/voir/3473/2eme-edition-du-trail-de-la-vallee-du-havre-couffe",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-la-vallee-du-havre-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-du-havre-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-du-havre-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-05-30",
           "gpx": null
@@ -18189,6 +20613,57 @@
       ]
     },
     {
+      "id": "marsitrail-2027",
+      "name": "Le MarsiTrail",
+      "city": "Saint-Mars-la-Réorthe",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "country": "France",
+      "lat": 46.8629,
+      "lng": -0.9253,
+      "coordsApprox": true,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-05",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/le-marsitrail-2027/running-course-a-pied-marche-nordique/1764187860820-2",
+      "source": "https://www.klikego.com/inscription/le-marsitrail-2027/running-course-a-pied-marche-nordique/1764187860820-2",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "marsitrail-2027-44k",
+          "name": "44 km nocturne",
+          "distanceKm": 44,
+          "elevationGain": null,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "marsitrail-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "marsitrail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "marsitrail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-06-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "megeve-nature-trail-2027",
       "name": "Megève Nature Trail",
       "city": "Megève",
@@ -18431,6 +20906,41 @@
       ]
     },
     {
+      "id": "run-vignes-2027",
+      "name": "Run & Vignes",
+      "city": "Vallet",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.1615,
+      "lng": -1.2664,
+      "coordsApprox": true,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://www.timepulse.fr/evenements/voir/3658/run-amp-vignes-by-vhs-vallet",
+      "source": "https://www.timepulse.fr/evenements/voir/3658/run-amp-vignes-by-vhs-vallet",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "run-vignes-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "run-vignes-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-06-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-gi-j-y-monte-2027",
       "name": "Trail de Gi J'y Monte",
       "city": "Cormaranche-en-Bugey (Plateau d'Hauteville)",
@@ -18519,6 +21029,49 @@
           "name": "11 km",
           "distanceKm": 11,
           "elevationGain": null,
+          "date": "2027-06-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-forges-claude-fortin-2027",
+      "name": "Trail des Forges Claude Fortin",
+      "city": "La Bazoge",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 48.1003,
+      "lng": 0.1543,
+      "coordsApprox": true,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-forges-claude-fortin-2027/running-course-a-pied/1520927589277-9",
+      "source": "https://www.klikego.com/inscription/trail-des-forges-claude-fortin-2027/running-course-a-pied/1520927589277-9",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-des-forges-claude-fortin-2027-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": 525,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-forges-claude-fortin-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 200,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-forges-claude-fortin-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 145,
           "date": "2027-06-06",
           "gpx": null
         }
@@ -18877,6 +21430,53 @@
       ]
     },
     {
+      "id": "trail-de-sancerre-2027",
+      "name": "Trail de Sancerre",
+      "city": "Sancerre",
+      "region": "Centre-Val de Loire",
+      "department": "Cher",
+      "country": "France",
+      "lat": 47.3296,
+      "lng": 2.8396,
+      "coordsApprox": true,
+      "startDate": "2027-06-11",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8676-trail-de-sancerre",
+      "source": "https://protiming.fr/events/8676-trail-de-sancerre",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-sancerre-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-de-sancerre-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-de-sancerre-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-de-sancerre-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-comblorane-2027",
       "name": "La Comblorane",
       "city": "Combloux",
@@ -19090,6 +21690,57 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-feu-2027",
+      "name": "Trail du Feu",
+      "city": "Brain-sur-Allonnes",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "country": "France",
+      "lat": 47.3018,
+      "lng": 0.0636,
+      "coordsApprox": true,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-du-feu-2027/running-course-a-pied/1795656545478-1",
+      "source": "https://www.klikego.com/inscription/trail-du-feu-2027/running-course-a-pied/1795656545478-1",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-du-feu-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": 550,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-feu-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 370,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-feu-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-feu-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 110,
           "date": "2027-06-13",
           "gpx": null
         }
@@ -19477,6 +22128,49 @@
       ]
     },
     {
+      "id": "main-erve-trail-2027",
+      "name": "Main'Erve Trail",
+      "city": "Saulges",
+      "region": "Pays de la Loire",
+      "department": "Mayenne",
+      "country": "France",
+      "lat": 47.9823,
+      "lng": -0.4069,
+      "coordsApprox": true,
+      "startDate": "2027-06-20",
+      "endDate": "2027-06-20",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/mainerve-trail-2027/running-course-a-pied-marche-nordique/1417751881093-19",
+      "source": "https://www.klikego.com/inscription/mainerve-trail-2027/running-course-a-pied-marche-nordique/1417751881093-19",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "main-erve-trail-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 700,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "main-erve-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 400,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "main-erve-trail-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 200,
+          "date": "2027-06-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "s-ty-trail-2027",
       "name": "S'Ty Trail",
       "city": "Saint-Yvi",
@@ -19835,6 +22529,49 @@
           "name": "Le Versoud",
           "distanceKm": 8,
           "elevationGain": 250,
+          "date": "2027-06-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-oratoire-2027",
+      "name": "Trail de l'Oratoire",
+      "city": "Vendôme",
+      "region": "Centre-Val de Loire",
+      "department": "Loir-et-Cher",
+      "country": "France",
+      "lat": 47.7935,
+      "lng": 1.0669,
+      "coordsApprox": true,
+      "startDate": "2027-06-27",
+      "endDate": "2027-06-27",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8778-trail-de-l-oratoire",
+      "source": "https://protiming.fr/events/8778-trail-de-l-oratoire",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-l-oratoire-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-06-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-oratoire-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-06-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-oratoire-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
           "date": "2027-06-27",
           "gpx": null
         }
@@ -20555,6 +23292,49 @@
       ]
     },
     {
+      "id": "entre-plages-et-chemins-creux-de-pornichet-2027",
+      "name": "Entre plages et chemins creux de Pornichet",
+      "city": "Pornichet",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "country": "France",
+      "lat": 47.2634,
+      "lng": -2.3404,
+      "coordsApprox": true,
+      "startDate": "2027-07-04",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/entre-plages-et-chemins-creux-de-pornichet-2027/running-course-a-pied-marche-nordique/1361506947442-21",
+      "source": "https://www.klikego.com/inscription/entre-plages-et-chemins-creux-de-pornichet-2027/running-course-a-pied-marche-nordique/1361506947442-21",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "entre-plages-et-chemins-creux-de-pornichet-2027-31k",
+          "name": "31 km",
+          "distanceKm": 31,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "entre-plages-et-chemins-creux-de-pornichet-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "entre-plages-et-chemins-creux-de-pornichet-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "tour-des-6-vallees-de-l-oisans-2027",
       "name": "Le Tour des 6 Vallées de l'Oisans",
       "city": "Les Deux Alpes",
@@ -20585,6 +23365,49 @@
           "distanceKm": 100,
           "elevationGain": 5300,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-entre-caves-et-chateaux-2027",
+      "name": "Trail entre Caves et Châteaux",
+      "city": "Montoire-sur-le-Loir",
+      "region": "Centre-Val de Loire",
+      "department": "Loir-et-Cher",
+      "country": "France",
+      "lat": 47.7526,
+      "lng": 0.8624,
+      "coordsApprox": true,
+      "startDate": "2027-07-04",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8777-trail-entre-caves-et-chateaux",
+      "source": "https://protiming.fr/events/8777-trail-entre-caves-et-chateaux",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-entre-caves-et-chateaux-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-entre-caves-et-chateaux-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-entre-caves-et-chateaux-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-07-04",
           "gpx": null
         }
       ]
@@ -22525,6 +25348,33 @@
       ]
     },
     {
+      "id": "trail-de-l-antenne-de-mayet-2027",
+      "name": "Trail de l'Antenne de Mayet",
+      "city": "Mayet",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "country": "France",
+      "lat": 47.759,
+      "lng": 0.275,
+      "coordsApprox": true,
+      "startDate": "2027-09-19",
+      "endDate": "2027-09-19",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-de-lantenne-de-mayet-2027/running-course-a-pied/1793141339631-1",
+      "source": "https://www.klikego.com/inscription/trail-de-lantenne-de-mayet-2027/running-course-a-pied/1793141339631-1",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trail-de-l-antenne-de-mayet-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-09-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-alpes-maritimes-2027",
       "name": "Trail des Alpes-Maritimes",
       "city": "Sospel",
@@ -23859,6 +26709,88 @@
           "distanceKm": 12,
           "elevationGain": 250,
           "date": "2027-10-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trails-du-cross-du-11-novembre-2027",
+      "name": "Trails du Cross du 11 Novembre",
+      "city": "Chartres",
+      "region": "Centre-Val de Loire",
+      "department": "Eure-et-Loir",
+      "country": "France",
+      "lat": 48.4439,
+      "lng": 1.4891,
+      "coordsApprox": true,
+      "startDate": "2027-11-11",
+      "endDate": "2027-11-11",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8697-cross-national-du-11-novembre-trails-marche",
+      "source": "https://protiming.fr/events/8697-cross-national-du-11-novembre-trails-marche",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "trails-du-cross-du-11-novembre-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-11-11",
+          "gpx": null
+        },
+        {
+          "id": "trails-du-cross-du-11-novembre-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-11-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "even-trail-2027",
+      "name": "Even Trail",
+      "city": "Monts",
+      "region": "Centre-Val de Loire",
+      "department": "Indre-et-Loire",
+      "country": "France",
+      "lat": 47.2747,
+      "lng": 0.6427,
+      "coordsApprox": true,
+      "startDate": "2027-11-13",
+      "endDate": "2027-11-14",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8795-even-trail",
+      "source": "https://protiming.fr/events/8795-even-trail",
+      "lastVerified": "2026-12-25",
+      "races": [
+        {
+          "id": "even-trail-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "even-trail-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "even-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "even-trail-2027-6-5k",
+          "name": "6,5 km",
+          "distanceKm": 6.5,
+          "elevationGain": null,
           "gpx": null
         }
       ]

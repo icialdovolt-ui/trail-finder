@@ -2,6 +2,31 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-25 — France – Pays de la Loire et Centre-Val de Loire (zone 10)
+
+- Passage du vendredi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
+- Découverte : recherche Klikego par département, calendriers TimePulse (ancien et nouveau site), ProTiming et Courir36, agenda u-Trail des deux régions (10 pages, délai de 3 s respecté) et 2 recherches web. Vérification sur les fiches d'inscription Klikego (34), TimePulse (26), ProTiming (18), Courir36 (5) et les sites de 10 organisateurs. Environ 150 pages consultées, au plafond de 150. **Aucune page athle.fr consultée** (robots.txt) ; espace-competition.com écarté (robots.txt nous exclut).
+- **Ajouts : 72 événements**, 197 parcours (Loire-Atlantique 15, Maine-et-Loire 13, Sarthe 9, Indre-et-Loire 6, Loir-et-Cher 6, Mayenne 5, Vendée 5, Loiret 5, Cher 4, Eure-et-Loir 3, Indre 1). Dont Trail du Vignoble Nantais, Trail de la Pierre qui Tourne, Trail du Pays des Châteaux (Cheverny), Trail Sud Touraine, Saumurban Trail, Festi Trail, RaidNight 41, Trail de Sancerre. **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 0.** Des tracés existent pour le Trail du Feu, la Course Nature des Coëvrons, les Foulées du Lions, la Fun'Dettoise, Fresn'Urban Trail et quelques autres, mais sous `/documents` de Klikego, interdit par robots.txt.
+- Sites inaccessibles : Trail'R Run (Treillières, 17/01) et angers-trails.fr (Tout Angers Bouge, 06/06) répondent 403. trailsudtouraine.fr renvoie aussi un code 403, mais avec sa page complète, qui a servi de source.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 officielle mais distances absentes de la page lue : Oudon Trail (04/04), Buxia Trail (27/02), Trail Pouzaugeais (21/03), Atlantic'Trail (26-28/02), Trail des Mines (Chaillac, 23/05), L'Epipapu Trail (Gournay, 27/06), Urban Trail Le Blanc (04/07).
+  - Listés sur timepulsesports.com, fiche non lue faute de budget : Trail Tous avec Alex (Pornichet, 16/01), Trail du Moulin de l'Épinay, Trail le Champ du Loup, Sentiers des Vignes, Course Nature Maumusson, Les Foulées du 1er Mai (Teillé).
+  - Dates issues de calendriers tiers, à vérifier chez l'organisateur : Trail des Pays de Monts (06-07/03), La Martinoyenne (06-07/03), Course Nature Bouguenais (09/05), SN Trail (12/06), Trail de l'île d'Yeu (19/06), Trail des Ragondins (20/06), Trail des Moulins de la Pommeraye (21-22/08), Trail Cens'Ationnel (12/09), Trail de Mauves en Vert (03/10), Les Bézous d'Châtaignes (09/10), Courses des 3 Clochers (28/03), Infini'Flamme (27/03), Trail du Dolmen (04/04), Rocanto'Trail et Trail de la Lanterne (11/04), La Course Forest (17/04), Grands 20 de Bourgueil et Tourne en Bouc (15/05), Soleil d'Éthiopie (22-23/05), Trail des 2 Tilleuls (28/05), Buda Trail (30/05), Trail du Noble Joué (20/06 ; site encore sur 2026), Hermitrail (12/09), Trail des Bulles (02-03/10), Ridel'Trail (10/10), Golden Trail (23-24/10), Trail des Vendanges de Quincy (11/09), Trail de Château-Renard (01/05), AME Minuit Trail (27/03).
+  - Nature du parcours à préciser : La Nocturne de la Chandeleur (Saint-Mars-la-Jaille, 06/02, routes et chemins), Foulées Saint-Mauroises (28/02), Foulées de la Voie Verte (Argenton, 07/03), Foulées de la Forêt (Le Poinçonnet, 29-30/05), La Dion'Xtrem (06/02).
+  - Exclus : épreuves non chronométrées (GO'Trail, Course Nature Globulo, Les Foulées du Seil), route (Foulées des Portes du Maine), courses à obstacles (May'Day), backyards et formats en durée, relais, duos, défis cumulés, canicross, marches, moins de 5 km.
+- **À vérifier à la main :**
+  - Trail de Sancerre : 60 km sur la page d'inscription (valeur retenue), 90 km selon les calendriers tiers.
+  - RaidNight 41 : distance évolutive de 24,5 à 41 km (41 saisi). Les Pétal'Ard : de 5 à 42 km au choix (42 saisi).
+  - Trail des Fondeurs : 8 km dans le texte (retenu), 6 km dans la liste. Main'Erve Trail : 12 km dans le texte (retenu), 10 km dans la liste.
+  - Trail Sud Touraine : la 8e édition part de Chambon selon u-Trail, de Barrou selon un autre calendrier ; Chambon retenu.
+  - Trail du Free GO : 30 km (retenu) sur TimePulse, 25 km selon les calendriers tiers. Kal'Onna Trail : 12, 22, 33 et 48 km sur TimePulse (retenu), autres distances ailleurs.
+  - Trail des Potiers : D+ de 44 m sur le 9 km, peut-être une coquille. Trail de la Vallée du Havre : distances encore provisoires (« annoncé »).
+  - Trail de la Bouzanne : 14/03 selon la page d'inscription (retenu), 29/03 selon u-Trail.
+  - Trail'January : chronométrage non précisé. Trail urbain de Doué-en-Anjou : le 10 km est 100 % urbain.
+  - Trail du Pays des Châteaux : jour de chaque course non renseigné ; départs à Chambord ou Chaumont, coordonnées de Cheverny. Trail de Sancerre et Even Trail : jour de chaque course non renseigné.
+  - Coordonnées des mairies (approximatives) pour toutes les courses ; dans les communes nouvelles (Sèvremoine, Montrevault-sur-Èvre…), le départ peut être à plusieurs kilomètres.
+
 ## 2026-12-24 — France – Bretagne (zone 9)
 
 - Passage du jeudi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
