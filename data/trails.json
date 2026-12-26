@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "id": "trail-de-mozac-2026",
@@ -342,6 +342,41 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": 250,
+          "date": "2027-01-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "13-de-blaincourt-2027",
+      "name": "Le 13 de Blaincourt",
+      "city": "Blaincourt-lès-Précy",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.223,
+      "lng": 2.3564,
+      "coordsApprox": true,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "status": "confirmé",
+      "website": "https://le-13-de-blaincourt.adeorun.com/",
+      "source": "https://le-13-de-blaincourt.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "13-de-blaincourt-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 400,
+          "date": "2027-01-09",
+          "gpx": null
+        },
+        {
+          "id": "13-de-blaincourt-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": 220,
           "date": "2027-01-09",
           "gpx": null
         }
@@ -693,6 +728,49 @@
           "name": "Course nature 14 km",
           "distanceKm": 14,
           "elevationGain": 400,
+          "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-vikings-brehal-2027",
+      "name": "Trail des Vikings",
+      "city": "Bréhal",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.8989,
+      "lng": -1.5129,
+      "coordsApprox": true,
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "status": "confirmé",
+      "website": "https://run-vikings.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/trail-des-vikings-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-vikings-brehal-2027-13-7k",
+          "name": "13,7 km",
+          "distanceKm": 13.7,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vikings-brehal-2027-9-2k",
+          "name": "9,2 km",
+          "distanceKm": 9.2,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vikings-brehal-2027-5-1k",
+          "name": "5,1 km",
+          "distanceKm": 5.1,
+          "elevationGain": null,
           "date": "2027-01-10",
           "gpx": null
         }
@@ -1185,6 +1263,33 @@
           "name": "5 km",
           "distanceKm": 5,
           "elevationGain": 150,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "the-new-trail-coutances-2027",
+      "name": "The New Trail",
+      "city": "Coutances",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 49.0475,
+      "lng": -1.4457,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://www.thenewtrail.fr/",
+      "source": "https://normandiecourseapied.com/course/the-new-trail-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "the-new-trail-coutances-2027-12k",
+          "name": "Trail urbain 12 km",
+          "distanceKm": 12,
+          "elevationGain": 300,
           "date": "2027-01-16",
           "gpx": null
         }
@@ -2352,6 +2457,41 @@
       ]
     },
     {
+      "id": "trail-chateau-de-pierrefonds-2027",
+      "name": "Trail du Château de Pierrefonds",
+      "city": "Pierrefonds",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.3473,
+      "lng": 2.978,
+      "coordsApprox": true,
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "status": "confirmé",
+      "website": "https://trail-pierrefonds.adeorun.com/",
+      "source": "https://trail-pierrefonds.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-chateau-de-pierrefonds-2027-27k",
+          "name": "TCP long 27 km",
+          "distanceKm": 27,
+          "elevationGain": 600,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-chateau-de-pierrefonds-2027-13k",
+          "name": "TCP court 13 km",
+          "distanceKm": 13,
+          "elevationGain": 290,
+          "date": "2027-01-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-clocher-tors-2027",
       "name": "Trail du Clocher Tors",
       "city": "Québriac",
@@ -2681,6 +2821,33 @@
           "name": "9 km",
           "distanceKm": 9,
           "elevationGain": null,
+          "date": "2027-01-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-lucioles-aizy-jouy-2027",
+      "name": "Trail des Lucioles",
+      "city": "Aizy-Jouy",
+      "region": "Hauts-de-France",
+      "department": "Aisne",
+      "country": "France",
+      "lat": 49.436,
+      "lng": 3.5151,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "status": "confirmé",
+      "website": "https://trail-des-lucioles.adeorun.com/",
+      "source": "https://trail-des-lucioles.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-lucioles-aizy-jouy-2027-10k",
+          "name": "Nocturne 10 km",
+          "distanceKm": 10,
+          "elevationGain": 250,
           "date": "2027-01-30",
           "gpx": null
         }
@@ -3404,6 +3571,41 @@
       ]
     },
     {
+      "id": "clermontrail-2027",
+      "name": "La Nuit du Clermontrail",
+      "city": "Clermont",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.3796,
+      "lng": 2.4149,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "status": "confirmé",
+      "website": "https://clermontrail.adeorun.com/",
+      "source": "https://clermontrail.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "clermontrail-2027-20k",
+          "name": "La Maxi Clermontrail 20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "clermontrail-2027-10k",
+          "name": "La Mini Clermontrail 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trace-des-maquisards-2027",
       "name": "La Trace des Maquisards",
       "city": "Oyonnax",
@@ -3499,6 +3701,33 @@
           "id": "ronde-solidaire-du-val-d-amboise-2027-10-7k",
           "name": "10,7 km",
           "distanceKm": 10.7,
+          "elevationGain": null,
+          "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-frontale-fresne-camilly-2027",
+      "name": "Trail 9 km à la frontale",
+      "city": "Le Fresne-Camilly",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.2579,
+      "lng": -0.4883,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-9km-a-la-frontale-2027/running-course-a-pied/1424422895650-21",
+      "source": "https://www.klikego.com/inscription/trail-9km-a-la-frontale-2027/running-course-a-pied/1424422895650-21",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-frontale-fresne-camilly-2027-9k",
+          "name": "9 km nocturne",
+          "distanceKm": 9,
           "elevationGain": null,
           "date": "2027-02-06",
           "gpx": null
@@ -4256,6 +4485,57 @@
       ]
     },
     {
+      "id": "trail-des-loups-moyon-2027",
+      "name": "Trail des Loups",
+      "city": "Moyon",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.9962,
+      "lng": -1.1354,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.lesloupsdemoyon.fr",
+      "source": "https://normandiecourseapied.com/course/trail-des-loups-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-loups-moyon-2027-59k",
+          "name": "59 km",
+          "distanceKm": 59,
+          "elevationGain": 1100,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-loups-moyon-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": 600,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-loups-moyon-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 260,
+          "date": "2027-02-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-loups-moyon-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 170,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-mouflons-2027",
       "name": "Trail des Mouflons",
       "city": "Cherveix-Cubas",
@@ -4584,6 +4864,41 @@
       ]
     },
     {
+      "id": "trail-au-clair-de-lune-moyaux-2027",
+      "name": "Trail Au Clair de Lune",
+      "city": "Moyaux",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.1953,
+      "lng": 0.3562,
+      "coordsApprox": true,
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "status": "confirmé",
+      "website": "https://tclm.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/trail-au-clair-de-lune-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-au-clair-de-lune-moyaux-2027-19k",
+          "name": "19 km nocturne",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-02-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-au-clair-de-lune-moyaux-2027-11k",
+          "name": "11 km nocturne",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-02-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-chanterac-2027",
       "name": "Trail de Chantérac",
       "city": "Chantérac",
@@ -4889,6 +5204,41 @@
           "name": "Trailou 12,5 km",
           "distanceKm": 12.5,
           "elevationGain": 550,
+          "date": "2027-02-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "m-trail-mezidon-2027",
+      "name": "M’Trail",
+      "city": "Mézidon-Canon",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.0793,
+      "lng": -0.0709,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/mtrail-3-2027/running-course-a-pied/1727916906762-3",
+      "source": "https://www.klikego.com/inscription/mtrail-3-2027/running-course-a-pied/1727916906762-3",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "m-trail-mezidon-2027-21k",
+          "name": "Trail 21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "m-trail-mezidon-2027-10k",
+          "name": "Course nature 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-02-14",
           "gpx": null
         }
@@ -5464,6 +5814,41 @@
       ]
     },
     {
+      "id": "trail-corbie-val-de-somme-2027",
+      "name": "Trail Corbie Val de Somme",
+      "city": "Corbie",
+      "region": "Hauts-de-France",
+      "department": "Somme",
+      "country": "France",
+      "lat": 49.9077,
+      "lng": 2.512,
+      "coordsApprox": true,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-corbie-val-de-somme-2027/running-course-a-pied/1632289277348-8",
+      "source": "https://www.klikego.com/inscription/trail-corbie-val-de-somme-2027/running-course-a-pied/1632289277348-8",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-corbie-val-de-somme-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 250,
+          "date": "2027-02-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-corbie-val-de-somme-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 150,
+          "date": "2027-02-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-ruthenes-2027",
       "name": "Trail des Ruthènes",
       "city": "Salles-la-Source (Souyri)",
@@ -5757,6 +6142,92 @@
       ]
     },
     {
+      "id": "trail-des-vallons-de-cerences-2027",
+      "name": "Trail des Vallons de Cérences",
+      "city": "Cérences",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.9164,
+      "lng": -1.436,
+      "coordsApprox": true,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "status": "confirmé",
+      "website": "https://cerences.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/trail-des-vallons-de-cerences-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-vallons-de-cerences-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 400,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallons-de-cerences-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 230,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-vallons-de-cerences-2027-7-5k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": 110,
+          "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-blanc-pignon-2027",
+      "name": "Trail du Blanc Pignon",
+      "city": "La Calotterie",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.4757,
+      "lng": 1.7288,
+      "coordsApprox": true,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "status": "confirmé",
+      "website": "https://trail-du-blanc-pignon2027.adeorun.com/",
+      "source": "https://trail-du-blanc-pignon2027.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-du-blanc-pignon-2027-30k",
+          "name": "Le Grand Pignon 30 km",
+          "distanceKm": 30,
+          "elevationGain": 600,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-blanc-pignon-2027-15k",
+          "name": "Le Blanc Pignon 15 km",
+          "distanceKm": 15,
+          "elevationGain": 280,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-blanc-pignon-2027-10k",
+          "name": "Le Petit Pignon 10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-in-simorre-2027",
       "name": "Trail in Simorre",
       "city": "Simorre",
@@ -5980,6 +6451,41 @@
       ]
     },
     {
+      "id": "courses-nature-isigny-2027",
+      "name": "Courses Nature d’Isigny",
+      "city": "Isigny-sur-Mer",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.3202,
+      "lng": -1.1029,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://isigny.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/courses-nature-disigny-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "courses-nature-isigny-2027-17k",
+          "name": "Le « dix-huîtres » kilomètres du Caïeu",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "courses-nature-isigny-2027-10-5k",
+          "name": "Les sentiers du caramel 10,5 km",
+          "distanceKm": 10.5,
+          "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "le-trail-des-buis-2027",
       "name": "Le Trail des Buis",
       "city": "Buxerolles",
@@ -6017,6 +6523,33 @@
           "name": "5 km",
           "distanceKm": 5,
           "elevationGain": null,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "objectif-roule-cherbourg-2027",
+      "name": "Objectif Roule",
+      "city": "Cherbourg-Octeville",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 49.6415,
+      "lng": -1.6274,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://objroule.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/objectif-roule-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "objectif-roule-cherbourg-2027-10k",
+          "name": "Trail 10 km",
+          "distanceKm": 10,
+          "elevationGain": 474,
           "date": "2027-02-28",
           "gpx": null
         }
@@ -6950,6 +7483,49 @@
       ]
     },
     {
+      "id": "trail-des-gladiateurs-2027",
+      "name": "Trail des Gladiateurs",
+      "city": "Clairoix",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.441,
+      "lng": 2.8461,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://trail-des-gladiateurs.adeorun.com/",
+      "source": "https://trail-des-gladiateurs.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-gladiateurs-2027-20k",
+          "name": "Trail des Gladiateurs 20 km",
+          "distanceKm": 20,
+          "elevationGain": 850,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-gladiateurs-2027-10k",
+          "name": "Trail de Spartacus 10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-gladiateurs-2027-10k-nocturne",
+          "name": "10 km en soirée",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-grands-couteliers-2027",
       "name": "Trail des Grands Couteliers",
       "city": "Nontron",
@@ -7183,6 +7759,84 @@
           "name": "La Faye 12 km",
           "distanceKm": 12,
           "elevationGain": 396,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "fabrizh-run-2027",
+      "name": "La Fabrizh Run",
+      "city": "Hamars",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.0036,
+      "lng": -0.5466,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://lafabrizhrun.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/la-fabrizh-run-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "fabrizh-run-2027-21k",
+          "name": "L’Hermine 21 km",
+          "distanceKm": 21,
+          "elevationGain": 673,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "fabrizh-run-2027-12k",
+          "name": "La Korrigane 12 km",
+          "distanceKm": 12,
+          "elevationGain": 400,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-saint-sylvannaise-2027",
+      "name": "La Saint Sylvannaise",
+      "city": "Saint-Sylvain",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.0569,
+      "lng": -0.2187,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://saint-sylvannaise.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/la-saint-sylvannaise-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "la-saint-sylvannaise-2027-24k",
+          "name": "Course nature 24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "la-saint-sylvannaise-2027-9k",
+          "name": "Course nature 9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "la-saint-sylvannaise-2027-5k",
+          "name": "Course nature 5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
           "date": "2027-03-07",
           "gpx": null
         }
@@ -7969,6 +8623,49 @@
       ]
     },
     {
+      "id": "foulees-nocturnes-st-patrick-2027",
+      "name": "Foulées Nocturnes de la Saint-Patrick",
+      "city": "Clairmarais",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.7695,
+      "lng": 2.3038,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "status": "confirmé",
+      "website": "https://www.nature-sport-audo.com/",
+      "source": "https://lesfouleesnocturnes.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "foulees-nocturnes-st-patrick-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "foulees-nocturnes-st-patrick-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "foulees-nocturnes-st-patrick-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "fun-dettoise-courses-nature-2027",
       "name": "Fun'Dettoise – courses nature",
       "city": "Fondettes",
@@ -8565,6 +9262,41 @@
       ]
     },
     {
+      "id": "la-jaux-viale-2027",
+      "name": "La Jaux-viale",
+      "city": "Jaux",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.3881,
+      "lng": 2.7763,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://jaux-viale.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "la-jaux-viale-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "la-jaux-viale-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-ronde-des-vignes-2027",
       "name": "La Ronde des Vignes",
       "city": "Saint-Sornin",
@@ -9065,6 +9797,49 @@
       ]
     },
     {
+      "id": "trail-les-foulees-incendiaires-2027",
+      "name": "Trail Les Foulées Incendiaires",
+      "city": "Hucqueliers",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.5686,
+      "lng": 1.9074,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://trail-les-foulees-incendiaires.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-les-foulees-incendiaires-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-les-foulees-incendiaires-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-les-foulees-incendiaires-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-los-bourrous-2027",
       "name": "Trail Los Bourrous",
       "city": "Agnos",
@@ -9128,6 +9903,33 @@
           "id": "trail-vilin-2027-10k",
           "name": "10 km",
           "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trails-terre-des-2-caps-2027",
+      "name": "Trails de La Terre des 2 Caps – L’Odyssée des Caps",
+      "city": "Marquise",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.8145,
+      "lng": 1.7035,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "annoncé",
+      "website": "https://semi-marathon-et-trails-de-la-terre-des-2-caps.adeorun.com/",
+      "source": "https://semi-marathon-et-trails-de-la-terre-des-2-caps.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trails-terre-des-2-caps-2027-31k",
+          "name": "L’Odyssée des Caps",
+          "distanceKm": 31,
           "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
@@ -9623,6 +10425,49 @@
           "name": "9 km",
           "distanceKm": 9,
           "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-culottes-courtes-2027",
+      "name": "Trail des Culottes Courtes",
+      "city": "Montcavrel",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.5147,
+      "lng": 1.8096,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://trail-des-culottes-courtes.adeorun.com/",
+      "source": "https://trail-des-culottes-courtes.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-culottes-courtes-2027-28-5k",
+          "name": "28,5 km",
+          "distanceKm": 28.5,
+          "elevationGain": 600,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-culottes-courtes-2027-18-5k",
+          "name": "18,5 km",
+          "distanceKm": 18.5,
+          "elevationGain": 350,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-culottes-courtes-2027-8-5k",
+          "name": "8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": 150,
           "date": "2027-03-20",
           "gpx": null
         }
@@ -10617,6 +11462,41 @@
       ]
     },
     {
+      "id": "trail-des-aigles-gouvieux-2027",
+      "name": "Trail des Aigles",
+      "city": "Gouvieux",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.1878,
+      "lng": 2.416,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://trail-des-aigles.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-aigles-gouvieux-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-aigles-gouvieux-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-forgerons-2027",
       "name": "Trail des Forgerons",
       "city": "Saint-Juéry",
@@ -10689,6 +11569,57 @@
           "name": "8,5 km",
           "distanceKm": 8.5,
           "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-evasion-pays-de-lumbres-2027",
+      "name": "Trail Évasion en Pays de Lumbres",
+      "city": "Seninghem",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.7024,
+      "lng": 2.0368,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://trail-evasion-de-seninghem.adeorun.com/",
+      "source": "https://trail-evasion-de-seninghem.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-evasion-pays-de-lumbres-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": 600,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-evasion-pays-de-lumbres-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 400,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-evasion-pays-de-lumbres-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 250,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-evasion-pays-de-lumbres-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 160,
           "date": "2027-03-21",
           "gpx": null
         }
@@ -11052,6 +11983,49 @@
       ]
     },
     {
+      "id": "trail-du-moulin-de-la-see-2027",
+      "name": "TMS – Trail du Moulin de la Sée",
+      "city": "Juvigny-le-Tertre",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.6775,
+      "lng": -1.0436,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/tms-trail-du-moulin-de-la-see-2027/running-course-a-pied-marche-nordique/1792490235445-1",
+      "source": "https://www.klikego.com/inscription/tms-trail-du-moulin-de-la-see-2027/running-course-a-pied-marche-nordique/1792490235445-1",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-du-moulin-de-la-see-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 800,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-moulin-de-la-see-2027-11k",
+          "name": "Trail découverte 11 km",
+          "distanceKm": 11,
+          "elevationGain": 250,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-moulin-de-la-see-2027-8k",
+          "name": "Trail urbain rural 8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-foret-de-camors-2027",
       "name": "Trail de la forêt de Camors",
       "city": "Camors",
@@ -11243,6 +12217,41 @@
       ]
     },
     {
+      "id": "trail-val-et-greves-2027",
+      "name": "Trail Val & Grèves",
+      "city": "Le Val-Saint-Père",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.6642,
+      "lng": -1.3757,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/le-trail-du-val-et-greves-2027/course-a-pied-running/1794523690259-1",
+      "source": "https://www.klikego.com/inscription/le-trail-du-val-et-greves-2027/course-a-pied-running/1794523690259-1",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-val-et-greves-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-val-et-greves-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-03-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "marathon-trail-perigord-blanc-2027",
       "name": "Marathon Trail Périgord Blanc",
       "city": "Lisle",
@@ -11305,6 +12314,49 @@
       ]
     },
     {
+      "id": "trail-estuaire-de-la-dives-2027",
+      "name": "Trail de l’Estuaire de la Dives",
+      "city": "Dives-sur-Mer",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.2866,
+      "lng": -0.0998,
+      "coordsApprox": true,
+      "startDate": "2027-03-28",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://www.trail-edac.com/",
+      "source": "https://www.klikego.com/inscription/trail-de-lestuaire-de-la-dives-2027/running-course-a-pied/1513463752760-22",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-estuaire-de-la-dives-2027-35k",
+          "name": "Trail de la Corniche 35 km",
+          "distanceKm": 35,
+          "elevationGain": 640,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-estuaire-de-la-dives-2027-18k",
+          "name": "Trail Gourmand 18 km",
+          "distanceKm": 18,
+          "elevationGain": 264,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-estuaire-de-la-dives-2027-10k",
+          "name": "Trail des 100 marches 10 km",
+          "distanceKm": 10,
+          "elevationGain": 252,
+          "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-pierre-qui-tourne-2027",
       "name": "Trail de la Pierre qui Tourne",
       "city": "Montrevault-sur-Èvre (Le Fief-Sauvin)",
@@ -11358,6 +12410,49 @@
           "name": "5 km",
           "distanceKm": 5,
           "elevationGain": 80,
+          "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-pays-de-samer-2027",
+      "name": "Trail du Pays de Samer",
+      "city": "Samer",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.6398,
+      "lng": 1.7454,
+      "coordsApprox": true,
+      "startDate": "2027-03-28",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://trail-du-pays-de-samer.adeorun.com/",
+      "source": "https://trail-du-pays-de-samer.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-du-pays-de-samer-2027-22k",
+          "name": "La Légende 22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-de-samer-2027-17k",
+          "name": "Le Pays de Bois 17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-de-samer-2027-10k",
+          "name": "La Sylviacus 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
           "date": "2027-03-28",
           "gpx": null
         }
@@ -11734,6 +12829,49 @@
       ]
     },
     {
+      "id": "soli-trail-picard-2027",
+      "name": "Soli’Trail Picard",
+      "city": "Pontpoint",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.2999,
+      "lng": 2.6421,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://solitrailpicard.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "soli-trail-picard-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "soli-trail-picard-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "soli-trail-picard-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ti-trail-de-guer-2027",
       "name": "Ti Trail de Guer",
       "city": "Guer",
@@ -11860,6 +12998,49 @@
       ]
     },
     {
+      "id": "trail-des-4-clochers-2027",
+      "name": "Trail des 4 Clochers",
+      "city": "Auberville-la-Campagne",
+      "region": "Normandie",
+      "department": "Seine-Maritime",
+      "country": "France",
+      "lat": 49.5376,
+      "lng": 0.5962,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://trail-des-4-clochers.fr/",
+      "source": "https://normandiecourseapied.com/course/trail-des-4-clochers-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-4-clochers-2027-26k",
+          "name": "Trail des 4 Clochers 26 km",
+          "distanceKm": 26,
+          "elevationGain": 550,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-4-clochers-2027-15k",
+          "name": "Nocturne Aubervillaise 15 km",
+          "distanceKm": 15,
+          "elevationGain": 240,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-4-clochers-2027-10k",
+          "name": "Foulées des 4 Clochers 10 km",
+          "distanceKm": 10,
+          "elevationGain": 160,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-ayes-2027",
       "name": "Trail des Ayes",
       "city": "Toulaud",
@@ -11888,6 +13069,92 @@
           "id": "trail-des-ayes-2027-10k",
           "name": "10 km",
           "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-collines-normandes-2027",
+      "name": "Trail des Collines Normandes",
+      "city": "Condé-sur-Noireau",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 48.849,
+      "lng": -0.561,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://tcn.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/trail-des-collines-normandes-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-collines-normandes-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": 1900,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-collines-normandes-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 1200,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-collines-normandes-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 900,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-collines-normandes-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 270,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-epeutnaerts-2027",
+      "name": "Trail des Epeutnaerts",
+      "city": "Moringhem",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.7641,
+      "lng": 2.1287,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://trail-des-epeutnaerts.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-epeutnaerts-2027-20-8k",
+          "name": "20,8 km",
+          "distanceKm": 20.8,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-epeutnaerts-2027-11-4k",
+          "name": "11,4 km",
+          "distanceKm": 11.4,
           "elevationGain": null,
           "date": "2027-04-03",
           "gpx": null
@@ -12125,6 +13392,76 @@
       ]
     },
     {
+      "id": "de-la-terre-au-marais-2027",
+      "name": "De la Terre au Marais",
+      "city": "Sainteny",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 49.2442,
+      "lng": -1.327,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/de-la-terre-au-marais-2027/running-course-a-pied/1704262624654-4",
+      "source": "https://www.klikego.com/inscription/de-la-terre-au-marais-2027/running-course-a-pied/1704262624654-4",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "de-la-terre-au-marais-2027-17k",
+          "name": "La Sainte Nigaud 17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "de-la-terre-au-marais-2027-11k",
+          "name": "La Saint Michel 11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "de-la-terre-au-marais-2027-6k",
+          "name": "Au culot 6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulees-fontenay-le-marmion-2027",
+      "name": "Foulées de Fontenay-le-Marmion",
+      "city": "Fontenay-le-Marmion",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.093,
+      "lng": -0.3527,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://ffm.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/foulees-fontenay-le-marmion-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "foulees-fontenay-le-marmion-2027-10-2k",
+          "name": "Course nature 10,2 km",
+          "distanceKm": 10.2,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grenoble-vizille-2027",
       "name": "Grenoble Vizille",
       "city": "Eybens",
@@ -12310,6 +13647,41 @@
           "name": "9 km",
           "distanceKm": 9,
           "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-ruee-des-lutins-2027",
+      "name": "La Ruée des Lutins",
+      "city": "Le Tourneur",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 48.9716,
+      "lng": -0.8333,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://ruee-des-lutins.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/la-ruee-des-lutins-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "la-ruee-des-lutins-2027-12k",
+          "name": "La grande ruée 12 km",
+          "distanceKm": 12,
+          "elevationGain": 175,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "la-ruee-des-lutins-2027-6k",
+          "name": "La petite ruée 6 km",
+          "distanceKm": 6,
+          "elevationGain": 68,
           "date": "2027-04-04",
           "gpx": null
         }
@@ -12732,6 +14104,49 @@
           "name": "Trail à Une Tête",
           "distanceKm": 11.1,
           "elevationGain": 560,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-vallee-de-la-course-2027",
+      "name": "Trail de la Vallée de la Course",
+      "city": "Bezinghem",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.5944,
+      "lng": 1.8255,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://traildelavalleedelacourse.com/",
+      "source": "https://trail-de-bezinghem.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-vallee-de-la-course-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-vallee-de-la-course-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-vallee-de-la-course-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
           "date": "2027-04-04",
           "gpx": null
         }
@@ -13835,6 +15250,41 @@
       ]
     },
     {
+      "id": "foulees-nature-saint-ovin-2027",
+      "name": "Les Foulées Nature de Saint-Ovin",
+      "city": "Saint-Ovin",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.682,
+      "lng": -1.261,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-foulees-nature-de-saint-ovin-2027/running-course-a-pied-marche-nordique/1734667218690-3",
+      "source": "https://www.klikego.com/inscription/les-foulees-nature-de-saint-ovin-2027/running-course-a-pied-marche-nordique/1734667218690-3",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "foulees-nature-saint-ovin-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "foulees-nature-saint-ovin-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "rennes-urban-trail-2027",
       "name": "Rennes Urban Trail",
       "city": "Rennes",
@@ -13871,6 +15321,49 @@
           "id": "rennes-urban-trail-2027-7k",
           "name": "7 km",
           "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-ail-fume-2027",
+      "name": "Trail de l’Ail Fumé",
+      "city": "Arleux",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "country": "France",
+      "lat": 50.2798,
+      "lng": 3.1029,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://trail-de-lail-fume.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-de-l-ail-fume-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-ail-fume-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-ail-fume-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
           "elevationGain": null,
           "date": "2027-04-11",
           "gpx": null
@@ -13999,6 +15492,112 @@
       ]
     },
     {
+      "id": "trail-de-la-ligne-rouge-2027",
+      "name": "Trail de la Ligne Rouge",
+      "city": "Thiescourt",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.566,
+      "lng": 2.8853,
+      "coordsApprox": false,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.la-1418.com/ultratrail-de-la-ligne-rouge/",
+      "source": "https://trail-ligne-rouge.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-de-la-ligne-rouge-2027-101k",
+          "name": "Ultratrail 101 km",
+          "distanceKm": 101,
+          "elevationGain": 1360,
+          "date": "2027-04-11",
+          "gpx": "data/gpx/trail-de-la-ligne-rouge-2027-101k.gpx",
+          "gpxSource": "https://trail-ligne-rouge.adeorun.com/parcours/clqf3e3jq0074z2p917a7f6ns.gpx"
+        },
+        {
+          "id": "trail-de-la-ligne-rouge-2027-43k",
+          "name": "43 km",
+          "distanceKm": 43,
+          "elevationGain": 920,
+          "date": "2027-04-11",
+          "gpx": "data/gpx/trail-de-la-ligne-rouge-2027-43k.gpx",
+          "gpxSource": "https://trail-ligne-rouge.adeorun.com/parcours/clqf3bz5s0073z2p9a8nq9mfa.gpx"
+        },
+        {
+          "id": "trail-de-la-ligne-rouge-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 440,
+          "date": "2027-04-11",
+          "gpx": "data/gpx/trail-de-la-ligne-rouge-2027-21k.gpx",
+          "gpxSource": "https://trail-ligne-rouge.adeorun.com/parcours/clqf39ft70072z2p9go4y8zoa.gpx"
+        },
+        {
+          "id": "trail-de-la-ligne-rouge-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 190,
+          "date": "2027-04-11",
+          "gpx": "data/gpx/trail-de-la-ligne-rouge-2027-10k.gpx",
+          "gpxSource": "https://trail-ligne-rouge.adeorun.com/parcours/clqf36k1k01h1p9z2ek1jxc7f.gpx"
+        }
+      ]
+    },
+    {
+      "id": "trail-des-anguilleres-2027",
+      "name": "Trail des Anguillères",
+      "city": "Frise",
+      "region": "Hauts-de-France",
+      "department": "Somme",
+      "country": "France",
+      "lat": 49.9421,
+      "lng": 2.8183,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-anguilleres-2027/running-course-a-pied/1639717766538-7",
+      "source": "https://www.klikego.com/inscription/trail-des-anguilleres-2027/running-course-a-pied/1639717766538-7",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-anguilleres-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-anguilleres-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-anguilleres-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-anguilleres-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-vallees-vertes-2027",
       "name": "Trail des Vallées Vertes",
       "city": "Saint-Outrille",
@@ -14036,6 +15635,41 @@
           "name": "8 km",
           "distanceKm": 8,
           "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-zikos-2027",
+      "name": "Trail des Zikos",
+      "city": "Airaines",
+      "region": "Hauts-de-France",
+      "department": "Somme",
+      "country": "France",
+      "lat": 49.9658,
+      "lng": 1.943,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/le-trail-des-zikos-2027/running-course-a-pied/1782196315082-1",
+      "source": "https://www.klikego.com/inscription/le-trail-des-zikos-2027/running-course-a-pied/1782196315082-1",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-zikos-2027-20k",
+          "name": "L’Allegro 20 km",
+          "distanceKm": 20,
+          "elevationGain": 280,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-zikos-2027-12k",
+          "name": "L’Adagio 12 km",
+          "distanceKm": 12,
+          "elevationGain": 120,
           "date": "2027-04-11",
           "gpx": null
         }
@@ -14243,6 +15877,33 @@
           "name": "Pierre Plantée",
           "distanceKm": 10,
           "elevationGain": 400,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "venez-decrocher-la-dune-2027",
+      "name": "Venez Décrocher la Dune",
+      "city": "Annoville",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.9638,
+      "lng": -1.5308,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/venez-decrocher-la-dune-2027/course-a-pied-running/1796695660924-1",
+      "source": "https://www.klikego.com/inscription/venez-decrocher-la-dune-2027/course-a-pied-running/1796695660924-1",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "venez-decrocher-la-dune-2027-12k",
+          "name": "Trail gourmand 12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
           "date": "2027-04-11",
           "gpx": null
         }
@@ -15547,6 +17208,33 @@
       ]
     },
     {
+      "id": "trail-montagne-de-gury-2027",
+      "name": "Trail de la Montagne de Gury",
+      "city": "Gury",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.5698,
+      "lng": 2.7989,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://rando-montagne-de-gury-12km.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-montagne-de-gury-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-saint-roch-caveirac-2027",
       "name": "Trail de la St Roch de Caveirac",
       "city": "Caveirac",
@@ -16128,6 +17816,41 @@
       ]
     },
     {
+      "id": "trail-des-muches-2027",
+      "name": "Trail des Muches",
+      "city": "Talmas",
+      "region": "Hauts-de-France",
+      "department": "Somme",
+      "country": "France",
+      "lat": 50.0305,
+      "lng": 2.3265,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-muches-2027/course-a-pied-running/1764404513248-2",
+      "source": "https://www.klikego.com/inscription/trail-des-muches-2027/course-a-pied-running/1764404513248-2",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-muches-2027-19k",
+          "name": "Les Muches 19 km",
+          "distanceKm": 19,
+          "elevationGain": 330,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-muches-2027-7k",
+          "name": "La Carrière 7 km",
+          "distanceKm": 7,
+          "elevationGain": 50,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-natura-sioule-2027",
       "name": "Trail Natura Sioule",
       "city": "Ébreuil",
@@ -16316,6 +18039,41 @@
       ]
     },
     {
+      "id": "urban-trail-villedieu-2027",
+      "name": "Urban Trail de Villedieu-les-Poêles",
+      "city": "Villedieu-les-Poêles-Rouffigny",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.8381,
+      "lng": -1.2219,
+      "coordsApprox": true,
+      "startDate": "2027-04-30",
+      "endDate": "2027-04-30",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/urban-trail-de-villedieu-les-poeles-2027/running-course-a-pied/1729370475941-3",
+      "source": "https://www.klikego.com/inscription/urban-trail-de-villedieu-les-poeles-2027/running-course-a-pied/1729370475941-3",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "urban-trail-villedieu-2027-16k",
+          "name": "La Théopolitaine 16 km",
+          "distanceKm": 16,
+          "elevationGain": 330,
+          "date": "2027-04-30",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-villedieu-2027-9k",
+          "name": "La Cuivrée 9 km",
+          "distanceKm": 9,
+          "elevationGain": 210,
+          "date": "2027-04-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "les-foulees-du-vignoble-martillacais-2027",
       "name": "Les Foulées du Vignoble Martillacais",
       "city": "Martillac",
@@ -16405,6 +18163,76 @@
           "distanceKm": 25,
           "elevationGain": 1950,
           "date": "2027-05-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-cite-des-pecheurs-2027",
+      "name": "Trail de la Cité des Pêcheurs",
+      "city": "Étaples",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.5142,
+      "lng": 1.6381,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "confirmé",
+      "website": "https://trail-de-la-cite-des-pecheurs.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-de-la-cite-des-pecheurs-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-cite-des-pecheurs-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-cite-des-pecheurs-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-bruyeres-millieres-2027",
+      "name": "Trail des Bruyères",
+      "city": "Millières",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 49.1868,
+      "lng": -1.4607,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-bruyeres-par-les-pompiers-de-periers-2027/running-course-a-pied/1796766564618-1",
+      "source": "https://www.klikego.com/inscription/trail-des-bruyeres-par-les-pompiers-de-periers-2027/running-course-a-pied/1796766564618-1",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-bruyeres-millieres-2027-7-5k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": null,
+          "date": "2027-05-01",
           "gpx": null
         }
       ]
@@ -16584,6 +18412,49 @@
           "name": "6,7 km",
           "distanceKm": 6.7,
           "elevationGain": 185,
+          "date": "2027-05-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-2-monts-fleurines-2027",
+      "name": "Trail des 2 Monts",
+      "city": "Fleurines",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.2591,
+      "lng": 2.5839,
+      "coordsApprox": true,
+      "startDate": "2027-05-02",
+      "endDate": "2027-05-02",
+      "status": "confirmé",
+      "website": "https://trail-des-2-monts.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-2-monts-fleurines-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-2-monts-fleurines-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-2-monts-fleurines-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
           "date": "2027-05-02",
           "gpx": null
         }
@@ -16819,6 +18690,68 @@
           "id": "endurance-trail-des-corsaires-2027-170k",
           "name": "170 km",
           "distanceKm": 170,
+          "elevationGain": null,
+          "date": "2027-05-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-baie-et-bocage-2027",
+      "name": "Trail Baie et Bocage",
+      "city": "Bacilly",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.7007,
+      "lng": -1.4418,
+      "coordsApprox": true,
+      "startDate": "2027-05-06",
+      "endDate": "2027-05-06",
+      "status": "confirmé",
+      "website": "https://trailbaiebocage.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/trail-baie-et-bocage-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-baie-et-bocage-2027-16-5k",
+          "name": "16,5 km",
+          "distanceKm": 16.5,
+          "elevationGain": 87,
+          "date": "2027-05-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-baie-et-bocage-2027-8-3k",
+          "name": "8,3 km",
+          "distanceKm": 8.3,
+          "elevationGain": 46,
+          "date": "2027-05-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-ascension-vailly-2027",
+      "name": "Trail de l’Ascension",
+      "city": "Vailly-sur-Aisne",
+      "region": "Hauts-de-France",
+      "department": "Aisne",
+      "country": "France",
+      "lat": 49.411,
+      "lng": 3.5165,
+      "coordsApprox": true,
+      "startDate": "2027-05-06",
+      "endDate": "2027-05-06",
+      "status": "confirmé",
+      "website": "https://trail-de-lascension.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-de-l-ascension-vailly-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
           "elevationGain": null,
           "date": "2027-05-06",
           "gpx": null
@@ -17239,6 +19172,49 @@
       ]
     },
     {
+      "id": "course-des-pieds-sales-2027",
+      "name": "Course des Pieds Salés",
+      "city": "Bréhal",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.8989,
+      "lng": -1.5129,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://pieds-sales.123go.fr/fr",
+      "source": "https://normandiecourseapied.com/course/course-des-pieds-sales-2027",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "course-des-pieds-sales-2027-18k",
+          "name": "La Grande Salée 18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "course-des-pieds-sales-2027-12k",
+          "name": "La Demi-Salée 12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "course-des-pieds-sales-2027-6k",
+          "name": "La Petite Salée 6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "perigord-grand-trail-2027",
       "name": "Périgord Grand Trail",
       "city": "Lalinde",
@@ -17642,6 +19618,92 @@
       ]
     },
     {
+      "id": "trail-des-gens-bons-2027",
+      "name": "Trail des Gens Bons",
+      "city": "Ryes",
+      "region": "Normandie",
+      "department": "Calvados",
+      "country": "France",
+      "lat": 49.313,
+      "lng": -0.6238,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-gens-bons-2027/running-course-a-pied/1767671862513-2",
+      "source": "https://www.klikego.com/inscription/trail-des-gens-bons-2027/running-course-a-pied/1767671862513-2",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-gens-bons-2027-27k",
+          "name": "La Gens-Bave 27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-gens-bons-2027-15k",
+          "name": "La Gens-Bonneau 15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-gens-bons-2027-10k",
+          "name": "La Gens-Bonnette 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-la-carolus-2027",
+      "name": "Trail La Carolus",
+      "city": "Heilly",
+      "region": "Hauts-de-France",
+      "department": "Somme",
+      "country": "France",
+      "lat": 49.9534,
+      "lng": 2.5367,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-la-carolus-2027/running-course-a-pied/1668824613564-5",
+      "source": "https://www.klikego.com/inscription/trail-la-carolus-2027/running-course-a-pied/1668824613564-5",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-la-carolus-2027-17k",
+          "name": "Carolus Magnus 17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-la-carolus-2027-10k",
+          "name": "Carolus Medius 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-la-carolus-2027-5k",
+          "name": "La Carolus 5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-barousse-2027",
       "name": "Trail de la Barousse",
       "city": "Ferrère",
@@ -17713,6 +19775,89 @@
           "distanceKm": 15,
           "elevationGain": 600,
           "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-pyramides-noires-2027",
+      "name": "Trail des Pyramides Noires",
+      "city": "Oignies",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.4686,
+      "lng": 2.9919,
+      "coordsApprox": true,
+      "startDate": "2027-05-14",
+      "endDate": "2027-05-15",
+      "status": "confirmé",
+      "website": "https://trail-des-pyramides-noires.adeorun.com/",
+      "source": "https://trail-des-pyramides-noires.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-pyramides-noires-2027-125k",
+          "name": "Ultra 125 km",
+          "distanceKm": 125,
+          "elevationGain": 2000,
+          "date": "2027-05-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-pyramides-noires-2027-90k",
+          "name": "90 km",
+          "distanceKm": 90,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-pyramides-noires-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": 650,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-pyramides-noires-2027-46k",
+          "name": "46 km",
+          "distanceKm": 46,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-pyramides-noires-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-pyramides-noires-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-pyramides-noires-2027-23k-nocturne",
+          "name": "23 km nocturne",
+          "distanceKm": 23,
+          "elevationGain": 250,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-pyramides-noires-2027-10k-nocturne",
+          "name": "10 km nocturne",
+          "distanceKm": 10,
+          "elevationGain": 100,
+          "date": "2027-05-15",
           "gpx": null
         }
       ]
@@ -19084,6 +21229,49 @@
       ]
     },
     {
+      "id": "trail-des-cascades-romagny-2027",
+      "name": "Trail des Cascades",
+      "city": "Romagny",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.6317,
+      "lng": -0.979,
+      "coordsApprox": true,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/trail-des-cascades-2027-13eme-edition-22-et-23-mai-2027-a-romagny/running-course-a-pied-marche-nordique/1582149746940-20",
+      "source": "https://www.klikego.com/inscription/trail-des-cascades-2027-13eme-edition-22-et-23-mai-2027-a-romagny/running-course-a-pied-marche-nordique/1582149746940-20",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-cascades-romagny-2027-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": 900,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-cascades-romagny-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 500,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-cascades-romagny-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 250,
+          "date": "2027-05-22",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-terres-du-haut-berry-2027",
       "name": "Trail des Terres du Haut Berry",
       "city": "Menetou-Salon",
@@ -19845,6 +22033,41 @@
       ]
     },
     {
+      "id": "trail-des-tortues-2027",
+      "name": "Trail des Tortues",
+      "city": "Saint-Just-en-Chaussée",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.5056,
+      "lng": 2.4353,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://trail-des-tortues.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-tortues-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-tortues-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-thoiry-reculet-2027",
       "name": "Trail Thoiry Reculet",
       "city": "Thoiry",
@@ -20362,6 +22585,57 @@
       ]
     },
     {
+      "id": "trail-chateau-de-verneuil-2027",
+      "name": "Trail du Château de Verneuil",
+      "city": "Verneuil-en-Halatte",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.2742,
+      "lng": 2.5175,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "confirmé",
+      "website": "https://trail-du-chateau-verneuil.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-chateau-de-verneuil-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-chateau-de-verneuil-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-chateau-de-verneuil-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-chateau-de-verneuil-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-en-guirec-2027",
       "name": "Trail en Guirec",
       "city": "Perros-Guirec",
@@ -20523,6 +22797,52 @@
           "elevationGain": null,
           "date": null,
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "bainc-trail-2027",
+      "name": "Bainc’Trail",
+      "city": "Baincthun",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "country": "France",
+      "lat": 50.7087,
+      "lng": 1.6852,
+      "coordsApprox": false,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-05",
+      "status": "confirmé",
+      "website": "https://bainctrail.adeorun.com/",
+      "source": "https://bainctrail.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "bainc-trail-2027-31k",
+          "name": "31 km",
+          "distanceKm": 31,
+          "elevationGain": 447,
+          "date": "2027-06-05",
+          "gpx": "data/gpx/bainc-trail-2027-31k.gpx",
+          "gpxSource": "https://bainctrail.adeorun.com/parcours/cmiwtwddi01750vp92em4uak1.gpx"
+        },
+        {
+          "id": "bainc-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 300,
+          "date": "2027-06-05",
+          "gpx": "data/gpx/bainc-trail-2027-20k.gpx",
+          "gpxSource": "https://bainctrail.adeorun.com/parcours/cmiwtyt5u017w0vp93ymslisz.gpx"
+        },
+        {
+          "id": "bainc-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 153,
+          "date": "2027-06-05",
+          "gpx": "data/gpx/bainc-trail-2027-10k.gpx",
+          "gpxSource": "https://bainctrail.adeorun.com/parcours/cmiwu0o9b018n0vp9t7ng6fsr.gpx"
         }
       ]
     },
@@ -22123,6 +24443,92 @@
           "distanceKm": 9,
           "elevationGain": 300,
           "date": "2027-06-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-bois-des-cotes-2027",
+      "name": "Trail du Bois des Côtes",
+      "city": "Bailleval",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.3488,
+      "lng": 2.4585,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-20",
+      "status": "confirmé",
+      "website": "https://trail-du-bois-des-cotes.adeorun.com/",
+      "source": "https://trail-du-bois-des-cotes.adeorun.com/",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-du-bois-des-cotes-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": 1500,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bois-des-cotes-2027-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": 1200,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bois-des-cotes-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 500,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bois-des-cotes-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 300,
+          "date": "2027-06-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-merlettes-2027",
+      "name": "Course/Trail des Merlettes",
+      "city": "Querrieu",
+      "region": "Hauts-de-France",
+      "department": "Somme",
+      "country": "France",
+      "lat": 49.9374,
+      "lng": 2.4308,
+      "coordsApprox": true,
+      "startDate": "2027-06-20",
+      "endDate": "2027-06-20",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/coursetrail-des-merlettes-3eme-edition-2027/running-course-a-pied/1741132075237-3",
+      "source": "https://www.klikego.com/inscription/coursetrail-des-merlettes-3eme-edition-2027/running-course-a-pied/1741132075237-3",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-des-merlettes-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-merlettes-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-06-20",
           "gpx": null
         }
       ]
@@ -25410,6 +27816,33 @@
       ]
     },
     {
+      "id": "urban-trail-abbeville-2027",
+      "name": "Urban Trail Abbeville",
+      "city": "Abbeville",
+      "region": "Hauts-de-France",
+      "department": "Somme",
+      "country": "France",
+      "lat": 50.1058,
+      "lng": 1.8341,
+      "coordsApprox": true,
+      "startDate": "2027-09-19",
+      "endDate": "2027-09-19",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/urban-trail-abbeville-2027/running-course-a-pied/1710468757146-6",
+      "source": "https://www.klikego.com/inscription/urban-trail-abbeville-2027/running-course-a-pied/1710468757146-6",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "urban-trail-abbeville-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-09-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grand-raid-de-camargue-2027",
       "name": "Grand Raid de Camargue",
       "city": "Salin-de-Giraud",
@@ -26339,6 +28772,57 @@
       ]
     },
     {
+      "id": "baie-du-mont-saint-michel-utmb-2027",
+      "name": "Baie du Mont-Saint-Michel by UTMB",
+      "city": "Granville",
+      "region": "Normandie",
+      "department": "Manche",
+      "country": "France",
+      "lat": 48.8376,
+      "lng": -1.5971,
+      "coordsApprox": true,
+      "startDate": "2027-10-14",
+      "endDate": "2027-10-17",
+      "status": "confirmé",
+      "website": "https://utmb.world/news/new-event-BDMSM",
+      "source": "https://utmb.world/news/new-event-BDMSM",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "baie-du-mont-saint-michel-utmb-2027-153k",
+          "name": "Ultra-Trail Baie du Mont-Saint-Michel (100M)",
+          "distanceKm": 153,
+          "elevationGain": 2200,
+          "date": "2027-10-15",
+          "gpx": null
+        },
+        {
+          "id": "baie-du-mont-saint-michel-utmb-2027-111k",
+          "name": "Ultra-Trail des Grandes Marées (100K)",
+          "distanceKm": 111,
+          "elevationGain": 1250,
+          "date": "2027-10-15",
+          "gpx": null
+        },
+        {
+          "id": "baie-du-mont-saint-michel-utmb-2027-50k",
+          "name": "Trail des Miquelots (50K)",
+          "distanceKm": 50,
+          "elevationGain": 370,
+          "date": "2027-10-17",
+          "gpx": null
+        },
+        {
+          "id": "baie-du-mont-saint-michel-utmb-2027-25k",
+          "name": "La Trace des Bulots (20K)",
+          "distanceKm": 25,
+          "elevationGain": 250,
+          "date": "2027-10-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "foulees-pelissannaises-2027",
       "name": "Les Foulées Pélissannaises – Trails",
       "city": "Pélissanne",
@@ -26833,6 +29317,33 @@
           "name": "Trail Court 12 km",
           "distanceKm": 12,
           "elevationGain": 450,
+          "date": "2027-11-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-nocturne-montagne-de-gury-2027",
+      "name": "Trail Nocturne de la Montagne de Gury",
+      "city": "Gury",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "country": "France",
+      "lat": 49.5698,
+      "lng": 2.7989,
+      "coordsApprox": true,
+      "startDate": "2027-11-20",
+      "endDate": "2027-11-20",
+      "status": "confirmé",
+      "website": "https://trail-de-la-montagne-de-gury.adeorun.com/",
+      "source": "https://calendrier.adeorun.com/discipline/trail",
+      "lastVerified": "2026-12-26",
+      "races": [
+        {
+          "id": "trail-nocturne-montagne-de-gury-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
           "date": "2027-11-20",
           "gpx": null
         }

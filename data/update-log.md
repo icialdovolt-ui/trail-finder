@@ -2,6 +2,32 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-26 — France – Normandie et Hauts-de-France (zone 11)
+
+- Passage du samedi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
+- Découverte : recherche Klikego par département, calendriers Adeorun, Chronopale, ProLiveSport, ProTiming et Normandie Course à Pied (12 mois de 2027), agenda u-Trail des deux régions (13 pages, délai de 3 s respecté) et 6 recherches web. Vérification sur 32 fiches Klikego, 17 fiches Adeorun, 21 fiches Normandie Course à Pied (inscriptions 123go), 8 fiches ProLiveSport et quelques sites d'organisateurs. Environ 150 pages consultées, au plafond de 150. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 64 événements**, 161 parcours (Manche 16, Oise 14, Pas-de-Calais 12, Calvados 11, Somme 7, Aisne 2, Nord 1, Seine-Maritime 1). Dont Baie du Mont-Saint-Michel by UTMB (1re édition), Trail des Pyramides Noires, Trail de la Ligne Rouge, Trail des Collines Normandes, Trail des Loups, Trail du Château de Pierrefonds. **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 7** (Trail de la Ligne Rouge : 10, 21, 43 et 101 km ; Bainc'Trail : 10, 20 et 31 km), publiés par les organisateurs sur leur page Adeorun. Des tracés existent pour le Trail des Anguillères (édition 2026) et les Foulées du Pays d'Auge, mais sous `/documents/` de Klikego, interdit par robots.txt.
+- Sites inaccessibles : normandie-sport-evenement.fr (adresse supposée, injoignable) ; traildesbraves.fr ne renvoie qu'un titre sans contenu.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Dates et distances 2027 lues sur le calendrier Normandie Course à Pied, mais sans inscription sur ce site ni site officiel trouvé : Trail des Requins (Grand-Couronne, 16-17/01), Trail Fort et Vert (Mesnières-en-Bray, 07/02), Trail Robert le Diable (Moulineaux, 13-14/03), Trail d'Écouves (Radon, 05-06/06).
+  - Date 2027 officielle mais distances absentes de la page lue (ProLiveSport, Chronopale, Adeorun) : Sur les Traces de Vauban (Gravelines, 16/01), Trail D2B (Le Touquet, 17/01), Cassel Montagne d'un jour (14/02), Cottenchy Trail Aventure (07/03), Trail des Sentes aux Enfers (Laon, 14/03), La Course des Géants (Comines, 14/03), Les Boucles de Calais XXL (20/03), Trail des Braves (Vimy, 04/04), Trail des Forteresses (Calais, 11/04), Nord Trail Monts de Flandres (Saint-Jans-Cappel, 25/04).
+  - Trail du Lait Bouilli (Saint-Quentin-sur-le-Homme, 24/04 ; 19, 10 et 5 km) : la fiche Klikego précise que l'organisateur n'a pas encore choisi cette plateforme.
+  - Environ 130 autres courses normandes figurent sur normandiecourseapied.com (calendrier 2027 mois par mois), fiches non lues faute de budget : Urban Trail Dieppe (13-14/02), La Ceriséenne (28/02), Viducatrail (13/03), Verticale Boschervillaise et L'Amicatrail (14/03), Urban Trail de Flers (14/03), Trail Dé Z'oranges Pressées (04/04), Viking Trail d'Orival et Trail de la Forêt d'Eu (09/05), Foulées Munevillaises (12/06), Trail de la Vallée de la Sélune (04/07), Ultra Trail des 3 Ponts (19/09), Trail de l'Odon (02/10), Trail de la Roche d'Oëtre (10/10), 1000D Suisse Normande (31/10)… L'Eure et l'Orne n'ont encore aucun événement en base.
+  - Hauts-de-France, dates issues de l'agenda u-Trail, à vérifier chez l'organisateur : Trail de la Glissoire (Avion, 16/01), Trail du Caillou (31/01), Trail du Plateau de Grévillers (31/01), Urban Trail de Lille (20/03), Courir à Merville (21/03), Trail Enguerrand (17/04), Trail du Liger (23/05), Trail de la Montagnarde et 7 Vallées'Race (20/06), Polonia Run (27/06), Trail Côte d'Opale (11-12/09). Beaucoup d'autres n'y ont qu'une date « à confirmer » (L'Ultra Selle Pied, Trail des Hobbits, Ultra-Trail Oise Cosacienne, Trail des Évoissons, Ultrabaie, Course des Terrils, GTN…).
+  - Nature du parcours à préciser : La BCBG partie 1 (Barenton, 04/04 ; route, chemins et champs), Un pas pour ELA (Bourguébus, 23/05), Les Foulées du Pays d'Auge (20/06), Les Foulées Borneloises (30/05), Trail des Bières Sacrées (Larbroye, 30/05).
+  - Exclus : épreuves non chronométrées (Trails au Clair de la Lune de Saint-Lô, Trail du Pont-Brocard, 30 km de la Fabrizh Run, La Grande Rando-Nez), formats en boucles, à élimination ou en durée (The Forest Clock on Fire, Ultra Sée, La Douze, TACyard, Pendragon, 24 h de Bitry, 3 h d'Objectif Roule, défi des 4 boucles de Millières), obstacles (L'Arquenayse), route, relais, duos, défis cumulés, marches, moins de 5 km.
+- **À vérifier à la main :**
+  - Trails de La Terre des 2 Caps : commune d'accueil 2027 pas encore annoncée (Marquise dans l'en-tête, retenue) et 31 km dans la liste (retenu), 30 km dans le texte. Statut « annoncé ».
+  - Trail de la Ligne Rouge : D+ de la fiche d'inscription retenus (190, 440, 920 et 1 360 m) ; les tracés GPX donnent moins sur certains parcours (136, 300, 945 et 1 120 m selon l'organisateur). Le tracé du 43 km porte la mention 2025.
+  - Trail des Gladiateurs : 850 m de D+ dans le texte pour le 20 km (retenu), 800 m dans la liste.
+  - Trail du Moulin de la Sée : la liste des épreuves place les 30 et 11 km au samedi, le texte au dimanche 28 mars (retenu) ; départ de Brouains pour ces deux courses.
+  - Venez Décrocher la Dune : le texte cite encore « 11 avril 2026 » ; date retenue : 11 avril 2027 (en-tête et épreuves).
+  - Trail de l'Estuaire de la Dives : départ à Cabourg pour les 35 et 18 km. Baie du Mont-Saint-Michel by UTMB : départs au Mont-Saint-Michel, à Avranches ou à Jullouville selon la course ; coordonnées de Granville (arrivée).
+  - Trail des Culottes Courtes, Trail du Moulin de la Sée, Mézidon et autres communes déléguées : coordonnées du centre de la commune.
+  - 13 événements Adeorun sont vérifiés sur le calendrier officiel de la billetterie (date, lieu, distances) sans lecture de leur fiche : D+ non renseigné.
+  - Coordonnées des mairies (approximatives) pour toutes les courses, sauf le Trail de la Ligne Rouge et le Bainc'Trail (départ du GPX).
+
 ## 2026-12-25 — France – Pays de la Loire et Centre-Val de Loire (zone 10)
 
 - Passage du vendredi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
