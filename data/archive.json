@@ -1,0 +1,47 @@
+{
+  "events": [
+    {
+      "id": "trail-de-mozac-2026",
+      "name": "Trail de Mozac – À l'assaut de Tournoël",
+      "city": "Mozac",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Puy-de-Dôme",
+      "country": "France",
+      "lat": 45.8853,
+      "lng": 3.0933,
+      "coordsApprox": true,
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "status": "confirmé",
+      "website": "https://www.traildemozac-assautdetournoel.fr/",
+      "source": "https://www.traildemozac-assautdetournoel.fr/",
+      "lastVerified": "2026-12-17",
+      "races": [
+        {
+          "id": "trail-de-mozac-2026-30k",
+          "name": "Trail des Seigneur.es 30 km",
+          "distanceKm": 30,
+          "elevationGain": 882,
+          "date": "2026-12-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-mozac-2026-20k",
+          "name": "Trail des Chevalier.es 20 km",
+          "distanceKm": 20,
+          "elevationGain": 446,
+          "date": "2026-12-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-mozac-2026-11k",
+          "name": "Trail des Troubadour.es 11 km",
+          "distanceKm": 11,
+          "elevationGain": 143,
+          "date": "2026-12-19",
+          "gpx": null
+        }
+      ]
+    }
+  ]
+}

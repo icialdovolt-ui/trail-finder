@@ -1,49 +1,6 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "events": [
-    {
-      "id": "trail-de-mozac-2026",
-      "name": "Trail de Mozac – À l'assaut de Tournoël",
-      "city": "Mozac",
-      "region": "Auvergne-Rhône-Alpes",
-      "department": "Puy-de-Dôme",
-      "country": "France",
-      "lat": 45.8853,
-      "lng": 3.0933,
-      "coordsApprox": true,
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-19",
-      "status": "confirmé",
-      "website": "https://www.traildemozac-assautdetournoel.fr/",
-      "source": "https://www.traildemozac-assautdetournoel.fr/",
-      "lastVerified": "2026-12-17",
-      "races": [
-        {
-          "id": "trail-de-mozac-2026-30k",
-          "name": "Trail des Seigneur.es 30 km",
-          "distanceKm": 30,
-          "elevationGain": 882,
-          "date": "2026-12-19",
-          "gpx": null
-        },
-        {
-          "id": "trail-de-mozac-2026-20k",
-          "name": "Trail des Chevalier.es 20 km",
-          "distanceKm": 20,
-          "elevationGain": 446,
-          "date": "2026-12-19",
-          "gpx": null
-        },
-        {
-          "id": "trail-de-mozac-2026-11k",
-          "name": "Trail des Troubadour.es 11 km",
-          "distanceKm": 11,
-          "elevationGain": 143,
-          "date": "2026-12-19",
-          "gpx": null
-        }
-      ]
-    },
     {
       "id": "christmas-run-2026",
       "name": "Christmas Run",
@@ -728,6 +685,41 @@
           "name": "Course nature 14 km",
           "distanceKm": 14,
           "elevationGain": 400,
+          "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-beaumont-x-trail-run-2027",
+      "name": "Trail de Beaumont (X-Trail Run)",
+      "city": "Beaumont-sur-Oise",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 49.1416,
+      "lng": 2.2845,
+      "coordsApprox": true,
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "status": "annoncé",
+      "website": "https://x-trail.run/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-de-beaumont-x-trail-run-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 800,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-beaumont-x-trail-run-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
           "date": "2027-01-10",
           "gpx": null
         }
@@ -1581,6 +1573,68 @@
       ]
     },
     {
+      "id": "trail-urbain-de-la-galette-2027",
+      "name": "Trail Urbain de la Galette",
+      "city": "Mantes-la-Jolie",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.9889,
+      "lng": 1.7153,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8483-trail-urbain-de-la-galette",
+      "source": "https://protiming.fr/events/8483-trail-urbain-de-la-galette",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-urbain-de-la-galette-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "yerres-trail-by-night-2027",
+      "name": "Yerres Trail By Night",
+      "city": "Yerres",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.7171,
+      "lng": 2.4881,
+      "coordsApprox": true,
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "status": "confirmé",
+      "website": "https://yerres-trail-by-night.adeorun.com/",
+      "source": "https://yerres-trail-by-night.adeorun.com/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "yerres-trail-by-night-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 450,
+          "date": "2027-01-16",
+          "gpx": null
+        },
+        {
+          "id": "yerres-trail-by-night-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 250,
+          "date": "2027-01-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "bac-trail-2027",
       "name": "Bac'Trail",
       "city": "Saint-Ciers-sur-Gironde",
@@ -1877,6 +1931,76 @@
       ]
     },
     {
+      "id": "trail-de-trilport-2027",
+      "name": "Trail de Trilport",
+      "city": "Trilport",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.9583,
+      "lng": 2.9469,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-de-trilport-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-trilport-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-etangs-de-cergy-2027",
+      "name": "Trail des Étangs de Cergy",
+      "city": "Cergy",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 49.0525,
+      "lng": 2.0353,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "annoncé",
+      "website": "http://www.feux-follets-bernes-sur-oise.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-des-etangs-de-cergy-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 400,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-etangs-de-cergy-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-dauphine-2027",
       "name": "Trail du Dauphiné",
       "city": "Beauregard-Baret (Meymans)",
@@ -1990,6 +2114,33 @@
       ]
     },
     {
+      "id": "dark-trail-2027",
+      "name": "Dark Trail",
+      "city": "Cerny",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.4762,
+      "lng": 2.3298,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8758-dark-trail",
+      "source": "https://protiming.fr/events/8758-dark-trail",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "dark-trail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "l-hivernale-de-la-grande-champagne-2027",
       "name": "L'Hivernale de la Grande Champagne",
       "city": "Lignières-Ambleville",
@@ -2069,6 +2220,33 @@
           "id": "layrac-trail-2027-6k",
           "name": "La Layracaise",
           "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "nocturne-du-pays-de-nemours-2027",
+      "name": "Nocturne du Pays de Nemours",
+      "city": "Nemours",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.2667,
+      "lng": 2.6935,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8691-nocturne-du-pays-de-nemours",
+      "source": "https://protiming.fr/events/8691-nocturne-du-pays-de-nemours",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "nocturne-du-pays-de-nemours-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
           "elevationGain": null,
           "date": "2027-01-23",
           "gpx": null
@@ -2309,6 +2487,41 @@
       ]
     },
     {
+      "id": "urban-trail-houdan-2027",
+      "name": "Urban Trail Houdan",
+      "city": "Houdan",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.7897,
+      "lng": 1.6023,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/urban-trail-houdan-2027/running-course-a-pied-marche-nordique/1735427053681-3",
+      "source": "https://www.klikego.com/inscription/urban-trail-houdan-2027/running-course-a-pied-marche-nordique/1735427053681-3",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "urban-trail-houdan-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 120,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-houdan-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "urban-trail-la-rochelle-2027",
       "name": "Urban Trail La Rochelle",
       "city": "La Rochelle",
@@ -2380,6 +2593,41 @@
           "id": "cannes-urban-trail-2027-9k",
           "name": "Le Petit Cannois 9 km",
           "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-01-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-marcassins-2027",
+      "name": "Trail des Marcassins",
+      "city": "Saint-Brice-sous-Forêt",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 48.9976,
+      "lng": 2.3572,
+      "coordsApprox": true,
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "status": "annoncé",
+      "website": "http://traildesmarcassins.org/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-des-marcassins-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 300,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-marcassins-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
           "elevationGain": null,
           "date": "2027-01-24",
           "gpx": null
@@ -2647,6 +2895,92 @@
       ]
     },
     {
+      "id": "la-trifouillette-blanche-2027",
+      "name": "La Trifouillette Blanche",
+      "city": "Igny",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.7421,
+      "lng": 2.2259,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "status": "confirmé",
+      "website": "https://sport.ikinoa.com/fr/evt/latrifouilletteblanche",
+      "source": "https://sport.ikinoa.com/fr/evt/latrifouilletteblanche",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-trifouillette-blanche-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 500,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "la-trifouillette-blanche-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 320,
+          "date": "2027-01-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "maxicross-2027",
+      "name": "MaxiCross",
+      "city": "Bouffémont",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 49.0431,
+      "lng": 2.2993,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://maxicross-bouffemont.net/",
+      "source": "https://maxicross-bouffemont.net/reglement/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "maxicross-2027-42k",
+          "name": "42,5 km",
+          "distanceKm": 42.5,
+          "elevationGain": 1420,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "maxicross-2027-25k",
+          "name": "25,5 km",
+          "distanceKm": 25.5,
+          "elevationGain": 800,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "maxicross-2027-19k",
+          "name": "19,6 km",
+          "distanceKm": 19.6,
+          "elevationGain": 620,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "maxicross-2027-10k",
+          "name": "10,6 km",
+          "distanceKm": 10.6,
+          "elevationGain": 330,
+          "date": "2027-01-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "nocturne-de-l-ile-madame-2027",
       "name": "Nocturne de l'Île Madame",
       "city": "Port-des-Barques",
@@ -2889,6 +3223,41 @@
       ]
     },
     {
+      "id": "trail-du-rocher-saint-etienne-2027",
+      "name": "Trail du Rocher Saint-Étienne",
+      "city": "Villiers-sous-Grez",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.317,
+      "lng": 2.6474,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-rocher-saint-etienne-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 350,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-rocher-saint-etienne-2027-10k",
+          "name": "10,5 km",
+          "distanceKm": 10.5,
+          "elevationGain": null,
+          "date": "2027-01-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "kanboko-rrika-2027",
       "name": "Kanboko'rrika",
       "city": "Cambo-les-Bains",
@@ -2920,6 +3289,42 @@
           "elevationGain": 320,
           "date": "2027-01-31",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "l-hivernale-2027",
+      "name": "L'Hivernale",
+      "city": "Les Bréviaires",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.7314,
+      "lng": 1.7969,
+      "coordsApprox": false,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.aesn78.com/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "l-hivernale-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 500,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "l-hivernale-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": "data/gpx/l-hivernale-2027-12k.gpx",
+          "gpxSource": "https://www.aesn78.com/app/download/12382619395/hivernale_court_2027.gpx?t=1792035668"
         }
       ]
     },
@@ -2980,6 +3385,33 @@
           "name": "Trail 13,2 km",
           "distanceKm": 13.2,
           "elevationGain": null,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-sagittaire-2027",
+      "name": "La Sagittaire",
+      "city": "Sucy-en-Brie",
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "country": "France",
+      "lat": 48.7708,
+      "lng": 2.524,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://athletisme.ess-sucy.fr/31-janvier-2027-la-sagittaire-2027/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-sagittaire-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 200,
           "date": "2027-01-31",
           "gpx": null
         }
@@ -4864,6 +5296,57 @@
       ]
     },
     {
+      "id": "saint-valentin-forever-run-2027",
+      "name": "Saint-Valentin Forever Run",
+      "city": "Saint-Germain-en-Laye",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.899,
+      "lng": 2.0938,
+      "coordsApprox": true,
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "status": "confirmé",
+      "website": "https://foreverrun.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "saint-valentin-forever-run-2027-49k",
+          "name": "49,7 km",
+          "distanceKm": 49.7,
+          "elevationGain": null,
+          "date": "2027-02-13",
+          "gpx": null
+        },
+        {
+          "id": "saint-valentin-forever-run-2027-26k",
+          "name": "26,4 km",
+          "distanceKm": 26.4,
+          "elevationGain": null,
+          "date": "2027-02-13",
+          "gpx": null
+        },
+        {
+          "id": "saint-valentin-forever-run-2027-15k",
+          "name": "15,5 km",
+          "distanceKm": 15.5,
+          "elevationGain": null,
+          "date": "2027-02-13",
+          "gpx": null
+        },
+        {
+          "id": "saint-valentin-forever-run-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-02-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-au-clair-de-lune-moyaux-2027",
       "name": "Trail Au Clair de Lune",
       "city": "Moyaux",
@@ -6360,6 +6843,33 @@
           "distanceKm": 15,
           "elevationGain": null,
           "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "tempo-urban-trail-2027",
+      "name": "Tempo Urban Trail",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "department": "Paris",
+      "country": "France",
+      "lat": 48.8564,
+      "lng": 2.3525,
+      "coordsApprox": true,
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "status": "confirmé",
+      "website": "https://tempo-urban-trail.com/",
+      "source": "https://tempo-urban-trail.com/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "tempo-urban-trail-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 150,
+          "date": "2027-02-27",
           "gpx": null
         }
       ]
@@ -7983,6 +8493,41 @@
       ]
     },
     {
+      "id": "muco-trail-du-pays-de-nemours-2027",
+      "name": "Muco'Trail du Pays de Nemours",
+      "city": "Bagneaux-sur-Loing",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.231,
+      "lng": 2.7054,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "http://www.pays-nemours-running-trail.fr/muco-trail/",
+      "source": "https://protiming.fr/events/8577-muco-trail-du-pays-de-nemours",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "muco-trail-du-pays-de-nemours-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 400,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "muco-trail-du-pays-de-nemours-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "poy-poy-trail-2027",
       "name": "Poy Poy Trail",
       "city": "Poilley",
@@ -8701,6 +9246,33 @@
       ]
     },
     {
+      "id": "la-course-des-4-clochers-2027",
+      "name": "La Course des 4 Clochers",
+      "city": "Vélizy-Villacoublay",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.7828,
+      "lng": 2.1906,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "status": "confirmé",
+      "website": "https://www.sjbj.fr/",
+      "source": "https://www.sjbj.fr/wp-content/uploads/2026/11/Reglement-de-la-COURSE-DES-4-CLOCHERS-2027-V2-1.pdf",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-course-des-4-clochers-2027-18k",
+          "name": "18,8 km",
+          "distanceKm": 18.8,
+          "elevationGain": 250,
+          "date": "2027-03-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "petal-ard-by-ard-trail-2027",
       "name": "Les Pétal'Ard By Ard Trail",
       "city": "Ardon",
@@ -8828,6 +9400,49 @@
           "name": "Neska Eguna Trail",
           "distanceKm": 7.5,
           "elevationGain": 300,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-d-auffargis-2027",
+      "name": "Trail d'Auffargis",
+      "city": "Auffargis",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.7002,
+      "lng": 1.8875,
+      "coordsApprox": true,
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "status": "annoncé",
+      "website": "https://asr-trail78.com/trail-dauffargis/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-d-auffargis-2027-46k",
+          "name": "46 km",
+          "distanceKm": 46,
+          "elevationGain": 1200,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-d-auffargis-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-03-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-d-auffargis-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-03-13",
           "gpx": null
         }
       ]
@@ -9098,6 +9713,41 @@
       ]
     },
     {
+      "id": "6-et-12-km-nature-de-carrieres-sous-poissy-2027",
+      "name": "6 et 12 km Nature de Carrières-sous-Poissy",
+      "city": "Carrières-sous-Poissy",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.9438,
+      "lng": 2.0342,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/17eme-edition-des-6--12-km-nature-de-carrieres-sous-poissy-2027/running-course-a-pied/1329639490748-11",
+      "source": "https://www.klikego.com/inscription/17eme-edition-des-6--12-km-nature-de-carrieres-sous-poissy-2027/running-course-a-pied/1329639490748-11",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "6-et-12-km-nature-de-carrieres-sous-poissy-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "6-et-12-km-nature-de-carrieres-sous-poissy-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "caluire-urban-trail-2027",
       "name": "Caluire Urban Trail",
       "city": "Caluire-et-Cuire",
@@ -9220,6 +9870,41 @@
           "id": "dz-urban-trail-2027-11k",
           "name": "11 km",
           "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-forest-yerres-2027",
+      "name": "La Forest'Yerres",
+      "city": "Yerres",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.7171,
+      "lng": 2.4881,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8744-la-forest-yerres",
+      "source": "https://protiming.fr/events/8744-la-forest-yerres",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-forest-yerres-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "la-forest-yerres-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
@@ -9547,6 +10232,79 @@
       ]
     },
     {
+      "id": "les-16-km-verts-du-vaudoue-2027",
+      "name": "Les 16 km Verts du Vaudoué",
+      "city": "Le Vaudoué",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.3556,
+      "lng": 2.5193,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8819-les-16km-verts-du-vaudoue",
+      "source": "https://protiming.fr/events/8819-les-16km-verts-du-vaudoue",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "les-16-km-verts-du-vaudoue-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 174,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-bleu-2027",
+      "name": "Trail Bleu",
+      "city": "L'Étang-la-Ville",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.8635,
+      "lng": 2.0746,
+      "coordsApprox": false,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://trailbleu.org/",
+      "source": "https://trailbleu.org/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-bleu-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 550,
+          "date": "2027-03-14",
+          "gpx": "data/gpx/trail-bleu-2027-25k.gpx",
+          "gpxSource": "https://trailbleu.org/gpx/25km.gpx"
+        },
+        {
+          "id": "trail-bleu-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 440,
+          "date": "2027-03-14",
+          "gpx": "data/gpx/trail-bleu-2027-15k.gpx",
+          "gpxSource": "https://trailbleu.org/gpx/15km.gpx"
+        },
+        {
+          "id": "trail-bleu-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": 120,
+          "date": "2027-03-14",
+          "gpx": "data/gpx/trail-bleu-2027-6k.gpx",
+          "gpxSource": "https://trailbleu.org/gpx/6km.gpx"
+        }
+      ]
+    },
+    {
       "id": "trail-des-chamois-2027",
       "name": "Trail des Chamois",
       "city": "Coligny",
@@ -9721,6 +10479,49 @@
           "name": "Trail des Œufs",
           "distanceKm": 10.1,
           "elevationGain": 427,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-josas-2027",
+      "name": "Trail du Josas",
+      "city": "Jouy-en-Josas",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.7647,
+      "lng": 2.1686,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-josas-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 700,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-josas-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-josas-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
         }
@@ -9930,6 +10731,41 @@
           "id": "trails-terre-des-2-caps-2027-31k",
           "name": "L’Odyssée des Caps",
           "distanceKm": 31,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "urban-trail-de-sevres-2027",
+      "name": "Urban Trail de Sèvres",
+      "city": "Sèvres",
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "country": "France",
+      "lat": 48.8247,
+      "lng": 2.2126,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8630-urban-trail-de-sevres",
+      "source": "https://protiming.fr/events/8630-urban-trail-de-sevres",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "urban-trail-de-sevres-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "urban-trail-de-sevres-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
           "elevationGain": null,
           "date": "2027-03-14",
           "gpx": null
@@ -10787,6 +11623,41 @@
       ]
     },
     {
+      "id": "argen-trail-2027",
+      "name": "Argen'Trail",
+      "city": "Argenteuil",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 48.9478,
+      "lng": 2.2489,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8835-argen-trail",
+      "source": "https://protiming.fr/events/8835-argen-trail",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "argen-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "argen-trail-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "croissant-trail-2027",
       "name": "Croissant Trail",
       "city": "Niort",
@@ -10927,6 +11798,33 @@
       ]
     },
     {
+      "id": "la-meldoise-2027",
+      "name": "La Meldoise",
+      "city": "Meaux",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.9584,
+      "lng": 2.878,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-meldoise-2027-7k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": 60,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ronde-des-chateaux-2027",
       "name": "La Ronde des Châteaux",
       "city": "Seyssuel",
@@ -10956,6 +11854,41 @@
           "name": "Course nature 17 km",
           "distanceKm": 17,
           "elevationGain": 480,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-ronde-du-hibou-2027",
+      "name": "La Ronde du Hibou",
+      "city": "Le Plessis-Robinson",
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "country": "France",
+      "lat": 48.7821,
+      "lng": 2.2622,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "annoncé",
+      "website": "https://www.plessis-athle.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-ronde-du-hibou-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 300,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "la-ronde-du-hibou-2027-7k",
+          "name": "7,2 km",
+          "distanceKm": 7.2,
+          "elevationGain": null,
           "date": "2027-03-21",
           "gpx": null
         }
@@ -10999,6 +11932,41 @@
           "name": "6 km",
           "distanceKm": 6,
           "elevationGain": 100,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "les-arcades-de-l-aqueduc-2027",
+      "name": "Les Arcades de l'Aqueduc",
+      "city": "Milly-la-Forêt",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.4036,
+      "lng": 2.4669,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.sadmilly.fr/",
+      "source": "https://www.sadmilly.fr/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "les-arcades-de-l-aqueduc-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 320,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "les-arcades-de-l-aqueduc-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
           "date": "2027-03-21",
           "gpx": null
         }
@@ -11117,6 +12085,49 @@
         },
         {
           "id": "pop-in-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "rev7-trail-2027",
+      "name": "Rev7 Trail",
+      "city": "Menucourt",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 49.0246,
+      "lng": 1.9835,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "rev7-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 450,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "rev7-trail-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "rev7-trail-2027-8k",
           "name": "8 km",
           "distanceKm": 8,
           "elevationGain": null,
@@ -11626,6 +12637,41 @@
       ]
     },
     {
+      "id": "trail-patrimonial-andre-d-ormesson-2027",
+      "name": "Trail Patrimonial André d'Ormesson",
+      "city": "Ormesson-sur-Marne",
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "country": "France",
+      "lat": 48.7856,
+      "lng": 2.5405,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "annoncé",
+      "website": "http://www.trailormesson.com/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-patrimonial-andre-d-ormesson-2027-22k",
+          "name": "22,8 km",
+          "distanceKm": 22.8,
+          "elevationGain": 400,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-patrimonial-andre-d-ormesson-2027-11k",
+          "name": "11,2 km",
+          "distanceKm": 11.2,
+          "elevationGain": null,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-retournacois-2027",
       "name": "Trail Retournacois",
       "city": "Retournac",
@@ -11723,6 +12769,89 @@
           "distanceKm": 8,
           "elevationGain": null,
           "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "2t2m-trail-tour-du-massif-montmorenceen-2027",
+      "name": "2T2M - Trail Tour du Massif Montmorencéen",
+      "city": "Montlignon",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 49.0088,
+      "lng": 2.2851,
+      "coordsApprox": true,
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://2t2m.fr/",
+      "source": "https://2t2m.fr/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "2t2m-trail-tour-du-massif-montmorenceen-2027-75k",
+          "name": "75 km",
+          "distanceKm": 75,
+          "elevationGain": 2600,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "2t2m-trail-tour-du-massif-montmorenceen-2027-52k",
+          "name": "52,9 km",
+          "distanceKm": 52.9,
+          "elevationGain": 1800,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "2t2m-trail-tour-du-massif-montmorenceen-2027-42k",
+          "name": "42,5 km",
+          "distanceKm": 42.5,
+          "elevationGain": 1500,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "2t2m-trail-tour-du-massif-montmorenceen-2027-31k",
+          "name": "31,5 km",
+          "distanceKm": 31.5,
+          "elevationGain": 1100,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "2t2m-trail-tour-du-massif-montmorenceen-2027-21k",
+          "name": "21,7 km",
+          "distanceKm": 21.7,
+          "elevationGain": 700,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "2t2m-trail-tour-du-massif-montmorenceen-2027-18k",
+          "name": "18 km by night",
+          "distanceKm": 18,
+          "elevationGain": 620,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "2t2m-trail-tour-du-massif-montmorenceen-2027-10k",
+          "name": "10,8 km",
+          "distanceKm": 10.8,
+          "elevationGain": 360,
+          "date": "2027-03-27",
+          "gpx": null
+        },
+        {
+          "id": "2t2m-trail-tour-du-massif-montmorenceen-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": 180,
+          "date": "2027-03-27",
           "gpx": null
         }
       ]
@@ -12742,6 +13871,65 @@
       ]
     },
     {
+      "id": "la-diagonale-des-yvelines-2027",
+      "name": "La Diagonale des Yvelines",
+      "city": "Rochefort-en-Yvelines",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.5853,
+      "lng": 1.9883,
+      "coordsApprox": true,
+      "startDate": "2027-04-03",
+      "endDate": "2027-04-03",
+      "status": "confirmé",
+      "website": "https://ladiag78.fr/",
+      "source": "https://ladiag78.fr/reglement/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-diagonale-des-yvelines-2027-106k",
+          "name": "106 km",
+          "distanceKm": 106,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "la-diagonale-des-yvelines-2027-85k",
+          "name": "85 km",
+          "distanceKm": 85,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "la-diagonale-des-yvelines-2027-55k",
+          "name": "55 km",
+          "distanceKm": 55,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "la-diagonale-des-yvelines-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        },
+        {
+          "id": "la-diagonale-des-yvelines-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-04-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ronde-castriote-2027",
       "name": "La Ronde Castriote",
       "city": "Castries",
@@ -13618,6 +14806,41 @@
       ]
     },
     {
+      "id": "la-meran-trail-2027",
+      "name": "La Méran'Trail",
+      "city": "Magny-les-Hameaux",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.724,
+      "lng": 2.084,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.genepigroupetrail.com/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-meran-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 330,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "la-meran-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-perdrilaise-2027",
       "name": "La Perdrilaise",
       "city": "Pipriac",
@@ -14190,6 +15413,49 @@
           "name": "7 km",
           "distanceKm": 7,
           "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-coteaux-de-guerville-2027",
+      "name": "Trail des Coteaux de Guerville",
+      "city": "Guerville",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.9452,
+      "lng": 1.7349,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.traildescoteauxdeguerville.net/",
+      "source": "https://www.traildescoteauxdeguerville.net/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-des-coteaux-de-guerville-2027-43k",
+          "name": "43 km",
+          "distanceKm": 43,
+          "elevationGain": 1530,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-coteaux-de-guerville-2027-31k",
+          "name": "31 km",
+          "distanceKm": 31,
+          "elevationGain": 1140,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-coteaux-de-guerville-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 545,
           "date": "2027-04-04",
           "gpx": null
         }
@@ -16477,6 +17743,49 @@
       ]
     },
     {
+      "id": "trail-de-creve-coeur-2027",
+      "name": "Trail de Crève-Cœur",
+      "city": "Nemours",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.2667,
+      "lng": 2.6935,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "http://site.ansa.free.fr/",
+      "source": "https://protiming.fr/events/8789-trail-de-creve-coeur",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-de-creve-coeur-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-creve-coeur-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-creve-coeur-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-l-abbaye-savigny-2027",
       "name": "Trail de l'Abbaye",
       "city": "Savigny",
@@ -17065,6 +18374,41 @@
       ]
     },
     {
+      "id": "les-virees-de-funrun-2027",
+      "name": "Les Virées de Funrun",
+      "city": "Saint-Thibault-des-Vignes",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.8683,
+      "lng": 2.6887,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "les-virees-de-funrun-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 200,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "les-virees-de-funrun-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "millevaches-monedieres-trail-2027",
       "name": "Millevaches Monédières Trail",
       "city": "Bugeat",
@@ -17208,6 +18552,41 @@
       ]
     },
     {
+      "id": "trail-de-la-crapahute-2027",
+      "name": "Trail de la Crapahute",
+      "city": "Gouaix",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.48,
+      "lng": 3.2933,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://lacrapahute.fr/",
+      "source": "https://www.klikego.com/inscription/trail-de-la-crapahute-2027/running-course-a-pied/1424753914895-12",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-de-la-crapahute-2027-29k",
+          "name": "29 km",
+          "distanceKm": 29,
+          "elevationGain": 650,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-crapahute-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 350,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-montagne-de-gury-2027",
       "name": "Trail de la Montagne de Gury",
       "city": "Gury",
@@ -17308,6 +18687,41 @@
           "distanceKm": 23,
           "elevationGain": 1100,
           "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-chateau-d-ecouen-2027",
+      "name": "Trail du Château d'Écouen",
+      "city": "Écouen",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 49.0184,
+      "lng": 2.3788,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://trail-du-chateau-decouen.adeorun.com/",
+      "source": "https://trail-du-chateau-decouen.adeorun.com/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-chateau-d-ecouen-2027-21k",
+          "name": "21,1 km",
+          "distanceKm": 21.1,
+          "elevationGain": 560,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-chateau-d-ecouen-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 280,
+          "date": "2027-04-24",
           "gpx": null
         }
       ]
@@ -17434,6 +18848,57 @@
       ]
     },
     {
+      "id": "la-chevauchee-de-marly-2027",
+      "name": "La Chevauchée de Marly",
+      "city": "Marly-le-Roi",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.8682,
+      "lng": 2.097,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://chevauchee-marly.fr/",
+      "source": "https://chevauchee-marly.fr/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-chevauchee-de-marly-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1200,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "la-chevauchee-de-marly-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": 800,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "la-chevauchee-de-marly-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 500,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "la-chevauchee-de-marly-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 250,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-course-des-lions-de-saint-emilion-2027",
       "name": "La Course des Lions de Saint-Émilion",
       "city": "Saint-Christophe-des-Bardes",
@@ -17462,6 +18927,41 @@
           "id": "la-course-des-lions-de-saint-emilion-2027-11k",
           "name": "11 km",
           "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-presloise-en-brie-2027",
+      "name": "La Presloise en Brie",
+      "city": "Presles-en-Brie",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.7151,
+      "lng": 2.7416,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "annoncé",
+      "website": "https://lapresloiseenbrie.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-presloise-en-brie-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 140,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "la-presloise-en-brie-2027-6k",
+          "name": "6,8 km",
+          "distanceKm": 6.8,
           "elevationGain": null,
           "date": "2027-04-25",
           "gpx": null
@@ -17505,6 +19005,57 @@
           "id": "foulees-du-lions-2027-21-57k",
           "name": "21 km",
           "distanceKm": 21.57,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ramboli-trail-2027",
+      "name": "Ramboli'Trail",
+      "city": "Rambouillet",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.6451,
+      "lng": 1.8197,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.trail-rambouillet.fr/",
+      "source": "https://www.trail-rambouillet.fr/lesparcours",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "ramboli-trail-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "ramboli-trail-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "ramboli-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "ramboli-trail-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-04-25",
           "gpx": null
@@ -18117,6 +19668,33 @@
       ]
     },
     {
+      "id": "les-runs-de-senart-2027",
+      "name": "Les Runs de Sénart",
+      "city": "Lieusaint",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.6312,
+      "lng": 2.5514,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "annoncé",
+      "website": "http://lesrunsdesenart.grandparissud.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "les-runs-de-senart-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 100,
+          "date": "2027-05-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "skyrace-des-matheysins-2027",
       "name": "Skyrace des Matheysins",
       "city": "Saint-Honoré",
@@ -18327,6 +19905,155 @@
           "distanceKm": 8,
           "elevationGain": null,
           "date": "2027-05-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-portes-du-vexin-2027",
+      "name": "Trail des Portes du Vexin",
+      "city": "Issou",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.9885,
+      "lng": 1.7931,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-des-portes-du-vexin-2027-38k",
+          "name": "38 km",
+          "distanceKm": 38,
+          "elevationGain": 830,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-portes-du-vexin-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-portes-du-vexin-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-05-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trails-de-la-brie-des-morin-2027",
+      "name": "Trails de la Brie des Morin",
+      "city": "Saint-Cyr-sur-Morin",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.9062,
+      "lng": 3.1852,
+      "coordsApprox": false,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "confirmé",
+      "website": "https://www.ultratrailbriedesmorin.fr/",
+      "source": "https://www.ultratrailbriedesmorin.fr/trail-jour.html",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trails-de-la-brie-des-morin-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": 1204,
+          "date": "2027-05-01",
+          "gpx": "data/gpx/trails-de-la-brie-des-morin-2027-60k.gpx",
+          "gpxSource": "https://www.ultratrailbriedesmorin.fr/assets/files/course/trail-brie/GTS/gts-2027.gpx"
+        },
+        {
+          "id": "trails-de-la-brie-des-morin-2027-40k",
+          "name": "40,2 km",
+          "distanceKm": 40.2,
+          "elevationGain": 950,
+          "date": "2027-05-01",
+          "gpx": "data/gpx/trails-de-la-brie-des-morin-2027-40k.gpx",
+          "gpxSource": "https://www.ultratrailbriedesmorin.fr/assets/files/course/trail-brie/Maratrail/maratrail-2027.gpx"
+        },
+        {
+          "id": "trails-de-la-brie-des-morin-2027-25k",
+          "name": "25,5 km",
+          "distanceKm": 25.5,
+          "elevationGain": 532,
+          "date": "2027-05-01",
+          "gpx": "data/gpx/trails-de-la-brie-des-morin-2027-25k.gpx",
+          "gpxSource": "https://www.ultratrailbriedesmorin.fr/assets/files/course/trail-brie/TTB/trail-du-tacot-2027.gpx"
+        },
+        {
+          "id": "trails-de-la-brie-des-morin-2027-10k",
+          "name": "10,7 km",
+          "distanceKm": 10.7,
+          "elevationGain": 160,
+          "date": "2027-05-01",
+          "gpx": "data/gpx/trails-de-la-brie-des-morin-2027-10k.gpx",
+          "gpxSource": "https://www.ultratrailbriedesmorin.fr/assets/files/course/trail-brie/CT/course-de-tetards-2027.gpx"
+        }
+      ]
+    },
+    {
+      "id": "le-lievre-et-la-tortue-2027",
+      "name": "Le Lièvre et la Tortue",
+      "city": "Moigny-sur-École",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.433,
+      "lng": 2.4573,
+      "coordsApprox": true,
+      "startDate": "2027-05-02",
+      "endDate": "2027-05-02",
+      "status": "annoncé",
+      "website": "http://www.lievretortue.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "le-lievre-et-la-tortue-2027-50k",
+          "name": "50,5 km",
+          "distanceKm": 50.5,
+          "elevationGain": 1295,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "le-lievre-et-la-tortue-2027-25k",
+          "name": "25,6 km",
+          "distanceKm": 25.6,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "le-lievre-et-la-tortue-2027-16k",
+          "name": "16,2 km",
+          "distanceKm": 16.2,
+          "elevationGain": null,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "le-lievre-et-la-tortue-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-05-02",
           "gpx": null
         }
       ]
@@ -19505,6 +21232,41 @@
       ]
     },
     {
+      "id": "entre-dhuis-et-marne-2027",
+      "name": "Entre Dhuis et Marne",
+      "city": "Thorigny-sur-Marne",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.8839,
+      "lng": 2.7119,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "annoncé",
+      "website": "https://www.couriravecpomponne.com/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "entre-dhuis-et-marne-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 450,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "entre-dhuis-et-marne-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "kv-saint-martin-vesubie-2027",
       "name": "Kilomètre Vertical de Saint-Martin-Vésubie",
       "city": "Saint-Martin-Vésubie",
@@ -20358,6 +22120,33 @@
       ]
     },
     {
+      "id": "course-du-printemps-2027",
+      "name": "Course du Printemps",
+      "city": "Lizy-sur-Ourcq",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 49.0256,
+      "lng": 3.0269,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "course-du-printemps-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 150,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "course-nature-le-croisic-2027",
       "name": "Course Nature Le Croisic",
       "city": "Le Croisic",
@@ -20535,6 +22324,49 @@
           "id": "trail-de-grabels-2027-11-5k",
           "name": "Course adultes",
           "distanceKm": 11.5,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-l-orangerie-de-bonnelles-2027",
+      "name": "Trail de l'Orangerie de Bonnelles",
+      "city": "Bonnelles",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.6183,
+      "lng": 2.0281,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://trail-orangerie.fr/",
+      "source": "https://trail-orangerie.fr/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-de-l-orangerie-de-bonnelles-2027-43k",
+          "name": "43 km",
+          "distanceKm": 43,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-orangerie-de-bonnelles-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-orangerie-de-bonnelles-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-05-16",
           "gpx": null
@@ -21229,6 +23061,33 @@
       ]
     },
     {
+      "id": "raid-du-loup-perdu-2027",
+      "name": "Raid du Loup Perdu",
+      "city": "Chaville",
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "country": "France",
+      "lat": 48.81,
+      "lng": 2.1883,
+      "coordsApprox": true,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "raid-du-loup-perdu-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 360,
+          "date": "2027-05-22",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-cascades-romagny-2027",
       "name": "Trail des Cascades",
       "city": "Romagny",
@@ -21482,6 +23341,76 @@
           "name": "13 km",
           "distanceKm": 13,
           "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulee-verte-de-clamart-2027",
+      "name": "Foulée Verte de Clamart",
+      "city": "Clamart",
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "country": "France",
+      "lat": 48.8007,
+      "lng": 2.2628,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8560-foulee-verte-de-clamart",
+      "source": "https://protiming.fr/events/8560-foulee-verte-de-clamart",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "foulee-verte-de-clamart-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 360,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "foulee-verte-de-clamart-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 140,
+          "date": "2027-05-23",
+          "gpx": null
+        },
+        {
+          "id": "foulee-verte-de-clamart-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 70,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "l-armentieroise-2027",
+      "name": "L'Armentiéroise",
+      "city": "Armentières-en-Brie",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.9778,
+      "lng": 3.0217,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "l-armentieroise-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 350,
           "date": "2027-05-23",
           "gpx": null
         }
@@ -22068,6 +23997,33 @@
       ]
     },
     {
+      "id": "trail-le-pouce-2027",
+      "name": "Trail Le Pouce",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "department": "Paris",
+      "country": "France",
+      "lat": 48.8564,
+      "lng": 2.3525,
+      "coordsApprox": true,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8436-trail-le-pouce",
+      "source": "https://protiming.fr/events/8436-trail-le-pouce",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-le-pouce-2027-13k",
+          "name": "13,5 km",
+          "distanceKm": 13.5,
+          "elevationGain": null,
+          "date": "2027-05-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-thoiry-reculet-2027",
       "name": "Trail Thoiry Reculet",
       "city": "Thoiry",
@@ -22437,6 +24393,84 @@
       ]
     },
     {
+      "id": "foulee-paroissienne-2027",
+      "name": "Foulée Paroissienne",
+      "city": "La Grande-Paroisse",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.3863,
+      "lng": 2.9008,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "annoncé",
+      "website": "http://www.lafouleeparoissienne.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "foulee-paroissienne-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 235,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "foulee-paroissienne-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-buissonniere-2027",
+      "name": "La Buissonnière",
+      "city": "Vaux-le-Pénil",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.5257,
+      "lng": 2.6841,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "annoncé",
+      "website": "https://www.labuissonniere-vlp.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-buissonniere-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "la-buissonniere-2027-12k",
+          "name": "12,5 km",
+          "distanceKm": 12.5,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "la-buissonniere-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-vizilloise-2027",
       "name": "La Vizilloise",
       "city": "Vizille",
@@ -22578,6 +24612,49 @@
           "id": "trail-des-pompiers-de-cologne-2027-12-5k",
           "name": "Trail 12,5 km",
           "distanceKm": 12.5,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-chateau-de-dourdan-2027",
+      "name": "Trail du Château de Dourdan",
+      "city": "Dourdan",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.5291,
+      "lng": 2.0157,
+      "coordsApprox": true,
+      "startDate": "2027-05-30",
+      "endDate": "2027-05-30",
+      "status": "annoncé",
+      "website": "https://pays-dourdan-athletisme.jimdosite.com/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-chateau-de-dourdan-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1100,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-chateau-de-dourdan-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-05-30",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-chateau-de-dourdan-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
           "elevationGain": null,
           "date": "2027-05-30",
           "gpx": null
@@ -23191,6 +25268,41 @@
       ]
     },
     {
+      "id": "lfc-trail-trail-des-foulees-cernaysiennes-2027",
+      "name": "LFC Trail - Trail des Foulées Cernaysiennes",
+      "city": "Cernay-la-Ville",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.6732,
+      "lng": 1.9715,
+      "coordsApprox": true,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://www.lesfouleescernaysiennes.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "lfc-trail-trail-des-foulees-cernaysiennes-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 800,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "lfc-trail-trail-des-foulees-cernaysiennes-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-06-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "moulis-trail-2027",
       "name": "Moulis Trail",
       "city": "Moulis-en-Médoc",
@@ -23476,6 +25588,49 @@
           "name": "Le Tour de Vouise",
           "distanceKm": 12,
           "elevationGain": 660,
+          "date": "2027-06-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-pays-de-l-ourcq-2027",
+      "name": "Trail du Pays de l'Ourcq",
+      "city": "Crouy-sur-Ourcq",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 49.0908,
+      "lng": 3.0745,
+      "coordsApprox": true,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://www.trailpaysourcq.fr/",
+      "source": "https://www.klikego.com/inscription/trail-du-pays-de-lourcq-2027/running-course-a-pied/1543978729360-8",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-pays-de-l-ourcq-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 500,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-de-l-ourcq-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 370,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-de-l-ourcq-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
           "date": "2027-06-06",
           "gpx": null
         }
@@ -23895,6 +26050,33 @@
       ]
     },
     {
+      "id": "les-escapades-du-perray-2027",
+      "name": "Les Escapades du Perray",
+      "city": "Saint-Pierre-du-Perray",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.6129,
+      "lng": 2.5133,
+      "coordsApprox": true,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "les-escapades-du-perray-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ltb-la-ty-bonheur-2027",
       "name": "LTB - La Ty Bonheur",
       "city": "Plougonvelin",
@@ -24100,6 +26282,92 @@
           "date": "2027-06-13",
           "gpx": "data/gpx/trail-du-gerbier-2027-18k.gpx",
           "gpxSource": "https://traildugerbier-prelenfrey.fr/docs/trail.gpx"
+        }
+      ]
+    },
+    {
+      "id": "trail-du-vieux-lavoir-2027",
+      "name": "Trail du Vieux Lavoir",
+      "city": "Morainvilliers",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.9277,
+      "lng": 1.9346,
+      "coordsApprox": true,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://trailduvieuxlavoir.com/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-vieux-lavoir-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 600,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vieux-lavoir-2027-21k",
+          "name": "21,5 km",
+          "distanceKm": 21.5,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vieux-lavoir-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "villepa-trail-2027",
+      "name": "Villepa'Trail",
+      "city": "Villeparisis",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.9398,
+      "lng": 2.6171,
+      "coordsApprox": true,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "annoncé",
+      "website": "https://www.macadam77.com/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "villepa-trail-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 400,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "villepa-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "villepa-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-06-13",
+          "gpx": null
         }
       ]
     },
@@ -24499,6 +26767,49 @@
       ]
     },
     {
+      "id": "trail-du-bois-louis-2027",
+      "name": "Trail du Bois Louis",
+      "city": "Aulnoy",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.8407,
+      "lng": 3.0951,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-19",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8779-trail-du-bois-louis",
+      "source": "https://protiming.fr/events/8779-trail-du-bois-louis",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-bois-louis-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 400,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bois-louis-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-bois-louis-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-06-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-merlettes-2027",
       "name": "Course/Trail des Merlettes",
       "city": "Querrieu",
@@ -24613,6 +26924,49 @@
           "id": "s-ty-trail-2027-5k",
           "name": "5 km",
           "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-06-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-4-piliers-2027",
+      "name": "Trail des 4 Piliers",
+      "city": "La Queue-les-Yvelines",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.8056,
+      "lng": 1.7647,
+      "coordsApprox": true,
+      "startDate": "2027-06-20",
+      "endDate": "2027-06-20",
+      "status": "annoncé",
+      "website": "https://asbyvelines.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-des-4-piliers-2027-44k",
+          "name": "44 km",
+          "distanceKm": 44,
+          "elevationGain": 570,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-4-piliers-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": null,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-4-piliers-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
           "elevationGain": null,
           "date": "2027-06-20",
           "gpx": null
@@ -27404,6 +29758,76 @@
       ]
     },
     {
+      "id": "qbrc-quelques-bonnes-raisons-de-courir-2027",
+      "name": "QBRC - Quelques Bonnes Raisons de Courir",
+      "city": "Viroflay",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.7997,
+      "lng": 2.1732,
+      "coordsApprox": true,
+      "startDate": "2027-08-29",
+      "endDate": "2027-08-29",
+      "status": "annoncé",
+      "website": "https://viroflayrunningtrail.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "qbrc-quelques-bonnes-raisons-de-courir-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 400,
+          "date": "2027-08-29",
+          "gpx": null
+        },
+        {
+          "id": "qbrc-quelques-bonnes-raisons-de-courir-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-08-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-bourron-marlotte-2027",
+      "name": "Trail de Bourron-Marlotte",
+      "city": "Bourron-Marlotte",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.3408,
+      "lng": 2.7088,
+      "coordsApprox": true,
+      "startDate": "2027-08-29",
+      "endDate": "2027-08-29",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-de-bourron-marlotte-2027-23k",
+          "name": "23,5 km",
+          "distanceKm": 23.5,
+          "elevationGain": 730,
+          "date": "2027-08-29",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-bourron-marlotte-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-08-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-jarri-hard-2027",
       "name": "La Jarri'Hard",
       "city": "Jarrie",
@@ -27482,6 +29906,33 @@
       ]
     },
     {
+      "id": "les-foulees-de-la-foret-de-breviande-2027",
+      "name": "Les Foulées de la Forêt de Bréviande",
+      "city": "Cesson",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.5627,
+      "lng": 2.6025,
+      "coordsApprox": true,
+      "startDate": "2027-09-05",
+      "endDate": "2027-09-05",
+      "status": "confirmé",
+      "website": "https://www.klikego.com/inscription/les-foulees-de-la-foret-de-breviande-2027/running-course-a-pied/1430291346020-14",
+      "source": "https://www.klikego.com/inscription/les-foulees-de-la-foret-de-breviande-2027/running-course-a-pied/1430291346020-14",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "les-foulees-de-la-foret-de-breviande-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-09-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-margeride-2027",
       "name": "Trail Margeride",
       "city": "Le Malzieu-Ville",
@@ -27529,6 +29980,49 @@
           "distanceKm": 10,
           "elevationGain": 250,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-pays-de-sully-2027",
+      "name": "Trail du Pays de Sully",
+      "city": "Rosny-sur-Seine",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 49.001,
+      "lng": 1.6319,
+      "coordsApprox": true,
+      "startDate": "2027-09-12",
+      "endDate": "2027-09-12",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-pays-de-sully-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 850,
+          "date": "2027-09-12",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-de-sully-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": null,
+          "date": "2027-09-12",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-de-sully-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-09-12",
           "gpx": null
         }
       ]
@@ -28151,6 +30645,49 @@
       ]
     },
     {
+      "id": "trail-des-2-buttes-2027",
+      "name": "Trail des 2 Buttes",
+      "city": "Marines",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 49.1451,
+      "lng": 1.9832,
+      "coordsApprox": true,
+      "startDate": "2027-09-26",
+      "endDate": "2027-09-26",
+      "status": "confirmé",
+      "website": "https://traildes2buttes.wixsite.com/traildes2buttes",
+      "source": "https://traildes2buttes.wixsite.com/traildes2buttes",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-des-2-buttes-2027-26k",
+          "name": "26,5 km",
+          "distanceKm": 26.5,
+          "elevationGain": 610,
+          "date": "2027-09-26",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-2-buttes-2027-16k",
+          "name": "16,7 km",
+          "distanceKm": 16.7,
+          "elevationGain": null,
+          "date": "2027-09-26",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-2-buttes-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 300,
+          "date": "2027-09-26",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "100-miles-pyrenees-mediterranee-2027",
       "name": "100 Miles Pyrénées Méditerranée",
       "city": "Bolquère",
@@ -28431,6 +30968,33 @@
       ]
     },
     {
+      "id": "trail-de-barbizon-2027",
+      "name": "Trail de Barbizon",
+      "city": "Barbizon",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.4431,
+      "lng": 2.6101,
+      "coordsApprox": true,
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-03",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-de-barbizon-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-saint-didier-2027",
       "name": "Trail de Saint-Didier « Jacques Silvain »",
       "city": "Saint-Didier",
@@ -28482,6 +31046,49 @@
       ]
     },
     {
+      "id": "trail-des-hauteurs-2027",
+      "name": "Trail des Hauteurs",
+      "city": "Romainville",
+      "region": "Île-de-France",
+      "department": "Seine-Saint-Denis",
+      "country": "France",
+      "lat": 48.8856,
+      "lng": 2.4348,
+      "coordsApprox": true,
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-03",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8799-trail-des-hauteurs",
+      "source": "https://protiming.fr/events/8799-trail-des-hauteurs",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-des-hauteurs-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-hauteurs-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-hauteurs-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-petites-pyrenees-2027",
       "name": "Trail des Petites Pyrénées",
       "city": "Arnaud-Guilhem",
@@ -28519,6 +31126,49 @@
           "name": "La Débouleuse 12 km",
           "distanceKm": 12,
           "elevationGain": 260,
+          "date": "2027-10-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-soldat-de-la-marne-2027",
+      "name": "Trail du Soldat de la Marne",
+      "city": "Meaux",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.9584,
+      "lng": 2.878,
+      "coordsApprox": true,
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-03",
+      "status": "confirmé",
+      "website": "https://protiming.fr/events/8828-trail-du-soldat-de-la-marne",
+      "source": "https://protiming.fr/events/8828-trail-du-soldat-de-la-marne",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-du-soldat-de-la-marne-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 800,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-soldat-de-la-marne-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-10-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-soldat-de-la-marne-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
           "date": "2027-10-03",
           "gpx": null
         }
@@ -28688,6 +31338,41 @@
           "distanceKm": 11,
           "elevationGain": 400,
           "date": "2027-10-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "lyrican-trail-2027",
+      "name": "Lyrican'Trail",
+      "city": "Larchant",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.2841,
+      "lng": 2.5977,
+      "coordsApprox": true,
+      "startDate": "2027-10-10",
+      "endDate": "2027-10-10",
+      "status": "annoncé",
+      "website": "http://www.larchantanimation.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "lyrican-trail-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-10-10",
+          "gpx": null
+        },
+        {
+          "id": "lyrican-trail-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-10-10",
           "gpx": null
         }
       ]
@@ -29233,6 +31918,41 @@
       ]
     },
     {
+      "id": "course-nocturne-des-flambeaux-2027",
+      "name": "Course Nocturne des Flambeaux",
+      "city": "Montfort-l'Amaury",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.778,
+      "lng": 1.8089,
+      "coordsApprox": true,
+      "startDate": "2027-11-13",
+      "endDate": "2027-11-13",
+      "status": "annoncé",
+      "website": "https://www.aesn78.com/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "course-nocturne-des-flambeaux-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 450,
+          "date": "2027-11-13",
+          "gpx": null
+        },
+        {
+          "id": "course-nocturne-des-flambeaux-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-11-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "even-trail-2027",
       "name": "Even Trail",
       "city": "Monts",
@@ -29275,6 +31995,33 @@
           "name": "6,5 km",
           "distanceKm": 6.5,
           "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-nocturne-du-lievre-et-la-tortue-2027",
+      "name": "La Nocturne du Lièvre et la Tortue",
+      "city": "Maisse",
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "country": "France",
+      "lat": 48.3944,
+      "lng": 2.3766,
+      "coordsApprox": true,
+      "startDate": "2027-11-20",
+      "endDate": "2027-11-20",
+      "status": "annoncé",
+      "website": "https://www.lievretortue.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "la-nocturne-du-lievre-et-la-tortue-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": 500,
+          "date": "2027-11-20",
           "gpx": null
         }
       ]
@@ -29388,6 +32135,189 @@
           "distanceKm": 6,
           "elevationGain": null,
           "date": "2027-11-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "choco-trail-d-hardricourt-2027",
+      "name": "Choco Trail d'Hardricourt",
+      "city": "Hardricourt",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 49.0077,
+      "lng": 1.8942,
+      "coordsApprox": true,
+      "startDate": "2027-12-04",
+      "endDate": "2027-12-05",
+      "status": "confirmé",
+      "website": "https://trinosaurelesmureaux.com/chocotrail/",
+      "source": "https://trinosaurelesmureaux.com/chocotrail/",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "choco-trail-d-hardricourt-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 800,
+          "date": "2027-12-05",
+          "gpx": null
+        },
+        {
+          "id": "choco-trail-d-hardricourt-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 360,
+          "date": "2027-12-05",
+          "gpx": null
+        },
+        {
+          "id": "choco-trail-d-hardricourt-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 200,
+          "date": "2027-12-05",
+          "gpx": null
+        },
+        {
+          "id": "choco-trail-d-hardricourt-2027-12k",
+          "name": "12 km nocturne",
+          "distanceKm": 12,
+          "elevationGain": 130,
+          "date": "2027-12-04",
+          "gpx": null
+        },
+        {
+          "id": "choco-trail-d-hardricourt-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 100,
+          "date": "2027-12-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-les-40-bosses-2027",
+      "name": "Trail Les 40 Bosses",
+      "city": "Saint-Leu-la-Forêt",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "country": "France",
+      "lat": 49.019,
+      "lng": 2.2439,
+      "coordsApprox": true,
+      "startDate": "2027-12-04",
+      "endDate": "2027-12-04",
+      "status": "annoncé",
+      "website": "https://les40bosses.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-les-40-bosses-2027-120k",
+          "name": "120 km",
+          "distanceKm": 120,
+          "elevationGain": 4900,
+          "gpx": null
+        },
+        {
+          "id": "trail-les-40-bosses-2027-75k",
+          "name": "75 km",
+          "distanceKm": 75,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-les-40-bosses-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-les-40-bosses-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-les-40-bosses-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-arpents-2027",
+      "name": "Trail des Arpents",
+      "city": "Le Perray-en-Yvelines",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "country": "France",
+      "lat": 48.6945,
+      "lng": 1.8545,
+      "coordsApprox": true,
+      "startDate": "2027-12-05",
+      "endDate": "2027-12-05",
+      "status": "annoncé",
+      "website": "https://traildesarpents.fr/",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "trail-des-arpents-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 800,
+          "date": "2027-12-05",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-arpents-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-12-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "l-armentieroise-by-night-la-grande-ourcq-2027",
+      "name": "L'Armentiéroise by Night - La Grande Ourcq",
+      "city": "Armentières-en-Brie",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "country": "France",
+      "lat": 48.9778,
+      "lng": 3.0217,
+      "coordsApprox": true,
+      "startDate": "2027-12-11",
+      "endDate": "2027-12-11",
+      "status": "annoncé",
+      "website": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "source": "https://www.cdchs78.org/Calendrierold.php?cpt=0&date=%25&deb=0&depart=%25&fin=15&label=REG&tritype=4&typ=rt",
+      "lastVerified": "2026-12-27",
+      "races": [
+        {
+          "id": "l-armentieroise-by-night-la-grande-ourcq-2027-65k",
+          "name": "65 km",
+          "distanceKm": 65,
+          "elevationGain": 1000,
+          "date": "2027-12-11",
+          "gpx": null
+        },
+        {
+          "id": "l-armentieroise-by-night-la-grande-ourcq-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": null,
+          "date": "2027-12-11",
           "gpx": null
         }
       ]

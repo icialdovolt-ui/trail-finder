@@ -2,6 +2,29 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-27 — France – Île-de-France (zone 12)
+
+- Passage du dimanche (phase d'amorçage) : passage France seul. Un seul événement de cette zone était déjà en base (EcoTrail Paris, vérifié le 14/12) : pas de revérification nécessaire.
+- Découverte : calendrier des courses hors stade d'Île-de-France tenu par la commission départementale des Yvelines (CDCHS 78, instance de la FFA), où les organisateurs déclarent leurs courses (70 trails sur une page), agenda u-Trail (6 pages de liste et 17 fiches, délai de 3 s respecté), recherche Klikego par département, ProTiming (listes trail), Adeorun et 2 recherches web. Vérification sur les sites de 40 organisateurs environ et les fiches ProTiming, Klikego et Adeorun. Environ 150 pages consultées, au plafond de 150. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 78 événements**, 186 parcours (Seine-et-Marne 26, Yvelines 24, Val-d'Oise 10, Essonne 9, Hauts-de-Seine 4, Paris 2, Val-de-Marne 2, Seine-Saint-Denis 1). Dont MaxiCross, 2T2M, La Diagonale des Yvelines, Trail des Coteaux de Guerville, Trails de la Brie des Morin, La Chevauchée de Marly (1re édition), Ramboli'Trail, Trail Les 40 Bosses. **Mises à jour : 0. Annulations : 0.** 1 événement passé archivé par la validation.
+- **Statuts :** 42 « confirmé » (date 2027 publiée par l'organisateur ou sa billetterie) et 36 « annoncé » (date lue seulement sur le calendrier CDCHS 78). Pour 6 des « confirmé », la date vient du site de l'organisateur, mais les distances viennent du calendrier : La Sagittaire, L'Hivernale, Forever Run, Méran'Trail, LFC Trail, Trail du Vieux Lavoir.
+- **GPX récupérés : 8** (Trail Bleu : 6, 15 et 25 km ; Trails de la Brie des Morin : 10,7, 25,5, 40,2 et 60 km ; L'Hivernale : 12 km), publiés par les organisateurs. Les tracés de Carrières-sous-Poissy existent (édition 2026), mais sous `/documents` de Klikego, interdit par robots.txt.
+- Sites inaccessibles : x-trail.run et traildesmarcassins.org (injoignables) ; pays-nemours-running-trail.fr, pays-dourdan-athletisme.jimdosite.com et la page HelloAsso des Escapades du Perray (403) ; Grand Paris Sud, pour les Runs de Sénart (418) ; page du Dark Trail sur cose-athle.fr (404).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 donnée par u-Trail, non vérifiée chez l'organisateur : Foulées Saint-Briçoise (09/05), La Marollaise (22/05), Les dix Bornes de la Saint Médard (05/06), Foulées d'Orgerus et Foulées du Moulin de Breuillet (06/06), Le Castor Fou (12/06), Le Tacot et la Renarde (11/09).
+  - Pas de date 2027 officielle trouvée : Ultra Trail du Pays de Fontainebleau, Trail des Garennes, Trail de l'Aubetin, Ultra 93, La Cavalcade de Poigny, Trail des Lavoirs, Trail des Cerfs (remplacé par le Trail des Tours sur le site de l'AESN 78, date 2027 non lue), Trail des Balcons de la Seine, Urban Trail de Cergy-Pontoise, Impérial Trail, Festival des 3 Forêts, Trail des Sources de l'Yvette, Urban Trail de la Butte Montmartre, Trail de L'Isle-Adam, Trail des 7 Hameaux, EcoTrail Paris automne, Trail Malassis Tour, Trail 109…
+  - Exclus : formats en boucles, en durée ou en relais (Diodurun, Broken Race, Backyard77, Backyard Jablines, Défi 24H de Marcoussis, Endurance Backyard de Taverny, La Répétition de la Foulée Verte de Clamart), obstacles (Spartan Race), route (Foulées de Bussy), marches, relais, courses enfants, moins de 5 km.
+- **À vérifier à la main :**
+  - Trail du Josas : 14/03 selon le calendrier CDCHS (retenu), 27/03 « à confirmer » selon u-Trail. Rev7 Trail : 21/03 (retenu), 14/03 « à confirmer » selon u-Trail. Trail du Château de Dourdan : 30/05 (retenu), 23/05 « à confirmer » selon u-Trail.
+  - 2T2M : le site écrit « samedi 27 mars » puis « dimanche 28 mars » dans ses titres, mais « samedi 26 mars » et « dimanche 27 mars » dans le détail ; 27 et 28 mars retenus (jours exacts en 2027).
+  - Trail des Portes du Vexin : 830 m de D+ déclarés (retenus), 780 m dans le texte. Trail de l'Orangerie : 43 km sur le site (retenu), 41 km au calendrier.
+  - Trails de la Brie des Morin et Trail du Soldat de la Marne : distances de l'organisateur ou de ProTiming retenues, un peu différentes du calendrier CDCHS.
+  - Les Arcades de l'Aqueduc : 23 et 12 km sur le site (retenus), 23,3 et 13 km au calendrier ; D+ du calendrier.
+  - La Diagonale des Yvelines : un départ par distance (Breuil-Bois-Robert, Béhoust, étangs de Hollande, Rochefort) ; coordonnées de Rochefort-en-Yvelines, arrivée commune.
+  - Trail Les 40 Bosses : le jour de chaque course n'est pas renseigné, seule la date du 4 décembre figure au calendrier (certaines courses peuvent avoir lieu le 5). Le site est encore sur l'édition 2026.
+  - Le D+ n'est donné au calendrier que pour la course principale ; il est laissé vide pour les autres distances.
+  - Coordonnées des mairies (approximatives) pour toutes les courses, sauf Trail Bleu, Brie des Morin et L'Hivernale (départ du GPX).
+
 ## 2026-12-26 — France – Normandie et Hauts-de-France (zone 11)
 
 - Passage du samedi (phase d'amorçage) : passage France seul. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
