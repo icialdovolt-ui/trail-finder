@@ -2,6 +2,26 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-28 — groupe 2 : Belgique, Luxembourg, Allemagne, Pays-Bas (+ Suisse et Italie, pays prioritaires)
+
+- Passage Europe du lundi, après le passage France (zone 13). 9 recherches web et environ 50 pages consultées (plafond d'une soixantaine). Toutes les sources retenues sont des sites d'organisateurs, dont trailrun.be pour la Belgique et les Pays-Bas.
+- Revérification : aucun événement hors France dans les 90 prochains jours n'a de `lastVerified` de plus de 30 jours.
+- **Ajouts : 22 événements**, 98 parcours, sous l'objectif de 30 à 40 (plafond de pages presque atteint, plusieurs sites injoignables) : Belgique 9 (Trail De Schorre, Kluisberg Trail, North C Trail, La Merveilleuse, Trail de Chimay, Entre-Deux-Monts Wine Trail, Trail Godefroy Bouillon Summer, Trail de l'Ours, Trail des Fantômes), Suisse 4 (Wildstrubel by UTMB, Davos X-Trails, Klewenalp-Trail, SwissPeaks Trail), Allemagne 4 (Ultratrail Fränkische Schweiz, Mountainman Nesselwang et Reit im Winkl, Rennsteiglauf), Italie 3 (Monte Rosa Walserwaeg by UTMB, Garda Trentino Trail, DoloMyths Run), Pays-Bas 1 (Drielandenpunt Trail), Luxembourg 1 (Waletrail). **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 0.** Aucun tracé 2027 repéré sur les pages lues ; ceux de Maremontana (2026) sont publiés, mais la date 2027 ne l'est pas.
+- Statut « annoncé » : Waletrail (l'organisateur précise que les distances ne sont pas encore validées), Trail des Fantômes et Entre-Deux-Monts Wine Trail (inscriptions pas encore ouvertes).
+- Sites inaccessibles (adresses parfois supposées) : gtlc.lu, schnalstal-alpinetrail.com, traildesfantomes.be, thorberg-trail.ch, heidelbergtrailmarathon.de, trailmarathon-wiedtal.de, naturrun.lu, trailduogliastra.it, limoneextreme.com ; certificat invalide pour hollandsduintrail.nl ; redirection en boucle pour zugspitz.utmb.world et puglia.utmb.world.
+- Non ajoutés, à revoir :
+  - Date 2027 officielle, distances non lues ou non publiées : Zugspitz Ultra Trail (17-20/06), Trail Run Jenaz (12/06, de 19 à 66 km), Trail Run Aeschiried (22/08), Trail Run Einsiedeln (17/10), Sciacchetrail (19-21/03, 47 km, lieu de départ non lu), Trail de Dinant Summer (24-25/07, 8 distances de 12 à 80 km), Trail d'Orval Muno (21/08, 5 distances de 13 à 53 km), Kemmelberg Trail (04/09), Trail Festival du Barrage (18/09), Meerdaalwoud Trail (18-19/12).
+  - Date dans des calendriers seulement : Hollands Duin Trail (20/03), Schnalstal Alpine Trail (29-31/07), Thorberg-Trail (13/03), Waldbreitbach (13/03), NATUR'RUN Berlé (14/03), Berdorfer Laf (19/06), DKV Urban Trail (avril), Mountainman Großarltal (Autriche, 28/08).
+  - Exclus : Winterloop Reit im Winkl et GTLC Backyard (boucles), Liberation Trail (étapes en Normandie), stage run de Berchtesgaden (étapes), Swiss Snow Walk & Run, courses jeunes, moins de 5 km.
+- **À vérifier à la main :**
+  - SwissPeaks : l'Odyssey de 643 km n'est pas saisi (le validateur refuse 500 km et plus) ; Le Bouveret est retenu comme lieu, les départs varient selon les courses et n'ont pas été lus.
+  - Klewenalp-Trail : le texte cite encore T40 et T31 ; distances T43, T26 et T11 retenues. Davos X-Trails : jour de chaque course non renseigné.
+  - Rennsteiglauf : D+ non lus ; coordonnées de l'arrivée (Schmiedefeld), départs différents selon les courses. Wildstrubel : départs à Crans-Montana, Kandersteg, Adelboden, La Lenk ou Loèche-les-Bains.
+  - Trail des Fantômes : 8 distances annoncées, 7 lues ; jour de chaque course non renseigné. Entre-Deux-Monts : commune de Westouter supposée pour les coordonnées.
+  - Mountainman : D+ donnés comme des minimums (« 3 900+ »).
+  - Coordonnées : communes ou lieux de départ, approximatives partout.
+
 ## 2026-12-28 — France – Grand Est (zone 13)
 
 - Passage du lundi (phase d'amorçage), suivi du passage Europe. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.

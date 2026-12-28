@@ -1993,6 +1993,48 @@
       ]
     },
     {
+      "id": "trail-de-schorre-2027",
+      "name": "Trail De Schorre",
+      "city": "Boom",
+      "region": "Province d’Anvers",
+      "country": "Belgique",
+      "lat": 51.0874,
+      "lng": 4.3667,
+      "coordsApprox": true,
+      "startDate": "2027-01-17",
+      "endDate": "2027-01-17",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/wienerberger-trail-de-schorre/en",
+      "source": "https://trailrun.be/trailrunbe/wienerberger-trail-de-schorre/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-de-schorre-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": 190,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-schorre-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 140,
+          "date": "2027-01-17",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-schorre-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": 90,
+          "date": "2027-01-17",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-trilport-2027",
       "name": "Trail de Trilport",
       "city": "Trilport",
@@ -2952,6 +2994,72 @@
           "distanceKm": 7,
           "elevationGain": null,
           "date": "2027-01-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "drielandenpunt-trail-2027",
+      "name": "Drielandenpunt Trail",
+      "city": "Vaals",
+      "region": "Limbourg",
+      "country": "Pays-Bas",
+      "lat": 50.7551,
+      "lng": 6.0195,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/drielandenpunt-trail/en",
+      "source": "https://trailrun.be/trailrunbe/drielandenpunt-trail/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "drielandenpunt-trail-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 1717,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "drielandenpunt-trail-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1382,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "drielandenpunt-trail-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 1215,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "drielandenpunt-trail-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 880,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "drielandenpunt-trail-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 646,
+          "date": "2027-01-30",
+          "gpx": null
+        },
+        {
+          "id": "drielandenpunt-trail-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 345,
+          "date": "2027-01-31",
           "gpx": null
         }
       ]
@@ -6574,6 +6682,56 @@
       ]
     },
     {
+      "id": "kluisberg-trail-2027",
+      "name": "Kluisberg Trail",
+      "city": "Kluisbergen",
+      "region": "Flandre-Orientale",
+      "country": "Belgique",
+      "lat": 50.761,
+      "lng": 3.4914,
+      "coordsApprox": true,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/kluisberg-trail/en",
+      "source": "https://trailrun.be/trailrunbe/kluisberg-trail/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "kluisberg-trail-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 951,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "kluisberg-trail-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 737,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "kluisberg-trail-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 545,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "kluisberg-trail-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 393,
+          "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "eynavay-trail-2027",
       "name": "L'Eynavay Trail",
       "city": "Rochefort-du-Gard",
@@ -8799,6 +8957,56 @@
           "name": "11 km",
           "distanceKm": 11,
           "elevationGain": null,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "north-c-trail-2027",
+      "name": "North C Trail",
+      "city": "Koksijde",
+      "region": "Flandre-Occidentale",
+      "country": "Belgique",
+      "lat": 51.1188,
+      "lng": 2.6349,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/north-c-trail/en",
+      "source": "https://trailrun.be/trailrunbe/north-c-trail/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "north-c-trail-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 220,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "north-c-trail-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": 150,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "north-c-trail-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 120,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "north-c-trail-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 50,
           "date": "2027-03-07",
           "gpx": null
         }
@@ -17164,6 +17372,56 @@
       ]
     },
     {
+      "id": "la-merveilleuse-trail-de-dinant-2027",
+      "name": "La Merveilleuse - Trail de Dinant",
+      "city": "Dinant",
+      "region": "Namur",
+      "country": "Belgique",
+      "lat": 50.2592,
+      "lng": 4.9131,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://trailrun.be/les-trails-de-dinant/la-merveilleuse-trail-de-dinant/en",
+      "source": "https://trailrun.be/les-trails-de-dinant/la-merveilleuse-trail-de-dinant/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "la-merveilleuse-trail-de-dinant-2027-45k",
+          "name": "45 km",
+          "distanceKm": 45,
+          "elevationGain": 1115,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "la-merveilleuse-trail-de-dinant-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 850,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "la-merveilleuse-trail-de-dinant-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 519,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "la-merveilleuse-trail-de-dinant-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 346,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ronde-de-chateau-gombert-2027",
       "name": "La Ronde de Château Gombert",
       "city": "Marseille",
@@ -18929,6 +19187,56 @@
           "name": "9 km",
           "distanceKm": 9,
           "elevationGain": 300,
+          "date": "2027-04-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ultratrail-frankische-schweiz-2027",
+      "name": "Ultratrail Fränkische Schweiz",
+      "city": "Ebermannstadt",
+      "region": "Bavière",
+      "country": "Allemagne",
+      "lat": 49.7802,
+      "lng": 11.1875,
+      "coordsApprox": true,
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://www.ultratrail-fraenkische-schweiz.de/2026/09/18/ausschreibung-2027/",
+      "source": "https://www.ultratrail-fraenkische-schweiz.de/2026/09/18/ausschreibung-2027/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "ultratrail-frankische-schweiz-2027-100k",
+          "name": "100 km",
+          "distanceKm": 100,
+          "elevationGain": 3930,
+          "date": "2027-04-23",
+          "gpx": null
+        },
+        {
+          "id": "ultratrail-frankische-schweiz-2027-66k",
+          "name": "66 km",
+          "distanceKm": 66,
+          "elevationGain": 2750,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "ultratrail-frankische-schweiz-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": 1460,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "ultratrail-frankische-schweiz-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 580,
           "date": "2027-04-23",
           "gpx": null
         }
@@ -21953,6 +22261,64 @@
       ]
     },
     {
+      "id": "mountainman-nesselwang-2027",
+      "name": "Mountainman Nesselwang",
+      "city": "Nesselwang",
+      "region": "Bavière",
+      "country": "Allemagne",
+      "lat": 47.6219,
+      "lng": 10.5003,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://mountainman.de/trailrunning-events/alps/nesselwang/",
+      "source": "https://mountainman.de/trailrunning-events/alps/nesselwang/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "mountainman-nesselwang-2027-70k",
+          "name": "70 km",
+          "distanceKm": 70,
+          "elevationGain": 3900,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "mountainman-nesselwang-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 2750,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "mountainman-nesselwang-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": 2000,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "mountainman-nesselwang-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 1300,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "mountainman-nesselwang-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 800,
+          "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "perigord-grand-trail-2027",
       "name": "Périgord Grand Trail",
       "city": "Lalinde",
@@ -22066,6 +22432,56 @@
           "distanceKm": 18,
           "elevationGain": null,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-chimay-2027",
+      "name": "Trail de Chimay",
+      "city": "Chimay (Bourlers)",
+      "region": "Hainaut",
+      "country": "Belgique",
+      "lat": 50.0274,
+      "lng": 4.3413,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/trail-de-chimay/en",
+      "source": "https://trailrun.be/trailrunbe/trail-de-chimay/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-de-chimay-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 1382,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-chimay-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": 882,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-chimay-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 473,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-chimay-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 173,
+          "date": "2027-05-08",
           "gpx": null
         }
       ]
@@ -22668,6 +23084,64 @@
           "distanceKm": 10.5,
           "elevationGain": 400,
           "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "garda-trentino-trail-2027",
+      "name": "Garda Trentino Trail",
+      "city": "Arco",
+      "region": "Trentin-Haut-Adige",
+      "country": "Italie",
+      "lat": 45.9319,
+      "lng": 10.9172,
+      "coordsApprox": true,
+      "startDate": "2027-05-14",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.gardatrentinotrail.it/it-it/p/30/garda-trentino-trail-extra",
+      "source": "https://www.gardatrentinotrail.it/it-it/p/30/garda-trentino-trail-extra",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "garda-trentino-trail-2027-100k",
+          "name": "Garda Trentino Trail Extra",
+          "distanceKm": 100,
+          "elevationGain": 5800,
+          "date": "2027-05-14",
+          "gpx": null
+        },
+        {
+          "id": "garda-trentino-trail-2027-75k",
+          "name": "Garda Trentino Trail",
+          "distanceKm": 75,
+          "elevationGain": 4000,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "garda-trentino-trail-2027-44k",
+          "name": "Ledro Trail",
+          "distanceKm": 44,
+          "elevationGain": 2400,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "garda-trentino-trail-2027-30k",
+          "name": "Tenno Trail",
+          "distanceKm": 30,
+          "elevationGain": 1600,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "garda-trentino-trail-2027-12k",
+          "name": "Castle Run",
+          "distanceKm": 12,
+          "elevationGain": 770,
+          "date": "2027-05-16",
           "gpx": null
         }
       ]
@@ -24138,6 +24612,48 @@
       ]
     },
     {
+      "id": "gutsmuths-rennsteiglauf-2027",
+      "name": "GutsMuths-Rennsteiglauf",
+      "city": "Schmiedefeld am Rennsteig",
+      "region": "Thuringe",
+      "country": "Allemagne",
+      "lat": 50.6085,
+      "lng": 10.8145,
+      "coordsApprox": true,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "status": "confirmé",
+      "website": "https://rennsteiglauf.de/",
+      "source": "https://rennsteiglauf.de/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "gutsmuths-rennsteiglauf-2027-73-9k",
+          "name": "Supermarathon",
+          "distanceKm": 73.9,
+          "elevationGain": null,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "gutsmuths-rennsteiglauf-2027-42-2k",
+          "name": "Marathon",
+          "distanceKm": 42.2,
+          "elevationGain": null,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "gutsmuths-rennsteiglauf-2027-21-4k",
+          "name": "Semi-marathon",
+          "distanceKm": 21.4,
+          "elevationGain": null,
+          "date": "2027-05-22",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "kantatrail-2027",
       "name": "KantaTrail",
       "city": "Esquiule",
@@ -24456,6 +24972,56 @@
           "elevationGain": 600,
           "gpx": "data/gpx/vallespir-skyrace-2027-10k.gpx",
           "gpxSource": "https://9b6a9fbb-25da-486d-a64a-79cd81919875.filesusr.com/ugd/fc5ee5_e19b0bf539d34593a8306778faeaeb13.gpx?dn=trail_10km_officiel_2025-21462320-1748023523-796.gpx"
+        }
+      ]
+    },
+    {
+      "id": "waletrail-2027",
+      "name": "Waletrail",
+      "city": "Lipperscheid (Bourscheid)",
+      "region": "Diekirch",
+      "country": "Luxembourg",
+      "lat": 49.9173,
+      "lng": 6.0853,
+      "coordsApprox": true,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "status": "annoncé",
+      "website": "https://waletrail.lu/",
+      "source": "https://waletrail.lu/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "waletrail-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": null,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "waletrail-2027-23-5k",
+          "name": "23,5 km",
+          "distanceKm": 23.5,
+          "elevationGain": null,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "waletrail-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-05-22",
+          "gpx": null
+        },
+        {
+          "id": "waletrail-2027-5-9k",
+          "name": "5,9 km",
+          "distanceKm": 5.9,
+          "elevationGain": null,
+          "date": "2027-05-22",
+          "gpx": null
         }
       ]
     },
@@ -25440,6 +26006,48 @@
           "id": "dief-run-2027-6-5k",
           "name": "6,5 km",
           "distanceKm": 6.5,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "entre-deux-monts-wine-trail-2027",
+      "name": "Entre-Deux-Monts Wine Trail",
+      "city": "Heuvelland",
+      "region": "Flandre-Occidentale",
+      "country": "Belgique",
+      "lat": 50.7983,
+      "lng": 2.7463,
+      "coordsApprox": true,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "status": "annoncé",
+      "website": "https://trailrun.be/trailrunbe/heuvelland-entre-deux-monts-wine-trail/en",
+      "source": "https://trailrun.be/trailrunbe/heuvelland-entre-deux-monts-wine-trail/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "entre-deux-monts-wine-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        },
+        {
+          "id": "entre-deux-monts-wine-trail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        },
+        {
+          "id": "entre-deux-monts-wine-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-05-29",
           "gpx": null
@@ -26613,6 +27221,64 @@
           "name": "Bost'Express",
           "distanceKm": 11,
           "elevationGain": 750,
+          "date": "2027-06-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-godefroy-bouillon-summer-2027",
+      "name": "Trail Godefroy Bouillon Summer",
+      "city": "Bouillon",
+      "region": "Luxembourg (province)",
+      "country": "Belgique",
+      "lat": 49.7927,
+      "lng": 5.0653,
+      "coordsApprox": true,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-05",
+      "status": "confirmé",
+      "website": "https://trailrun.be/trailrunbe/trail-godefroy-bouillon-summer/en",
+      "source": "https://trailrun.be/trailrunbe/trail-godefroy-bouillon-summer/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-godefroy-bouillon-summer-2027-100k",
+          "name": "100 km",
+          "distanceKm": 100,
+          "elevationGain": 3164,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "trail-godefroy-bouillon-summer-2027-75k",
+          "name": "75 km",
+          "distanceKm": 75,
+          "elevationGain": 2532,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "trail-godefroy-bouillon-summer-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 1889,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "trail-godefroy-bouillon-summer-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 1233,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "trail-godefroy-bouillon-summer-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 764,
           "date": "2027-06-05",
           "gpx": null
         }
@@ -28524,6 +29190,56 @@
       ]
     },
     {
+      "id": "trail-de-l-ours-2027",
+      "name": "Trail de l'Ours",
+      "city": "Trois-Ponts (Wanne)",
+      "region": "Liège",
+      "country": "Belgique",
+      "lat": 50.3557,
+      "lng": 5.9214,
+      "coordsApprox": true,
+      "startDate": "2027-06-20",
+      "endDate": "2027-06-20",
+      "status": "confirmé",
+      "website": "https://trailrun.be/bearsports/trail-de-l-ours/en",
+      "source": "https://trailrun.be/bearsports/trail-de-l-ours/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-de-l-ours-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 1941,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-ours-2027-35k",
+          "name": "35 km",
+          "distanceKm": 35,
+          "elevationGain": 1422,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-ours-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 915,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-l-ours-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 316,
+          "date": "2027-06-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-4-piliers-2027",
       "name": "Trail des 4 Piliers",
       "city": "La Queue-les-Yvelines",
@@ -29925,6 +30641,40 @@
       ]
     },
     {
+      "id": "dolomyths-run-2027",
+      "name": "DoloMyths Run",
+      "city": "Canazei",
+      "region": "Trentin-Haut-Adige",
+      "country": "Italie",
+      "lat": 46.4769,
+      "lng": 11.7711,
+      "coordsApprox": true,
+      "startDate": "2027-07-09",
+      "endDate": "2027-07-11",
+      "status": "confirmé",
+      "website": "https://www.dolomythsrun.it/",
+      "source": "https://www.dolomythsrun.it/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "dolomyths-run-2027-42-5k",
+          "name": "Fassa Trail",
+          "distanceKm": 42.5,
+          "elevationGain": 2240,
+          "date": "2027-07-10",
+          "gpx": null
+        },
+        {
+          "id": "dolomyths-run-2027-22k",
+          "name": "SkyRace",
+          "distanceKm": 22,
+          "elevationGain": 1750,
+          "date": "2027-07-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-verbier-st-bernard-2027",
       "name": "Trail Verbier St-Bernard by UTMB",
       "city": "Verbier",
@@ -30163,6 +30913,64 @@
           "distanceKm": 24,
           "elevationGain": null,
           "date": "2027-07-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "monte-rosa-walserwaeg-by-utmb-2027",
+      "name": "Monte Rosa Walserwaeg by UTMB",
+      "city": "Gressoney-Saint-Jean",
+      "region": "Vallée d'Aoste",
+      "country": "Italie",
+      "lat": 45.7828,
+      "lng": 7.8315,
+      "coordsApprox": true,
+      "startDate": "2027-07-15",
+      "endDate": "2027-07-18",
+      "status": "confirmé",
+      "website": "https://mrww.utmb.world/fr",
+      "source": "https://mrww.utmb.world/fr",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "monte-rosa-walserwaeg-by-utmb-2027-120k",
+          "name": "Les sentiers des Valdôtains",
+          "distanceKm": 120,
+          "elevationGain": 8200,
+          "date": "2027-07-16",
+          "gpx": null
+        },
+        {
+          "id": "monte-rosa-walserwaeg-by-utmb-2027-82k",
+          "name": "Monte Rosa Trail",
+          "distanceKm": 82,
+          "elevationGain": 6300,
+          "date": "2027-07-16",
+          "gpx": null
+        },
+        {
+          "id": "monte-rosa-walserwaeg-by-utmb-2027-43k",
+          "name": "Walserwaeg Trail",
+          "distanceKm": 43,
+          "elevationGain": 3100,
+          "date": "2027-07-17",
+          "gpx": null
+        },
+        {
+          "id": "monte-rosa-walserwaeg-by-utmb-2027-35k",
+          "name": "Gressoney Lys Trail",
+          "distanceKm": 35,
+          "elevationGain": 1800,
+          "date": "2027-07-16",
+          "gpx": null
+        },
+        {
+          "id": "monte-rosa-walserwaeg-by-utmb-2027-15k",
+          "name": "Regina Margherita Trail",
+          "distanceKm": 15,
+          "elevationGain": 650,
+          "date": "2027-07-18",
           "gpx": null
         }
       ]
@@ -30751,6 +31559,59 @@
       ]
     },
     {
+      "id": "davos-x-trails-2027",
+      "name": "Davos X-Trails",
+      "city": "Davos",
+      "region": "Grisons",
+      "country": "Suisse",
+      "lat": 46.7962,
+      "lng": 9.8237,
+      "coordsApprox": true,
+      "startDate": "2027-07-23",
+      "endDate": "2027-07-24",
+      "status": "confirmé",
+      "website": "https://www.davosxtrails.ch/",
+      "source": "https://www.davosxtrails.ch/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "davos-x-trails-2027-68-37k",
+          "name": "Diamond",
+          "distanceKm": 68.37,
+          "elevationGain": 3309,
+          "gpx": null
+        },
+        {
+          "id": "davos-x-trails-2027-42-93k",
+          "name": "Gold",
+          "distanceKm": 42.93,
+          "elevationGain": 1711,
+          "gpx": null
+        },
+        {
+          "id": "davos-x-trails-2027-23-76k",
+          "name": "Silver",
+          "distanceKm": 23.76,
+          "elevationGain": 870,
+          "gpx": null
+        },
+        {
+          "id": "davos-x-trails-2027-9-27k",
+          "name": "Bronze",
+          "distanceKm": 9.27,
+          "elevationGain": 237,
+          "gpx": null
+        },
+        {
+          "id": "davos-x-trails-2027-6-94k",
+          "name": "Vertical",
+          "distanceKm": 6.94,
+          "elevationGain": 1080,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "coordsApprox": true,
       "lastVerified": "2026-12-21",
       "id": "comapedrosa-2027",
@@ -31278,6 +32139,115 @@
       ]
     },
     {
+      "id": "trail-des-fantomes-2027",
+      "name": "Trail des Fantômes",
+      "city": "La Roche-en-Ardenne (Nisramont)",
+      "region": "Luxembourg (province)",
+      "country": "Belgique",
+      "lat": 50.1354,
+      "lng": 5.6471,
+      "coordsApprox": true,
+      "startDate": "2027-08-07",
+      "endDate": "2027-08-08",
+      "status": "annoncé",
+      "website": "https://trailrun.be/trailrunbe/trail-des-fantomes/en",
+      "source": "https://trailrun.be/trailrunbe/trail-des-fantomes/en",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-fantomes-2027-72-9k",
+          "name": "72,9 km",
+          "distanceKm": 72.9,
+          "elevationGain": 2632,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-fantomes-2027-53-3k",
+          "name": "53,3 km",
+          "distanceKm": 53.3,
+          "elevationGain": 1860,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-fantomes-2027-34-8k",
+          "name": "34,8 km",
+          "distanceKm": 34.8,
+          "elevationGain": 1413,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-fantomes-2027-24-9k",
+          "name": "24,9 km",
+          "distanceKm": 24.9,
+          "elevationGain": 975,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-fantomes-2027-22-9k",
+          "name": "22,9 km",
+          "distanceKm": 22.9,
+          "elevationGain": 858,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-fantomes-2027-16-9k",
+          "name": "16,9 km",
+          "distanceKm": 16.9,
+          "elevationGain": 693,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-fantomes-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 485,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "klewenalp-trail-2027",
+      "name": "Klewenalp-Trail",
+      "city": "Beckenried (Klewenalp)",
+      "region": "Nidwald",
+      "country": "Suisse",
+      "lat": 46.9391,
+      "lng": 8.4742,
+      "coordsApprox": true,
+      "startDate": "2027-08-08",
+      "endDate": "2027-08-08",
+      "status": "confirmé",
+      "website": "https://klewenalptrail.ch/",
+      "source": "https://klewenalptrail.ch/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "klewenalp-trail-2027-43k",
+          "name": "T43",
+          "distanceKm": 43,
+          "elevationGain": 2849,
+          "date": "2027-08-08",
+          "gpx": null
+        },
+        {
+          "id": "klewenalp-trail-2027-26k",
+          "name": "T26",
+          "distanceKm": 26,
+          "elevationGain": 1641,
+          "date": "2027-08-08",
+          "gpx": null
+        },
+        {
+          "id": "klewenalp-trail-2027-11k",
+          "name": "T11",
+          "distanceKm": 11,
+          "elevationGain": 617,
+          "date": "2027-08-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "challenge-du-montcalm-2027",
       "name": "Challenge du Montcalm",
       "city": "Auzat",
@@ -31596,6 +32566,80 @@
           "distanceKm": 60,
           "elevationGain": 3500,
           "date": "2027-08-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "swisspeaks-trail-2027",
+      "name": "SwissPeaks Trail",
+      "city": "Le Bouveret",
+      "region": "Valais",
+      "country": "Suisse",
+      "lat": 46.3829,
+      "lng": 6.854,
+      "coordsApprox": true,
+      "startDate": "2027-08-24",
+      "endDate": "2027-09-05",
+      "status": "confirmé",
+      "website": "https://swisspeaks.ch/lescourses/",
+      "source": "https://swisspeaks.ch/lescourses/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "swisspeaks-trail-2027-397k",
+          "name": "Legend",
+          "distanceKm": 397,
+          "elevationGain": 27530,
+          "date": "2027-08-29",
+          "gpx": null
+        },
+        {
+          "id": "swisspeaks-trail-2027-168k",
+          "name": "100 Miles",
+          "distanceKm": 168,
+          "elevationGain": 10990,
+          "date": "2027-09-02",
+          "gpx": null
+        },
+        {
+          "id": "swisspeaks-trail-2027-101k",
+          "name": "Ultra",
+          "distanceKm": 101,
+          "elevationGain": 6000,
+          "date": "2027-09-02",
+          "gpx": null
+        },
+        {
+          "id": "swisspeaks-trail-2027-72-6k",
+          "name": "Challenge",
+          "distanceKm": 72.6,
+          "elevationGain": 4387,
+          "date": "2027-09-04",
+          "gpx": null
+        },
+        {
+          "id": "swisspeaks-trail-2027-45-9k",
+          "name": "Marathon",
+          "distanceKm": 45.9,
+          "elevationGain": 2480,
+          "date": "2027-09-04",
+          "gpx": null
+        },
+        {
+          "id": "swisspeaks-trail-2027-21k",
+          "name": "Semi-marathon",
+          "distanceKm": 21,
+          "elevationGain": 990,
+          "date": "2027-09-05",
+          "gpx": null
+        },
+        {
+          "id": "swisspeaks-trail-2027-10k",
+          "name": "Discovery",
+          "distanceKm": 10,
+          "elevationGain": 260,
+          "date": "2027-09-03",
           "gpx": null
         }
       ]
@@ -31959,6 +33003,72 @@
           "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-09-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "wildstrubel-by-utmb-2027",
+      "name": "Wildstrubel by UTMB",
+      "city": "Crans-Montana",
+      "region": "Valais",
+      "country": "Suisse",
+      "lat": 46.3069,
+      "lng": 7.469,
+      "coordsApprox": true,
+      "startDate": "2027-09-09",
+      "endDate": "2027-09-12",
+      "status": "confirmé",
+      "website": "https://wildstrubel.utmb.world/fr",
+      "source": "https://wildstrubel.utmb.world/fr",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "wildstrubel-by-utmb-2027-113k",
+          "name": "Wild 110",
+          "distanceKm": 113,
+          "elevationGain": 6600,
+          "date": "2027-09-10",
+          "gpx": null
+        },
+        {
+          "id": "wildstrubel-by-utmb-2027-72k",
+          "name": "Wild 70 (Kandersteg)",
+          "distanceKm": 72,
+          "elevationGain": 4600,
+          "date": "2027-09-10",
+          "gpx": null
+        },
+        {
+          "id": "wildstrubel-by-utmb-2027-55k",
+          "name": "Wild 55 (Adelboden)",
+          "distanceKm": 55,
+          "elevationGain": 3300,
+          "date": "2027-09-11",
+          "gpx": null
+        },
+        {
+          "id": "wildstrubel-by-utmb-2027-41k",
+          "name": "Wild Glacier Marathon (Lenk)",
+          "distanceKm": 41,
+          "elevationGain": 2500,
+          "date": "2027-09-10",
+          "gpx": null
+        },
+        {
+          "id": "wildstrubel-by-utmb-2027-26k",
+          "name": "Wild 25 (Loèche-les-Bains)",
+          "distanceKm": 26,
+          "elevationGain": 1200,
+          "date": "2027-09-12",
+          "gpx": null
+        },
+        {
+          "id": "wildstrubel-by-utmb-2027-10k",
+          "name": "Wild 10",
+          "distanceKm": 10,
+          "elevationGain": 500,
+          "date": "2027-09-11",
           "gpx": null
         }
       ]
@@ -32464,6 +33574,64 @@
           "name": "Course des Corons de Camargue 12 km",
           "distanceKm": 12,
           "elevationGain": null,
+          "date": "2027-09-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "mountainman-reit-im-winkl-2027",
+      "name": "Mountainman Reit im Winkl",
+      "city": "Reit im Winkl",
+      "region": "Bavière",
+      "country": "Allemagne",
+      "lat": 47.6672,
+      "lng": 12.5257,
+      "coordsApprox": true,
+      "startDate": "2027-09-25",
+      "endDate": "2027-09-25",
+      "status": "confirmé",
+      "website": "https://mountainman.de/trailrunning-events/alps/reit-im-winkl/",
+      "source": "https://mountainman.de/trailrunning-events/alps/reit-im-winkl/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "mountainman-reit-im-winkl-2027-73k",
+          "name": "73 km",
+          "distanceKm": 73,
+          "elevationGain": 3200,
+          "date": "2027-09-25",
+          "gpx": null
+        },
+        {
+          "id": "mountainman-reit-im-winkl-2027-52k",
+          "name": "52 km",
+          "distanceKm": 52,
+          "elevationGain": 2000,
+          "date": "2027-09-25",
+          "gpx": null
+        },
+        {
+          "id": "mountainman-reit-im-winkl-2027-40k",
+          "name": "40 km",
+          "distanceKm": 40,
+          "elevationGain": 1500,
+          "date": "2027-09-25",
+          "gpx": null
+        },
+        {
+          "id": "mountainman-reit-im-winkl-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 900,
+          "date": "2027-09-25",
+          "gpx": null
+        },
+        {
+          "id": "mountainman-reit-im-winkl-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 300,
           "date": "2027-09-25",
           "gpx": null
         }
