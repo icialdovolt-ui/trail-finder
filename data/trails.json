@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "events": [
     {
       "id": "christmas-run-2026",
@@ -32,6 +32,33 @@
           "distanceKm": 8,
           "elevationGain": null,
           "date": "2026-12-26",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "tetrail-decouve-2027",
+      "name": "Tétrail Découve",
+      "city": "Aubure",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.1976,
+      "lng": 7.2213,
+      "coordsApprox": true,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "status": "confirmé",
+      "website": "https://www.sporkrono.fr/courses/2293238706/tetrail-decuve/",
+      "source": "https://www.sporkrono.fr/courses/2293238706/tetrail-decuve/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "tetrail-decouve-2027-9-5k",
+          "name": "9,5 km",
+          "distanceKm": 9.5,
+          "elevationGain": null,
+          "date": "2027-01-02",
           "gpx": null
         }
       ]
@@ -719,6 +746,41 @@
           "id": "trail-de-beaumont-x-trail-run-2027-15k",
           "name": "15 km",
           "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-galette-chaumont-2027",
+      "name": "Trail de la Galette (Chaumont)",
+      "city": "Chaumont",
+      "region": "Grand Est",
+      "department": "Haute-Marne",
+      "country": "France",
+      "lat": 48.111,
+      "lng": 5.1395,
+      "coordsApprox": true,
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "status": "confirmé",
+      "website": "https://chronopro.net/produit/trail-de-la-galette-2027/",
+      "source": "https://chronopro.net/produit/trail-de-la-galette-2027/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-de-la-galette-chaumont-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-galette-chaumont-2027-7-5k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
           "elevationGain": null,
           "date": "2027-01-10",
           "gpx": null
@@ -4210,6 +4272,41 @@
       ]
     },
     {
+      "id": "trail-des-casemates-2027",
+      "name": "Trail des Casemates",
+      "city": "Dangolsheim",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.5722,
+      "lng": 7.4664,
+      "coordsApprox": true,
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "status": "confirmé",
+      "website": "https://trail-des-casemates.fr/",
+      "source": "https://www.sporkrono.fr/courses/2176193668/trail-des-casemates/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-casemates-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 500,
+          "date": "2027-02-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-casemates-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 900,
+          "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-lucioles-2027",
       "name": "Trail des Lucioles",
       "city": "Riotord",
@@ -5205,6 +5302,57 @@
           "distanceKm": 10,
           "elevationGain": 120,
           "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "aymon-trail-2027",
+      "name": "Aymon Trail",
+      "city": "Bogny-sur-Meuse",
+      "region": "Grand Est",
+      "department": "Ardennes",
+      "country": "France",
+      "lat": 49.8553,
+      "lng": 4.7658,
+      "coordsApprox": true,
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://aymontrail.com/",
+      "source": "https://aymontrail.com/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "aymon-trail-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 2024,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "aymon-trail-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": 1600,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "aymon-trail-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 800,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "aymon-trail-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 700,
+          "date": "2027-02-13",
           "gpx": null
         }
       ]
@@ -6711,6 +6859,49 @@
       ]
     },
     {
+      "id": "trail-hivernal-de-la-moselotte-2027",
+      "name": "Trail Hivernal de la Moselotte",
+      "city": "Cornimont",
+      "region": "Grand Est",
+      "department": "Vosges",
+      "country": "France",
+      "lat": 47.9633,
+      "lng": 6.838,
+      "coordsApprox": true,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "status": "confirmé",
+      "website": "https://www.couriraveclecohm.com/trail-hivernal-de-la-moselotte/",
+      "source": "https://www.sporkrono.fr/courses/344676082/trail-hivernal-de-la-moselotte/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-hivernal-de-la-moselotte-2027-38k",
+          "name": "38 km",
+          "distanceKm": 38,
+          "elevationGain": 1800,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-hivernal-de-la-moselotte-2027-28k",
+          "name": "28 km",
+          "distanceKm": 28,
+          "elevationGain": 1400,
+          "date": "2027-02-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-hivernal-de-la-moselotte-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 700,
+          "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-in-simorre-2027",
       "name": "Trail in Simorre",
       "city": "Simorre",
@@ -7224,6 +7415,49 @@
           "name": "Course nature 12 km",
           "distanceKm": 12,
           "elevationGain": 530,
+          "date": "2027-02-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-terre-de-feu-2027",
+      "name": "Trail Terre de Feu",
+      "city": "Turckheim",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.0874,
+      "lng": 7.278,
+      "coordsApprox": true,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://www.colmartrailaventures.fr/",
+      "source": "https://www.sporkrono.fr/courses/334767362/trail-terre-de-feu/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-terre-de-feu-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 1400,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-terre-de-feu-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 950,
+          "date": "2027-02-28",
+          "gpx": null
+        },
+        {
+          "id": "trail-terre-de-feu-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 600,
           "date": "2027-02-28",
           "gpx": null
         }
@@ -8181,6 +8415,49 @@
       ]
     },
     {
+      "id": "trail-du-vieil-armand-2027",
+      "name": "Trail du Vieil Armand",
+      "city": "Wuenheim",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.8736,
+      "lng": 7.2071,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "status": "confirmé",
+      "website": "https://www.trailduvieilarmand.fr/",
+      "source": "https://www.sporkrono.fr/courses/270539283/trail-du-vieil-armand/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-vieil-armand-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 1100,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vieil-armand-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 500,
+          "date": "2027-03-06",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-vieil-armand-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 170,
+          "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-sud-touraine-2027",
       "name": "Trail Sud Touraine",
       "city": "Chambon",
@@ -8931,6 +9208,49 @@
           "name": "Le TGV 31 km",
           "distanceKm": 31,
           "elevationGain": 1200,
+          "date": "2027-03-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-haut-barr-2027",
+      "name": "Trail du Haut-Barr",
+      "city": "Saverne",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.7411,
+      "lng": 7.3624,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "confirmé",
+      "website": "https://www.trailduhautbarr.com/",
+      "source": "https://www.sporkrono.fr/courses/2189792184/trail-du-haut-barr/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-haut-barr-2027-52k",
+          "name": "52 km",
+          "distanceKm": 52,
+          "elevationGain": 2100,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-haut-barr-2027-29k",
+          "name": "29 km",
+          "distanceKm": 29,
+          "elevationGain": 1200,
+          "date": "2027-03-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-haut-barr-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 450,
           "date": "2027-03-07",
           "gpx": null
         }
@@ -10103,6 +10423,49 @@
       ]
     },
     {
+      "id": "lalique-moder-trail-2027",
+      "name": "Lalique Moder Trail",
+      "city": "Wingen-sur-Moder",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.9233,
+      "lng": 7.3714,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.sporkrono.fr/courses/3768628615/lalique-moder-trail/",
+      "source": "https://www.sporkrono.fr/courses/3768628615/lalique-moder-trail/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "lalique-moder-trail-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 700,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "lalique-moder-trail-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 400,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "lalique-moder-trail-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 250,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "le-trail-bien-chausse-2027",
       "name": "Le Trail Bien Chaussé",
       "city": "La Chapelle-Chaussée",
@@ -10301,6 +10664,41 @@
           "date": "2027-03-14",
           "gpx": "data/gpx/trail-bleu-2027-6k.gpx",
           "gpxSource": "https://trailbleu.org/gpx/6km.gpx"
+        }
+      ]
+    },
+    {
+      "id": "trail-des-boucles-liverdunoises-2027",
+      "name": "Trail des Boucles Liverdunoises",
+      "city": "Liverdun",
+      "region": "Grand Est",
+      "department": "Meurthe-et-Moselle",
+      "country": "France",
+      "lat": 48.7496,
+      "lng": 6.063,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://chronopro.net/produit/trail-des-boucles-liverdunoises-2027/",
+      "source": "https://chronopro.net/produit/trail-des-boucles-liverdunoises-2027/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-boucles-liverdunoises-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 450,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-boucles-liverdunoises-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 200,
+          "date": "2027-03-14",
+          "gpx": null
         }
       ]
     },
@@ -10557,6 +10955,57 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": 250,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-petit-ballon-2027",
+      "name": "Trail du Petit Ballon",
+      "city": "Rouffach",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.9568,
+      "lng": 7.2994,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "http://www.trailpetitballon.fr/",
+      "source": "https://www.sporkrono.fr/courses/3068743888/trail-du-petit-ballon/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-petit-ballon-2027-53k",
+          "name": "53 km",
+          "distanceKm": 53,
+          "elevationGain": 2100,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-petit-ballon-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 1550,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-petit-ballon-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 750,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-petit-ballon-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 400,
           "date": "2027-03-14",
           "gpx": null
         }
@@ -12508,6 +12957,33 @@
       ]
     },
     {
+      "id": "trail-des-bilots-2027",
+      "name": "Trail des Bilots",
+      "city": "Chouilly",
+      "region": "Grand Est",
+      "department": "Marne",
+      "country": "France",
+      "lat": 49.026,
+      "lng": 4.0156,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.sporkrono.fr/courses/1716244216/trail-des-bilots/",
+      "source": "https://www.sporkrono.fr/courses/1716244216/trail-des-bilots/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-bilots-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 350,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-forgerons-2027",
       "name": "Trail des Forgerons",
       "city": "Saint-Juéry",
@@ -13725,6 +14201,76 @@
       ]
     },
     {
+      "id": "mini-muhl-trail-2027",
+      "name": "Mini Muhl'Trail",
+      "city": "Muhlbach-sur-Munster",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.0254,
+      "lng": 7.0844,
+      "coordsApprox": true,
+      "startDate": "2027-03-29",
+      "endDate": "2027-03-29",
+      "status": "confirmé",
+      "website": "https://www.sporkrono.fr/courses/1983869479/mini-muhltrail/",
+      "source": "https://www.sporkrono.fr/courses/1983869479/mini-muhltrail/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "mini-muhl-trail-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-03-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "tour-pedestre-de-villers-2027",
+      "name": "Tour Pédestre de Villers",
+      "city": "Villers-lès-Nancy",
+      "region": "Grand Est",
+      "department": "Meurthe-et-Moselle",
+      "country": "France",
+      "lat": 48.6732,
+      "lng": 6.1539,
+      "coordsApprox": true,
+      "startDate": "2027-03-29",
+      "endDate": "2027-03-29",
+      "status": "confirmé",
+      "website": "https://chronopro.net/produit/tour-pedestre-2027-1ere-etape-du-challenge-6-trails/",
+      "source": "https://chronopro.net/produit/tour-pedestre-2027-1ere-etape-du-challenge-6-trails/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "tour-pedestre-de-villers-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 640,
+          "date": "2027-03-29",
+          "gpx": null
+        },
+        {
+          "id": "tour-pedestre-de-villers-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 400,
+          "date": "2027-03-29",
+          "gpx": null
+        },
+        {
+          "id": "tour-pedestre-de-villers-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 170,
+          "date": "2027-03-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-urbain-7-d-honneur-2027",
       "name": "Trail Urbain 7 d'honneur",
       "city": "Château-Gontier-sur-Mayenne",
@@ -14806,6 +15352,49 @@
       ]
     },
     {
+      "id": "la-festivale-de-thann-2027",
+      "name": "La Festivale de Thann",
+      "city": "Thann",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.8106,
+      "lng": 7.1023,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.us-thann-athletisme.fr/la-festivale-de-thann",
+      "source": "https://www.sporkrono.fr/courses/3196256313/festivale-de-thann/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "la-festivale-de-thann-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "la-festivale-de-thann-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "la-festivale-de-thann-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-meran-trail-2027",
       "name": "La Méran'Trail",
       "city": "Magny-les-Hameaux",
@@ -15497,6 +16086,49 @@
       ]
     },
     {
+      "id": "trail-des-indecis-2027",
+      "name": "Trail des Indécis",
+      "city": "Zimmerbach",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.0738,
+      "lng": 7.2352,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.liberty-run.com/trail-des-indecis",
+      "source": "https://www.sporkrono.fr/courses/1621202861/trail-des-indecis/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-indecis-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": 1200,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-indecis-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 900,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-indecis-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 600,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-portes-de-bretagne-2027",
       "name": "Trail des Portes de Bretagne",
       "city": "La Chapelle-Janson",
@@ -16112,6 +16744,65 @@
           "name": "9,6 km",
           "distanceKm": 9.6,
           "elevationGain": null,
+          "date": "2027-04-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-wurzel-2027",
+      "name": "Trail du Wurzel",
+      "city": "Villé",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.3426,
+      "lng": 7.3032,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://trailduwurzel.fr/",
+      "source": "https://www.sporkrono.fr/courses/1965419420/trail-du-wurzel/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-wurzel-2027-87k",
+          "name": "87 km",
+          "distanceKm": 87,
+          "elevationGain": 4000,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-wurzel-2027-52k",
+          "name": "52 km",
+          "distanceKm": 52,
+          "elevationGain": 2450,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-wurzel-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 1100,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-wurzel-2027-17k",
+          "name": "17 km",
+          "distanceKm": 17,
+          "elevationGain": 800,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-wurzel-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 360,
           "date": "2027-04-10",
           "gpx": null
         }
@@ -16855,6 +17546,49 @@
         },
         {
           "id": "trail-des-anguilleres-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-cerisiers-2027",
+      "name": "Trail des Cerisiers",
+      "city": "Westhoffen",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.6045,
+      "lng": 7.4423,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/464312948/trail-des-cerisiers/",
+      "source": "https://www.sporkrono.fr/courses/464312948/trail-des-cerisiers/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-cerisiers-2027-31k",
+          "name": "31 km",
+          "distanceKm": 31,
+          "elevationGain": 760,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-cerisiers-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 350,
+          "date": "2027-04-11",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-cerisiers-2027-5k",
           "name": "5 km",
           "distanceKm": 5,
           "elevationGain": null,
@@ -17985,6 +18719,41 @@
       ]
     },
     {
+      "id": "waldi-trail-2027",
+      "name": "Waldi Trail",
+      "city": "Neufgrange",
+      "region": "Grand Est",
+      "department": "Moselle",
+      "country": "France",
+      "lat": 49.0778,
+      "lng": 7.069,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/2538831853/waldi-trail/",
+      "source": "https://www.sporkrono.fr/courses/2538831853/waldi-trail/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "waldi-trail-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 450,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "waldi-trail-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 250,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grand-raid-ventoux-2027",
       "name": "Grand Raid Ventoux by UTMB",
       "city": "Malaucène",
@@ -18247,6 +19016,49 @@
           "name": "Duo Trail 11 km (duo ou solo)",
           "distanceKm": 11,
           "elevationGain": 503,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulees-du-schiebenberg-2027",
+      "name": "Foulées du Schiebenberg",
+      "city": "Dinsheim-sur-Bruche",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.542,
+      "lng": 7.4269,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://capdinsheim.fr/",
+      "source": "https://www.sporkrono.fr/courses/3161234375/foulees-du-schiebenberg/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "foulees-du-schiebenberg-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 480,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "foulees-du-schiebenberg-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 280,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "foulees-du-schiebenberg-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 160,
           "date": "2027-04-24",
           "gpx": null
         }
@@ -19012,6 +19824,49 @@
       ]
     },
     {
+      "id": "perles-du-vignoble-2027",
+      "name": "Perles du Vignoble",
+      "city": "Beblenheim",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.1586,
+      "lng": 7.3257,
+      "coordsApprox": true,
+      "startDate": "2027-04-25",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://www.colmarmarathonclub.com/",
+      "source": "https://www.sporkrono.fr/courses/2430682495/perles-du-vignoble/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "perles-du-vignoble-2027-29k",
+          "name": "29 km",
+          "distanceKm": 29,
+          "elevationGain": 1000,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "perles-du-vignoble-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 400,
+          "date": "2027-04-25",
+          "gpx": null
+        },
+        {
+          "id": "perles-du-vignoble-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 170,
+          "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ramboli-trail-2027",
       "name": "Ramboli'Trail",
       "city": "Rambouillet",
@@ -19746,6 +20601,41 @@
       ]
     },
     {
+      "id": "tous-au-bernstein-2027",
+      "name": "Tous au Bernstein",
+      "city": "Dambach-la-Ville",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.3234,
+      "lng": 7.4251,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "annoncé",
+      "website": "https://sites.google.com/view/tous-au-bernstein",
+      "source": "https://www.sporkrono.fr/courses/3141081464/tous-au-bernstein/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "tous-au-bernstein-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 1000,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "tous-au-bernstein-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 700,
+          "date": "2027-05-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-cite-des-pecheurs-2027",
       "name": "Trail de la Cité des Pêcheurs",
       "city": "Étaples",
@@ -19953,6 +20843,49 @@
       ]
     },
     {
+      "id": "trail-du-muguet-2027",
+      "name": "Trail du Muguet",
+      "city": "Jungholtz",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.886,
+      "lng": 7.1941,
+      "coordsApprox": true,
+      "startDate": "2027-05-01",
+      "endDate": "2027-05-01",
+      "status": "confirmé",
+      "website": "https://www.athletisme-guebwiller.fr/",
+      "source": "https://www.sporkrono.fr/courses/360704822/trail-du-muguet/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-muguet-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 1000,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-muguet-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 400,
+          "date": "2027-05-01",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-muguet-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 180,
+          "date": "2027-05-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trails-de-la-brie-des-morin-2027",
       "name": "Trails de la Brie des Morin",
       "city": "Saint-Cyr-sur-Morin",
@@ -20004,6 +20937,49 @@
           "date": "2027-05-01",
           "gpx": "data/gpx/trails-de-la-brie-des-morin-2027-10k.gpx",
           "gpxSource": "https://www.ultratrailbriedesmorin.fr/assets/files/course/trail-brie/CT/course-de-tetards-2027.gpx"
+        }
+      ]
+    },
+    {
+      "id": "courses-du-grand-ballon-2027",
+      "name": "Courses du Grand Ballon",
+      "city": "Willer-sur-Thur",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.8438,
+      "lng": 7.0702,
+      "coordsApprox": true,
+      "startDate": "2027-05-02",
+      "endDate": "2027-05-02",
+      "status": "confirmé",
+      "website": "https://www.us-thann-athletisme.fr/les-courses-du-grand-ballon",
+      "source": "https://www.sporkrono.fr/courses/2839126906/courses-du-grand-ballon/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "courses-du-grand-ballon-2027-36k",
+          "name": "36 km",
+          "distanceKm": 36,
+          "elevationGain": 1530,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "courses-du-grand-ballon-2027-14-2k",
+          "name": "14,2 km",
+          "distanceKm": 14.2,
+          "elevationGain": 1220,
+          "date": "2027-05-02",
+          "gpx": null
+        },
+        {
+          "id": "courses-du-grand-ballon-2027-9k",
+          "name": "9 km",
+          "distanceKm": 9,
+          "elevationGain": 350,
+          "date": "2027-05-02",
+          "gpx": null
         }
       ]
     },
@@ -20418,6 +21394,41 @@
           "name": "170 km",
           "distanceKm": 170,
           "elevationGain": null,
+          "date": "2027-05-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulees-de-la-foire-aux-vins-2027",
+      "name": "Foulées de la Foire aux Vins",
+      "city": "Guebwiller",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.9093,
+      "lng": 7.2109,
+      "coordsApprox": true,
+      "startDate": "2027-05-06",
+      "endDate": "2027-05-06",
+      "status": "annoncé",
+      "website": "https://www.facebook.com/rmt68/",
+      "source": "https://www.sporkrono.fr/courses/644906258/foulees-de-la-foire-aux-vin/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "foulees-de-la-foire-aux-vins-2027-20-5k",
+          "name": "20,5 km",
+          "distanceKm": 20.5,
+          "elevationGain": 660,
+          "date": "2027-05-06",
+          "gpx": null
+        },
+        {
+          "id": "foulees-de-la-foire-aux-vins-2027-11-5k",
+          "name": "11,5 km",
+          "distanceKm": 11.5,
+          "elevationGain": 375,
           "date": "2027-05-06",
           "gpx": null
         }
@@ -21189,6 +22200,65 @@
       ]
     },
     {
+      "id": "trail-du-val-d-argent-2027",
+      "name": "Trail du Val d'Argent",
+      "city": "Sainte-Marie-aux-Mines",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.2459,
+      "lng": 7.1824,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-08",
+      "status": "confirmé",
+      "website": "https://www.trailduvaldargent.fr/",
+      "source": "https://www.sporkrono.fr/courses/939952202/trail-du-val-dargent/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-val-d-argent-2027-90k",
+          "name": "90 km",
+          "distanceKm": 90,
+          "elevationGain": null,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-val-d-argent-2027-43k",
+          "name": "43 km",
+          "distanceKm": 43,
+          "elevationGain": 2000,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-val-d-argent-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 950,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-val-d-argent-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 545,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-val-d-argent-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 210,
+          "date": "2027-05-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "bubry-trail-du-brandifout-2027",
       "name": "Bubry Trail du Brandifout",
       "city": "Bubry",
@@ -21423,6 +22493,33 @@
       ]
     },
     {
+      "id": "trail-des-premieres-lueurs-2027",
+      "name": "Trail des Premières Lueurs",
+      "city": "Ammerschwihr",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.1256,
+      "lng": 7.2816,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://www.liberty-run.com/accueil",
+      "source": "https://www.sporkrono.fr/courses/919668443/trail-des-premieres-lueurs/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-premieres-lueurs-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 900,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-la-carolus-2027",
       "name": "Trail La Carolus",
       "city": "Heilly",
@@ -21461,6 +22558,116 @@
           "distanceKm": 5,
           "elevationGain": null,
           "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ungersberg-3-terroirs-2027",
+      "name": "Ungersberg 3 Terroirs",
+      "city": "Reichsfeld",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.3672,
+      "lng": 7.3834,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://lessentiersduboutduboutdumonde.jimdofree.com/courses-de-l-ungersberg-u3t/",
+      "source": "https://www.sporkrono.fr/courses/50732454/ungersberg-3-terroirs/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "ungersberg-3-terroirs-2027-42k",
+          "name": "42 km",
+          "distanceKm": 42,
+          "elevationGain": 2100,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "ungersberg-3-terroirs-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 1200,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "ungersberg-3-terroirs-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 850,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-alsace-by-utmb-2027",
+      "name": "Trail Alsace by UTMB",
+      "city": "Obernai",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.4622,
+      "lng": 7.4816,
+      "coordsApprox": true,
+      "startDate": "2027-05-13",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://alsace.utmb.world/fr",
+      "source": "https://alsace.utmb.world/fr",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-alsace-by-utmb-2027-158k",
+          "name": "Ultra-Trail des Chevaliers",
+          "distanceKm": 158,
+          "elevationGain": 5100,
+          "date": "2027-05-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-alsace-by-utmb-2027-108k",
+          "name": "Ultra-Trail des Païens",
+          "distanceKm": 108,
+          "elevationGain": 3900,
+          "date": "2027-05-14",
+          "gpx": null
+        },
+        {
+          "id": "trail-alsace-by-utmb-2027-47k",
+          "name": "Trail des Celtes",
+          "distanceKm": 47,
+          "elevationGain": 1600,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "trail-alsace-by-utmb-2027-29k",
+          "name": "Trail des Pèlerins",
+          "distanceKm": 29,
+          "elevationGain": 800,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-alsace-by-utmb-2027-18k",
+          "name": "Ronde des Pages",
+          "distanceKm": 18,
+          "elevationGain": 250,
+          "date": "2027-05-15",
+          "gpx": null
+        },
+        {
+          "id": "trail-alsace-by-utmb-2027-10-5k",
+          "name": "Trail des Écuyers",
+          "distanceKm": 10.5,
+          "elevationGain": 400,
+          "date": "2027-05-15",
           "gpx": null
         }
       ]
@@ -23296,6 +24503,61 @@
       ]
     },
     {
+      "id": "courses-du-taennchel-2027",
+      "name": "Courses du Taennchel",
+      "city": "Ribeauvillé",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.19258,
+      "lng": 7.32641,
+      "coordsApprox": false,
+      "startDate": "2027-05-23",
+      "endDate": "2027-05-23",
+      "status": "confirmé",
+      "website": "https://www.asraribeauville.com/",
+      "source": "https://www.sporkrono.fr/courses/3687634949/courses-du-taennchel/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "courses-du-taennchel-2027-33-8k",
+          "name": "33,8 km",
+          "distanceKm": 33.8,
+          "elevationGain": 1480,
+          "date": "2027-05-23",
+          "gpx": "data/gpx/courses-du-taennchel-2027-33-8k.gpx",
+          "gpxSource": "https://59617c9a-42c7-4016-9df8-48139cccd25d.filesusr.com/ugd/b8421e_e42a3aeca46844dd80a0c81bdc45afe1.gpx"
+        },
+        {
+          "id": "courses-du-taennchel-2027-23-7k",
+          "name": "23,7 km",
+          "distanceKm": 23.7,
+          "elevationGain": 1058,
+          "date": "2027-05-23",
+          "gpx": "data/gpx/courses-du-taennchel-2027-23-7k.gpx",
+          "gpxSource": "https://59617c9a-42c7-4016-9df8-48139cccd25d.filesusr.com/ugd/b8421e_25b74e08a99b4a868c31e6225bb146cb.gpx"
+        },
+        {
+          "id": "courses-du-taennchel-2027-11-5k",
+          "name": "11,5 km",
+          "distanceKm": 11.5,
+          "elevationGain": 473,
+          "date": "2027-05-23",
+          "gpx": "data/gpx/courses-du-taennchel-2027-11-5k.gpx",
+          "gpxSource": "https://59617c9a-42c7-4016-9df8-48139cccd25d.filesusr.com/ugd/b8421e_5f15ffe6e71e4cb4afbb8037f213b521.gpx"
+        },
+        {
+          "id": "courses-du-taennchel-2027-6-4k",
+          "name": "6,4 km",
+          "distanceKm": 6.4,
+          "elevationGain": 221,
+          "date": "2027-05-23",
+          "gpx": "data/gpx/courses-du-taennchel-2027-6-4k.gpx",
+          "gpxSource": "https://59617c9a-42c7-4016-9df8-48139cccd25d.filesusr.com/ugd/b8421e_04a1563663844af882848bd3e177fe3b.gpx"
+        }
+      ]
+    },
+    {
       "id": "festi-trail-2027",
       "name": "Festi Trail",
       "city": "Saint-Malô-du-Bois",
@@ -24140,6 +25402,111 @@
         }
       ],
       "department": "Haute-Savoie"
+    },
+    {
+      "id": "dief-run-2027",
+      "name": "Dief'Run",
+      "city": "Diefmatten",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.7085,
+      "lng": 7.1147,
+      "coordsApprox": true,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "status": "confirmé",
+      "website": "https://ffa-eha.athle.fr/",
+      "source": "https://www.sporkrono.fr/courses/3651278972/diefrun/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "dief-run-2027-17-5k",
+          "name": "17,5 km",
+          "distanceKm": 17.5,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        },
+        {
+          "id": "dief-run-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        },
+        {
+          "id": "dief-run-2027-6-5k",
+          "name": "6,5 km",
+          "distanceKm": 6.5,
+          "elevationGain": null,
+          "date": "2027-05-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "mini-trail-de-la-vache-2027",
+      "name": "Mini Trail de la Vache",
+      "city": "Westhalten",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.9579,
+      "lng": 7.2592,
+      "coordsApprox": true,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/1810757454/mini-trail-de-la-vache/",
+      "source": "https://www.sporkrono.fr/courses/1810757454/mini-trail-de-la-vache/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "mini-trail-de-la-vache-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 300,
+          "date": "2027-05-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "tetrail-aubure-2027",
+      "name": "Tétrail Aubure",
+      "city": "Aubure",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.1976,
+      "lng": 7.2213,
+      "coordsApprox": true,
+      "startDate": "2027-05-29",
+      "endDate": "2027-05-29",
+      "status": "confirmé",
+      "website": "https://tetrailaubure.fr/",
+      "source": "https://www.sporkrono.fr/courses/346138557/tetrail-aubure/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "tetrail-aubure-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 650,
+          "date": "2027-05-29",
+          "gpx": null
+        },
+        {
+          "id": "tetrail-aubure-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 250,
+          "date": "2027-05-29",
+          "gpx": null
+        }
+      ]
     },
     {
       "id": "trail-des-3-moutons-2027",
@@ -25104,6 +26471,41 @@
       ]
     },
     {
+      "id": "run-in-night-trail-2027",
+      "name": "Run'in Night Trail",
+      "city": "Wettolsheim",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.0574,
+      "lng": 7.2981,
+      "coordsApprox": true,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-05",
+      "status": "confirmé",
+      "website": "https://www.liberty-run.com/",
+      "source": "https://www.sporkrono.fr/courses/1766366792/run-in-night-trail/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "run-in-night-trail-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 1200,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "run-in-night-trail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 610,
+          "date": "2027-06-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ruzbou-trail-2027",
       "name": "Ruzbou'Trail",
       "city": "Plougasnou",
@@ -25506,6 +26908,52 @@
           "elevationGain": 145,
           "date": "2027-06-06",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-marcaires-2027",
+      "name": "Trail des Marcaires",
+      "city": "Muhlbach-sur-Munster",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.02186,
+      "lng": 7.08601,
+      "coordsApprox": false,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://www.traildesmarcaires.com/",
+      "source": "https://www.sporkrono.fr/courses/821171475/trail-des-marcaires/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-marcaires-2027-65k",
+          "name": "65 km",
+          "distanceKm": 65,
+          "elevationGain": 3300,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/trail-des-marcaires-2027-65k.gpx",
+          "gpxSource": "https://33480580-bfc3-458d-baca-b1e3354653d4.filesusr.com/ugd/af686f_2d69d0b1ce8b4f5fb33ed71f930e6ba6.gpx"
+        },
+        {
+          "id": "trail-des-marcaires-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": 1600,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/trail-des-marcaires-2027-34k.gpx",
+          "gpxSource": "https://33480580-bfc3-458d-baca-b1e3354653d4.filesusr.com/ugd/af686f_a4a9d4c5115243069805ef8e9109f3c6.gpx"
+        },
+        {
+          "id": "trail-des-marcaires-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 630,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/trail-des-marcaires-2027-12k.gpx",
+          "gpxSource": "https://33480580-bfc3-458d-baca-b1e3354653d4.filesusr.com/ugd/af686f_1b54004eeec945a5894fc0bfdd0af0c9.gpx"
         }
       ]
     },
@@ -26120,6 +27568,49 @@
       ]
     },
     {
+      "id": "trail-de-la-hasel-2027",
+      "name": "Trail de la Hasel",
+      "city": "Oberhaslach",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.5503,
+      "lng": 7.3299,
+      "coordsApprox": true,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "annoncé",
+      "website": "https://traildelahasel.fr/",
+      "source": "https://www.sporkrono.fr/courses/454926595/trail-de-la-hasel/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-de-la-hasel-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 1000,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-hasel-2027-16-5k",
+          "name": "16,5 km",
+          "distanceKm": 16.5,
+          "elevationGain": 520,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-hasel-2027-10-8k",
+          "name": "10,8 km",
+          "distanceKm": 10.8,
+          "elevationGain": 280,
+          "date": "2027-06-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-aqueducs-2027",
       "name": "Trail des Aqueducs",
       "city": "Vénérand",
@@ -26716,6 +28207,57 @@
       ]
     },
     {
+      "id": "trail-de-la-vallee-des-lacs-2027",
+      "name": "Trail de la Vallée des Lacs",
+      "city": "Xonrupt-Longemer",
+      "region": "Grand Est",
+      "department": "Vosges",
+      "country": "France",
+      "lat": 48.0815,
+      "lng": 6.9258,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-19",
+      "status": "confirmé",
+      "website": "https://trailvalleedeslacs.com/",
+      "source": "https://trailvalleedeslacs.com/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-de-la-vallee-des-lacs-2027-82k",
+          "name": "82 km",
+          "distanceKm": 82,
+          "elevationGain": 4300,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-des-lacs-2027-43k",
+          "name": "43 km",
+          "distanceKm": 43,
+          "elevationGain": 2200,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-des-lacs-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 1200,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-vallee-des-lacs-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 700,
+          "date": "2027-06-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-bois-des-cotes-2027",
       "name": "Trail du Bois des Côtes",
       "city": "Bailleval",
@@ -26839,6 +28381,57 @@
           "name": "5 km",
           "distanceKm": 5,
           "elevationGain": null,
+          "date": "2027-06-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "landelow-trail-2027",
+      "name": "Landelow Trail",
+      "city": "Andlau",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.3868,
+      "lng": 7.4175,
+      "coordsApprox": true,
+      "startDate": "2027-06-20",
+      "endDate": "2027-06-20",
+      "status": "annoncé",
+      "website": "https://landelow.fr/",
+      "source": "https://www.sporkrono.fr/courses/3282530478/landelow-trail/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "landelow-trail-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 1900,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "landelow-trail-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 1000,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "landelow-trail-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 500,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "landelow-trail-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 200,
           "date": "2027-06-20",
           "gpx": null
         }
@@ -27918,6 +29511,57 @@
       "department": "Haute-Savoie"
     },
     {
+      "id": "trail-des-collines-2027",
+      "name": "Trail des Collines",
+      "city": "Eschentzwiller",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.7128,
+      "lng": 7.3986,
+      "coordsApprox": true,
+      "startDate": "2027-07-03",
+      "endDate": "2027-07-03",
+      "status": "annoncé",
+      "website": "https://natureraceproduction.wordpress.com/",
+      "source": "https://www.sporkrono.fr/courses/1389092684/trail-des-collines/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-des-collines-2027-41k",
+          "name": "41 km",
+          "distanceKm": 41,
+          "elevationGain": 1000,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-collines-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 600,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-collines-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 350,
+          "date": "2027-07-03",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-collines-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": 300,
+          "date": "2027-07-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-passerelles-du-monteynard-2027",
       "name": "Trail des Passerelles du Monteynard",
       "city": "Treffort",
@@ -28386,6 +30030,49 @@
       ]
     },
     {
+      "id": "trail-du-pays-welche-2027",
+      "name": "Trail du Pays Welche",
+      "city": "Orbey",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.1265,
+      "lng": 7.1601,
+      "coordsApprox": true,
+      "startDate": "2027-07-10",
+      "endDate": "2027-07-10",
+      "status": "confirmé",
+      "website": "https://www.traildupayswelche.org/",
+      "source": "https://www.sporkrono.fr/courses/2184364266/trail-du-pays-welche/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-pays-welche-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 2113,
+          "date": "2027-07-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-welche-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 1088,
+          "date": "2027-07-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-pays-welche-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 440,
+          "date": "2027-07-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "eiger-ultra-trail-2027",
       "name": "Eiger Ultra Trail by UTMB",
       "city": "Grindelwald",
@@ -28814,6 +30501,33 @@
         }
       ],
       "distancesEdition": 2026
+    },
+    {
+      "id": "trail-du-rabseppi-2027",
+      "name": "Trail du Rabseppi",
+      "city": "Vœgtlinshoffen",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.02,
+      "lng": 7.2818,
+      "coordsApprox": true,
+      "startDate": "2027-07-17",
+      "endDate": "2027-07-17",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/158056493/trail-du-rabseppi/",
+      "source": "https://www.sporkrono.fr/courses/158056493/trail-du-rabseppi/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-rabseppi-2027-16-5k",
+          "name": "16,5 km",
+          "distanceKm": 16.5,
+          "elevationGain": 600,
+          "date": "2027-07-17",
+          "gpx": null
+        }
+      ]
     },
     {
       "id": "ultra-sud-canigou-montagne-2027",
@@ -29358,6 +31072,49 @@
       ]
     },
     {
+      "id": "les-courses-du-jura-alsacien-2027",
+      "name": "Les Courses du Jura alsacien",
+      "city": "Ferrette",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.492,
+      "lng": 7.3193,
+      "coordsApprox": true,
+      "startDate": "2027-08-01",
+      "endDate": "2027-08-01",
+      "status": "annoncé",
+      "website": "https://www.coursesdeferrette.com/",
+      "source": "https://www.sporkrono.fr/courses/1771528387/les-courses-du-jura-alsacien/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "les-courses-du-jura-alsacien-2027-32k",
+          "name": "32 km",
+          "distanceKm": 32,
+          "elevationGain": 1160,
+          "date": "2027-08-01",
+          "gpx": null
+        },
+        {
+          "id": "les-courses-du-jura-alsacien-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 570,
+          "date": "2027-08-01",
+          "gpx": null
+        },
+        {
+          "id": "les-courses-du-jura-alsacien-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 100,
+          "date": "2027-08-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "kat100-by-utmb-2027",
       "name": "KAT100 by UTMB",
       "city": "Fieberbrunn",
@@ -29582,6 +31339,41 @@
       ]
     },
     {
+      "id": "trail-du-hatschbourg-2027",
+      "name": "Trail du Hatschbourg",
+      "city": "Hattstatt",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.011,
+      "lng": 7.3004,
+      "coordsApprox": true,
+      "startDate": "2027-08-13",
+      "endDate": "2027-08-13",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/1964816780/trail-du-hatschbourg/",
+      "source": "https://www.sporkrono.fr/courses/1964816780/trail-du-hatschbourg/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-hatschbourg-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 478,
+          "date": "2027-08-13",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-hatschbourg-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": 106,
+          "date": "2027-08-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "defi-de-la-muzelle-2027",
       "name": "Le Défi de la Muzelle",
       "city": "Les Deux Alpes",
@@ -29723,6 +31515,57 @@
       "department": "Isère"
     },
     {
+      "id": "cretes-vosgiennes-2027",
+      "name": "Crêtes Vosgiennes",
+      "city": "Ranspach",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.886,
+      "lng": 7.01,
+      "coordsApprox": true,
+      "startDate": "2027-08-22",
+      "endDate": "2027-08-22",
+      "status": "annoncé",
+      "website": "https://cretesvosgiennes.fr/",
+      "source": "https://www.sporkrono.fr/courses/1706149094/cretes-vosgiennes/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "cretes-vosgiennes-2027-53k",
+          "name": "53 km",
+          "distanceKm": 53,
+          "elevationGain": 1675,
+          "date": "2027-08-22",
+          "gpx": null
+        },
+        {
+          "id": "cretes-vosgiennes-2027-33k",
+          "name": "33 km",
+          "distanceKm": 33,
+          "elevationGain": 1100,
+          "date": "2027-08-22",
+          "gpx": null
+        },
+        {
+          "id": "cretes-vosgiennes-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": 530,
+          "date": "2027-08-22",
+          "gpx": null
+        },
+        {
+          "id": "cretes-vosgiennes-2027-7-5k",
+          "name": "7,5 km",
+          "distanceKm": 7.5,
+          "elevationGain": 170,
+          "date": "2027-08-22",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "utmb-mont-blanc-2027",
       "name": "UTMB Mont-Blanc",
       "city": "Chamonix-Mont-Blanc",
@@ -29753,6 +31596,49 @@
           "distanceKm": 60,
           "elevationGain": 3500,
           "date": "2027-08-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "course-nature-de-magstatt-2027",
+      "name": "Course Nature de Magstatt",
+      "city": "Magstatt-le-Bas",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.637,
+      "lng": 7.4107,
+      "coordsApprox": true,
+      "startDate": "2027-08-29",
+      "endDate": "2027-08-29",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/3337216193/course-nature-de-magstatt/",
+      "source": "https://www.sporkrono.fr/courses/3337216193/course-nature-de-magstatt/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "course-nature-de-magstatt-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": null,
+          "date": "2027-08-29",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-de-magstatt-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-08-29",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-de-magstatt-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": null,
+          "date": "2027-08-29",
           "gpx": null
         }
       ]
@@ -29822,6 +31708,41 @@
           "name": "12 km",
           "distanceKm": 12,
           "elevationGain": null,
+          "date": "2027-08-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-ballon-d-alsace-2027",
+      "name": "Trail du Ballon d'Alsace",
+      "city": "Sewen",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.8071,
+      "lng": 6.9061,
+      "coordsApprox": true,
+      "startDate": "2027-08-29",
+      "endDate": "2027-08-29",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/239804128/trail-du-ballon-dalsace/",
+      "source": "https://www.sporkrono.fr/courses/239804128/trail-du-ballon-dalsace/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-ballon-d-alsace-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 950,
+          "date": "2027-08-29",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-ballon-d-alsace-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 350,
           "date": "2027-08-29",
           "gpx": null
         }
@@ -29906,6 +31827,116 @@
       ]
     },
     {
+      "id": "trail-du-haut-koenigsbourg-2027",
+      "name": "Trail du Haut-Kœnigsbourg",
+      "city": "Kintzheim",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "country": "France",
+      "lat": 48.2546,
+      "lng": 7.3948,
+      "coordsApprox": true,
+      "startDate": "2027-09-04",
+      "endDate": "2027-09-05",
+      "status": "confirmé",
+      "website": "https://www.ultra-thk.com/",
+      "source": "https://www.ultra-thk.com/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-du-haut-koenigsbourg-2027-56k",
+          "name": "56 km",
+          "distanceKm": 56,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-haut-koenigsbourg-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-haut-koenigsbourg-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "altkirch-trails-2027",
+      "name": "Altkirch Trails",
+      "city": "Altkirch",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.6234,
+      "lng": 7.2376,
+      "coordsApprox": true,
+      "startDate": "2027-09-05",
+      "endDate": "2027-09-05",
+      "status": "annoncé",
+      "website": "https://altkirch-alsace.fr/trails/",
+      "source": "https://www.sporkrono.fr/courses/336960322/altkirch-trails/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "altkirch-trails-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-09-05",
+          "gpx": null
+        },
+        {
+          "id": "altkirch-trails-2027-6-3k",
+          "name": "6,3 km",
+          "distanceKm": 6.3,
+          "elevationGain": null,
+          "date": "2027-09-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "course-nature-les-rainettes-2027",
+      "name": "Course Nature Les Rainettes",
+      "city": "Morschwiller-le-Bas",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.736,
+      "lng": 7.2668,
+      "coordsApprox": true,
+      "startDate": "2027-09-05",
+      "endDate": "2027-09-05",
+      "status": "annoncé",
+      "website": "https://les-rainettes.fr/courses-nature-inscriptions/",
+      "source": "https://www.sporkrono.fr/courses/1377660979/course-nature-les-rainettes/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "course-nature-les-rainettes-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-09-05",
+          "gpx": null
+        },
+        {
+          "id": "course-nature-les-rainettes-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-09-05",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "les-foulees-de-la-foret-de-breviande-2027",
       "name": "Les Foulées de la Forêt de Bréviande",
       "city": "Cesson",
@@ -29980,6 +32011,49 @@
           "distanceKm": 10,
           "elevationGain": 250,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-masevaux-sickert-2027",
+      "name": "Trail de Masevaux & Sickert",
+      "city": "Masevaux-Niederbruck",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.7737,
+      "lng": 6.9973,
+      "coordsApprox": true,
+      "startDate": "2027-09-12",
+      "endDate": "2027-09-12",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/2461171002/trail-de-masevaux-sickert/",
+      "source": "https://www.sporkrono.fr/courses/2461171002/trail-de-masevaux-sickert/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trail-de-masevaux-sickert-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 1000,
+          "date": "2027-09-12",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-masevaux-sickert-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 600,
+          "date": "2027-09-12",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-masevaux-sickert-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": 165,
+          "date": "2027-09-12",
           "gpx": null
         }
       ]
@@ -30524,6 +32598,41 @@
       ]
     },
     {
+      "id": "cam-run-2027",
+      "name": "CAM'Run",
+      "city": "Moosch",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.86,
+      "lng": 7.0484,
+      "coordsApprox": true,
+      "startDate": "2027-09-26",
+      "endDate": "2027-09-26",
+      "status": "annoncé",
+      "website": "https://www.sporkrono.fr/courses/3125882343/camrun/",
+      "source": "https://www.sporkrono.fr/courses/3125882343/camrun/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "cam-run-2027-17-5k",
+          "name": "17,5 km",
+          "distanceKm": 17.5,
+          "elevationGain": 580,
+          "date": "2027-09-26",
+          "gpx": null
+        },
+        {
+          "id": "cam-run-2027-7k",
+          "name": "7 km",
+          "distanceKm": 7,
+          "elevationGain": 200,
+          "date": "2027-09-26",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-gresylienne-2027",
       "name": "La Grésylienne",
       "city": "Grésy-sur-Aix",
@@ -30925,6 +33034,33 @@
       ]
     },
     {
+      "id": "grand-mulhouse-trail-urbain-2027",
+      "name": "Grand Mulhouse Trail Urbain",
+      "city": "Mulhouse",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.7505,
+      "lng": 7.336,
+      "coordsApprox": true,
+      "startDate": "2027-10-03",
+      "endDate": "2027-10-03",
+      "status": "annoncé",
+      "website": "http://www.grandmulhousetrailurbain.fr/",
+      "source": "https://www.sporkrono.fr/courses/4107055936/grand-mulhouse-trail-urbain/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "grand-mulhouse-trail-urbain-2027-15-5k",
+          "name": "15,5 km",
+          "distanceKm": 15.5,
+          "elevationGain": 230,
+          "date": "2027-10-03",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "foulee-nature-de-crossey-2027",
       "name": "La Foulée Nature de Crossey",
       "city": "Saint-Étienne-de-Crossey",
@@ -31292,6 +33428,92 @@
       ]
     },
     {
+      "id": "la-fastienne-2027",
+      "name": "La Fastienne",
+      "city": "Guebwiller",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 47.9093,
+      "lng": 7.2109,
+      "coordsApprox": true,
+      "startDate": "2027-10-09",
+      "endDate": "2027-10-09",
+      "status": "annoncé",
+      "website": "https://www.fast-guebwiller.com/fastienne",
+      "source": "https://www.sporkrono.fr/courses/64447631/fastienne/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "la-fastienne-2027-21-7k",
+          "name": "21,7 km",
+          "distanceKm": 21.7,
+          "elevationGain": 1110,
+          "date": "2027-10-09",
+          "gpx": null
+        },
+        {
+          "id": "la-fastienne-2027-10-5k",
+          "name": "10,5 km",
+          "distanceKm": 10.5,
+          "elevationGain": 290,
+          "date": "2027-10-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "munster-trail-2027",
+      "name": "Munster Trail",
+      "city": "Munster",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.0414,
+      "lng": 7.1371,
+      "coordsApprox": true,
+      "startDate": "2027-10-09",
+      "endDate": "2027-10-09",
+      "status": "annoncé",
+      "website": "http://munstertrail.com/",
+      "source": "https://www.sporkrono.fr/courses/370243981/munster-trail/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "munster-trail-2027-69k",
+          "name": "69 km",
+          "distanceKm": 69,
+          "elevationGain": 3500,
+          "date": "2027-10-09",
+          "gpx": null
+        },
+        {
+          "id": "munster-trail-2027-34k",
+          "name": "34 km",
+          "distanceKm": 34,
+          "elevationGain": 1500,
+          "date": "2027-10-09",
+          "gpx": null
+        },
+        {
+          "id": "munster-trail-2027-20k",
+          "name": "20 km",
+          "distanceKm": 20,
+          "elevationGain": 1000,
+          "date": "2027-10-09",
+          "gpx": null
+        },
+        {
+          "id": "munster-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 500,
+          "date": "2027-10-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "ultra-trail-du-beaujolais-vert-2027",
       "name": "Ultra Trail du Beaujolais Vert",
       "city": "Cublize",
@@ -31415,6 +33637,49 @@
           "name": "Course 10 km",
           "distanceKm": 10,
           "elevationGain": 200,
+          "date": "2027-10-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trai-elles-2027",
+      "name": "Trai'Elles",
+      "city": "Kaysersberg Vignoble",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "country": "France",
+      "lat": 48.1389,
+      "lng": 7.264,
+      "coordsApprox": true,
+      "startDate": "2027-10-10",
+      "endDate": "2027-10-10",
+      "status": "annoncé",
+      "website": "https://www.liberty-run.com/accueil",
+      "source": "https://www.sporkrono.fr/courses/3842392230/traielles/",
+      "lastVerified": "2026-12-28",
+      "races": [
+        {
+          "id": "trai-elles-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 820,
+          "date": "2027-10-10",
+          "gpx": null
+        },
+        {
+          "id": "trai-elles-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 550,
+          "date": "2027-10-10",
+          "gpx": null
+        },
+        {
+          "id": "trai-elles-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": 250,
           "date": "2027-10-10",
           "gpx": null
         }

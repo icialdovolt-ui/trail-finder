@@ -2,6 +2,28 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-28 — France – Grand Est (zone 13)
+
+- Passage du lundi (phase d'amorçage), suivi du passage Europe. Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
+- Découverte : calendrier Sporkrono (plateforme d'inscription et de chronométrage, 229 courses, 15 pages de liste), calendriers Chronopro, Performance 67 et ProTiming, agenda u-Trail des dix départements (10 pages de liste et 40 fiches, délai de 3 s respecté), recherche Klikego et 5 recherches web. Vérification sur 65 fiches Sporkrono, 5 fiches Chronopro et les sites de 5 organisateurs. Environ 150 pages consultées, au plafond de 150. **Aucune page athle.fr consultée** (robots.txt).
+- **Ajouts : 55 événements**, 152 parcours (Haut-Rhin 35, Bas-Rhin 12, Vosges 2, Meurthe-et-Moselle 2, Ardennes 1, Haute-Marne 1, Marne 1, Moselle 1). Dont Trail Alsace by UTMB, Trail du Petit Ballon, Trail de la Vallée des Lacs, Trail du Haut-Kœnigsbourg, Aymon Trail, Trail du Wurzel, Trail du Val d'Argent, Munster Trail. **Mises à jour : 0. Annulations : 0.**
+- **Statuts :** 33 « confirmé » (inscriptions ouvertes ou date 2027 publiée par l'organisateur) et 22 « annoncé » (fiches Sporkrono « Inscription à venir » : date affichée, mais distances peut-être issues de 2026).
+- **GPX récupérés : 7** : Trail des Marcaires, tracés 2027 (65 km : 64,5 mesurés ; 34 km : 31,8 ; 12 km : 11,9) et Courses du Taennchel, tracés 2026 (33,8 km : 33,5 ; 23,7 km : 23,6 ; 11,5 km : 11,4 ; 6,4 km : 6,3). Fichiers hébergés sur l'espace Wix des organisateurs, liens repérés par u-Trail.
+- Attention, Sporkrono : les dates s'affichent selon le fuseau horaire du navigateur. Lire les pages en heure de Paris, sinon tout est décalé d'un jour.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - **À traiter en premier :** Infernal Trail des Vosges (Saint-Nabord, 9 au 12/09/2027, dates officielles ; distances exactes et D+ non lus, faute de budget). Trail du Grand Ballon, la Printanière (24/04) et l'édition d'été (17/07), Thur Trail (Mitzach, 11/04), Courses natures de Niederbronn (04/04) et La Bageschnell (Sainte-Marie-aux-Mines, 06/02) : date sur Sporkrono, distances absentes de la fiche.
+  - Date Sporkrono douteuse, car elle tombe un lundi et reprend le quantième de 2026 : Trail du Muehlgraben (12/04), Ronde des Châtaigniers (30/08), La Landsberg (29/11).
+  - Sporkrono, fiche non lue : Sparnatrail (Épernay, 07 ou 08/11), Trail du Poilu (Dom-le-Mesnil, 13 ou 14/11). Mois seulement, sans jour : Trail de Dabo, Courses de Scherwiller, La Guebwilleroise, Montées du Daubenschlag, Trail de la Mossig, Trail des 3 Rochers, Course des Châteaux d'Ottrott, La Belmontée du Feu, Ultra Trail du Chemin de Clos, Trail du Téléthon de Buhl, Trail Blanc du Gaschney, La Fumana, Urban Trail Nogentais.
+  - Challenge des 6 Trails (dates sur Chronopro, distances non publiées) : Trail des Léz'arts (Chaligny, 15/05), Trail du Juré (Viterne, 29/05), Trail de Laxou (06/06), Trail des Mineurs (Neuves-Maisons, 03/07), Trail de Bois le Duc (Vandœuvre, 17/10). Trail des Cuirassiers (Reichshoffen, 20/03, Performance 67) : fiche non lue.
+  - Dates données par u-Trail, site de l'organisateur non consulté : Éco-trail de la Vingeanne (17/01), Trail Blanc des Vosges (31/01), Foulées des Crayats, T'givrée et Trail des Fondus au Clair de Lune (06/02), Les Boucles du Château (Dormans, 27/02), ASG Trail (07/03), Natura Carolo, La Panadière et Les Colberyennes (21/03), La Retourne Nature (03/04), Festival de la Légende du Graoully (10-11/04), Trail du Pays d'Argonne (11/04), L'Enfer des Nutons (24/04), Trail de Montaigu (25/04, GPX 2026 publiés), La Mai'Zonnaise (02/05), Trail Cœur de Meine (09/05), Corrida des Yayas (23/05), Trail du Mont de Berru (05-06/06), Trail de Fontvannes (13/06), Nordic'Trail La Bresse (11/07). Environ 140 autres courses n'y ont qu'une date « à confirmer » (Ardennes Mega Trail, Ultra-Trail Tour Nancy, Trail des Ducs, Trail des Roches…). L'Aube et la Meuse n'ont encore aucun événement en base.
+  - Exclus : route et courses non précisées (La SLUN, Courses du lac de Kruth, Courses de Waldo), formats en durée (L'Effort des Forts du Fort, Sky du Gaschney), Trail Orientation de Malzéville, backyards, relais, duos, marches, courses enfants, moins de 5 km.
+- **À vérifier à la main :**
+  - Les 22 événements « annoncé », surtout CAM'Run et Grand Mulhouse Trail Urbain, dont le texte cite encore la date 2026.
+  - Trail du Haut-Kœnigsbourg : jour de chaque course non renseigné ; un « Marathon » figure au programme, distance exacte non lue, donc non saisi. Trail Alsace by UTMB : coordonnées d'Obernai, lieux de départ propres à chaque course.
+  - Trail des Marcaires : 34 km annoncés pour 31,8 mesurés. Waldi Trail : 24 et 11 km. Foulées de la Foire aux Vins : 660 m de D+ dans la liste (retenu), 640 m dans le texte.
+  - Trail du Val d'Argent : D+ du 90 km non publié sur la fiche ; toutes les courses sont saisies au 8 mai, date unique affichée.
+  - Coordonnées des mairies (approximatives) pour toutes les courses, sauf les deux qui ont un GPX.
+
 ## 2026-12-27 — France – Île-de-France (zone 12)
 
 - Passage du dimanche (phase d'amorçage) : passage France seul. Un seul événement de cette zone était déjà en base (EcoTrail Paris, vérifié le 14/12) : pas de revérification nécessaire.
