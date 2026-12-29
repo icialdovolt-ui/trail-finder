@@ -2,6 +2,30 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-29 — France – Bourgogne-Franche-Comté (zone 14)
+
+- Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
+- Découverte : calendriers Even Outdoor, Taktik Sport, Chrono Puces, La Team et Chronosphères, agenda u-Trail des huit départements et 6 recherches web. Vérification sur les fiches d'inscription (Even Outdoor, Njuko, Sporkrono, Ikinoa, Chrono Puces, Finishers) et les sites des organisateurs. Environ 150 pages consultées, au plafond de 150, **plus environ 145 pages u-Trail** (11 listes, le reste en fiches, délai de 3 s respecté) : plafond nettement dépassé si on compte ces pages de découverte. Aucune page athle.fr consultée (robots.txt).
+- **Ajouts : 52 événements**, 169 parcours (Doubs 14, Jura 10, Saône-et-Loire 9, Côte-d'Or 8, Haute-Saône 7, Yonne 3, Territoire de Belfort 1, Nièvre 0). Dont UTMJ, La Transju'Trails, Trail des Forts de Besançon, Trail du Mont d'Or, JURAPICS, Trail du Cirque du Fer à Cheval, Trail des Reculées, Trail de la Chouette, La Foulée des Ducs, Grand Trail des 2 Roches. **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 7**, publiés par les organisateurs : Trail du Mont Saint-Romain, tracés 2027 (42 km : 41,2 mesurés ; 30 km : 29,5 ; 17 km : 16,4 ; 11 km : 10,6) et Trail des Terres de Saône, tracés de la page de l'édition 2027 (26 km : 26,0 ; 18 km : 18,3 ; 10 km : 10,1).
+- GPX non repris : Trail du Haut Clunysois (tracés 2026 publiés, mais l'édition 2027 est annoncée à Tramayes et la précédente était à Dompierre) ; La Transmontagne (VisuGPX), Trail de la Vallée Baumoise (Openrunner), Trail du Revermont et TCFC (Trace de Trail) : pas de fichier en téléchargement direct sur les pages lues.
+- Reporté : O'xyrace Trail Blanc Jurassien (Prémanon), janvier 2027 reporté par l'organisateur au 22/01/2028. Non ajouté.
+- Sites inaccessibles : traildelachouette.fr et traildusautdudoubs.com (503, fiche d'inscription utilisée à la place), lanvertoise.e-monsite.com (403). La recherche Klikego par département n'a renvoyé aucune course de la zone.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - **À traiter en premier :** Trail Blanc du Grandvaux (06/02, 16 et 8 km, inscriptions Njuko ouvertes) : commune absente de la fiche, Saint-Pierre (39) selon les calendriers. Trail du Chat Perché (Dole, 04/12/2027 sur le site officiel) : distances 2027 non publiées.
+  - Site officiel encore sur 2026 : L'Épercienne, Trail de la Madone, Trail du Pic d'Oliferne, Panora'Trail, La Ruhannaise, Trail du Tacot, Trail de Gâcogne, Trail de la Chapelle, Trail Amazy Pentraid, Trail de la Chaume, L'Augusto Trail (« mai 2027 », sans jour), Trail la Charolaise, Trail de Tanlay, Trail d'Accolay. **La Nièvre n'a encore aucun événement en base.**
+  - Dates u-Trail « à confirmer », non vérifiées chez l'organisateur : une soixantaine de courses, dont Traversée des Hautes Côtes de nuit, Trail de Pommard, Trail du CEP, Alésia Trail, Trail du Val Suzon, Belfortrail, Trail des Échelles de la Mort, Trail des Sangliers, Trail des 1000 Étangs, Saint Bar'trail, Trail Volodalen, Trail des 7 Monts, Poyautrail, Trail de la Roche Marquée.
+  - Exclus : duos (Run et Rando et Trail de la Saint-Valentin, Duo des Foncines), Les Gueules Noires du Trail des Mines (50 km en équipe, sans balisage), route ou nature non précisée (La Printanière de Pelousey, Foulées Marcignotes, Corrida de Seurre, Marathon des Vins de la Côte Chalonnaise, Marathon d'Auxerre), backyards, relais, marches, courses enfants, Zeoff (traces en étapes).
+- **À vérifier à la main :**
+  - Trail du Saut du Doubs (« annoncé ») : fiche d'inscription encore en préparation par l'organisateur, 36, 25 et 12 km susceptibles de changer. La Transmontagne (« annoncé ») : le 14/03 est déduit du règlement d'inscription (PPS valable « au 14 mars 2027 », inscriptions jusqu'au 12 mars).
+  - Trail de Gergueil et Trail du Haut Clunysois : distances 2026 (« distancesEdition »). Pour le second, le 30 km environ et le trail découverte ne sont pas saisis.
+  - Trail du Jovinien : 42, 24, 13 et 8 km selon le menu du site, 34 et 23,5 km dans le texte ; D+ non renseignés. Trail du Vieux Semur : 26 km sur le site, 27 km dans le règlement.
+  - TCFC : D+ du site officiel retenus, légèrement différents sur Even Outdoor. Maison du Comté : distances des fiches retenues (23 et 12 km), le texte dit 24 et 11 km. Trail des Crêtes : D+ 240 et 490 m sur les fiches, 290 et 540 m dans le texte.
+  - Trail de la Vallée Baumoise : D+ du 42 km non publié. Trail des Reculées : le 13 km est sans chrono.
+  - Communes données par u-Trail et non lues sur la source officielle : Foncine-le-Haut, Le Frasnois, Goux-les-Usiers, Vesoul (Foulées Mélinoises), Longevilles-Mont-d'Or (UTMJ, départs différents selon les courses).
+  - Val Foncine Trail, UTMJ (75 km et moins, 105 km) et Transju'Trails (15 et 10 km) : jour de course non renseigné. Trail des 3 Châteaux : départs à Autun, Broye, Saint-Symphorien-de-Marmagne et au Creusot, coordonnées du Creusot.
+  - Coordonnées des mairies (approximatives) pour toutes les courses, sauf les deux qui ont un GPX.
+
 ## 2026-12-28 — groupe 2 : Belgique, Luxembourg, Allemagne, Pays-Bas (+ Suisse et Italie, pays prioritaires)
 
 - Passage Europe du lundi, après le passage France (zone 13). 9 recherches web et environ 50 pages consultées (plafond d'une soixantaine). Toutes les sources retenues sont des sites d'organisateurs, dont trailrun.be pour la Belgique et les Pays-Bas.
