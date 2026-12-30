@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "id": "christmas-run-2026",
@@ -57,6 +57,33 @@
           "id": "tetrail-decouve-2027-9-5k",
           "name": "9,5 km",
           "distanceKm": 9.5,
+          "elevationGain": null,
+          "date": "2027-01-02",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-in-citadella-2027",
+      "name": "Trail in Citadella",
+      "city": "Calvi",
+      "region": "Corse",
+      "department": "Haute-Corse",
+      "country": "France",
+      "lat": 42.5675,
+      "lng": 8.7569,
+      "coordsApprox": true,
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "status": "confirmé",
+      "website": "https://www.sportincalvi.com/trail-in-citadella",
+      "source": "https://in.njuko.com/trail-in-citadella-261792767438625",
+      "lastVerified": "2026-12-30",
+      "races": [
+        {
+          "id": "trail-in-citadella-2027-9k",
+          "name": "Trail urbain nocturne 9 km",
+          "distanceKm": 9,
           "elevationGain": null,
           "date": "2027-01-02",
           "gpx": null
@@ -3908,6 +3935,41 @@
       ]
     },
     {
+      "id": "restonica-trail-blanc-2027",
+      "name": "Restonica Trail Blanc",
+      "city": "Albertacce",
+      "region": "Corse",
+      "department": "Haute-Corse",
+      "country": "France",
+      "lat": 42.328,
+      "lng": 8.9849,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.restonicatrail.fr/la-course-le-trail-blanc/",
+      "source": "https://www.restonicatrail.fr/la-course-le-trail-blanc/",
+      "lastVerified": "2026-12-30",
+      "races": [
+        {
+          "id": "restonica-trail-blanc-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 630,
+          "date": "2027-01-31",
+          "gpx": null
+        },
+        {
+          "id": "restonica-trail-blanc-2027-8k",
+          "name": "Course d'initiation 8 km",
+          "distanceKm": 8,
+          "elevationGain": 280,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "coordsApprox": true,
       "lastVerified": "2026-12-21",
       "id": "santa-maria-trail-2027",
@@ -4891,6 +4953,33 @@
           "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-02-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "a-girandulata-di-u-gozzi-2027",
+      "name": "A Girandulata di U Gozzi",
+      "city": "Afa",
+      "region": "Corse",
+      "department": "Corse-du-Sud",
+      "country": "France",
+      "lat": 41.9837,
+      "lng": 8.797,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://csmezzavia.com/a-girandulata/",
+      "source": "https://csmezzavia.com/a-girandulata/la-course/",
+      "lastVerified": "2026-12-30",
+      "races": [
+        {
+          "id": "a-girandulata-di-u-gozzi-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 750,
+          "date": "2027-02-07",
           "gpx": null
         }
       ]
@@ -24053,6 +24142,52 @@
       ]
     },
     {
+      "id": "trail-napoleon-2027",
+      "name": "Trail Napoléon",
+      "city": "Ajaccio",
+      "region": "Corse",
+      "department": "Corse-du-Sud",
+      "country": "France",
+      "lat": 41.91665,
+      "lng": 8.72483,
+      "coordsApprox": false,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://www.trailnapoleon.fr/",
+      "source": "https://www.trailnapoleon.fr/",
+      "lastVerified": "2026-12-30",
+      "races": [
+        {
+          "id": "trail-napoleon-2027-41k",
+          "name": "Trail Impérial 41 km",
+          "distanceKm": 41,
+          "elevationGain": 2000,
+          "date": "2027-05-09",
+          "gpx": "data/gpx/trail-napoleon-2027-41k.gpx",
+          "gpxSource": "https://www.trailnapoleon.fr/wp-content/uploads/2026/10/trail_napoleon_imperial_2027_ok-23995726-1791374926-541.gpx"
+        },
+        {
+          "id": "trail-napoleon-2027-25k",
+          "name": "Trail Napoléon Classic 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1400,
+          "date": "2027-05-09",
+          "gpx": "data/gpx/trail-napoleon-2027-25k.gpx",
+          "gpxSource": "https://www.trailnapoleon.fr/wp-content/uploads/2026/10/trail_napoleon_classic_2027_ok-24115450-1791374846-226.gpx"
+        },
+        {
+          "id": "trail-napoleon-2027-10k",
+          "name": "Trail des Aiglons 10 km",
+          "distanceKm": 10.2,
+          "elevationGain": 400,
+          "date": "2027-05-08",
+          "gpx": "data/gpx/trail-napoleon-2027-10k.gpx",
+          "gpxSource": "https://www.trailnapoleon.fr/wp-content/uploads/2026/10/trail_des_aiglons_2027_ok-21093550-1791374785-831.gpx"
+        }
+      ]
+    },
+    {
       "id": "bubry-trail-du-brandifout-2027",
       "name": "Bubry Trail du Brandifout",
       "city": "Bubry",
@@ -28553,6 +28688,49 @@
           "distanceKm": 16,
           "elevationGain": null,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "a-petralbinca-2027",
+      "name": "A Petralbinca",
+      "city": "Pietralba",
+      "region": "Corse",
+      "department": "Haute-Corse",
+      "country": "France",
+      "lat": 42.5462,
+      "lng": 9.1852,
+      "coordsApprox": true,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-05",
+      "status": "confirmé",
+      "website": "https://apetralbinca.fr/",
+      "source": "https://in.njuko.com/a-petralbinca-271797526034500",
+      "lastVerified": "2026-12-30",
+      "races": [
+        {
+          "id": "a-petralbinca-2027-45k",
+          "name": "L'Alturaghja 45 km",
+          "distanceKm": 45,
+          "elevationGain": 3000,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "a-petralbinca-2027-22k",
+          "name": "A Petralbinca 22 km",
+          "distanceKm": 22,
+          "elevationGain": 1500,
+          "date": "2027-06-05",
+          "gpx": null
+        },
+        {
+          "id": "a-petralbinca-2027-11k",
+          "name": "A Castagna 11 km",
+          "distanceKm": 11,
+          "elevationGain": 700,
+          "date": "2027-06-05",
           "gpx": null
         }
       ]
@@ -34119,6 +34297,33 @@
       ]
     },
     {
+      "id": "a-corsa-di-l-oriente-2027",
+      "name": "A Corsa di l'Oriente",
+      "city": "Ghisoni",
+      "region": "Corse",
+      "department": "Haute-Corse",
+      "country": "France",
+      "lat": 42.1034,
+      "lng": 9.213,
+      "coordsApprox": true,
+      "startDate": "2027-08-01",
+      "endDate": "2027-08-01",
+      "status": "confirmé",
+      "website": "https://www.coursedeloriente.fr/",
+      "source": "https://www.coursedeloriente.fr/inscriptions/",
+      "lastVerified": "2026-12-30",
+      "races": [
+        {
+          "id": "a-corsa-di-l-oriente-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 2000,
+          "date": "2027-08-01",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "les-courses-du-jura-alsacien-2027",
       "name": "Les Courses du Jura alsacien",
       "city": "Ferrette",
@@ -34158,6 +34363,52 @@
           "elevationGain": 100,
           "date": "2027-08-01",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "via-romana-2027",
+      "name": "Via Romana",
+      "city": "Carpineto",
+      "region": "Corse",
+      "department": "Haute-Corse",
+      "country": "France",
+      "lat": 42.35785,
+      "lng": 9.37901,
+      "coordsApprox": false,
+      "startDate": "2027-08-01",
+      "endDate": "2027-08-01",
+      "status": "confirmé",
+      "website": "https://www.wmaker.net/viaromana/",
+      "source": "https://www.wmaker.net/viaromana/",
+      "lastVerified": "2026-12-30",
+      "races": [
+        {
+          "id": "via-romana-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": null,
+          "date": "2027-08-01",
+          "gpx": "data/gpx/via-romana-2027-50k.gpx",
+          "gpxSource": "https://www.wmaker.net/viaromana/attachment/2771624/"
+        },
+        {
+          "id": "via-romana-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-08-01",
+          "gpx": "data/gpx/via-romana-2027-23k.gpx",
+          "gpxSource": "https://www.wmaker.net/viaromana/attachment/2771625/"
+        },
+        {
+          "id": "via-romana-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-08-01",
+          "gpx": "data/gpx/via-romana-2027-13k.gpx",
+          "gpxSource": "https://www.wmaker.net/viaromana/attachment/2771623/"
         }
       ]
     },
@@ -37417,6 +37668,73 @@
           "distanceKm": 31.5,
           "elevationGain": 1210,
           "date": "2027-10-23"
+        }
+      ]
+    },
+    {
+      "id": "corsica-coast-trail-2027",
+      "name": "Corsica Coast Trail (trail à étapes)",
+      "city": "Rogliano",
+      "region": "Corse",
+      "department": "Haute-Corse",
+      "country": "France",
+      "lat": 42.9554,
+      "lng": 9.4178,
+      "coordsApprox": true,
+      "startDate": "2027-10-23",
+      "endDate": "2027-10-31",
+      "status": "confirmé",
+      "website": "https://corsicacoast.com/",
+      "source": "https://corsicacoast.com/etapes/",
+      "lastVerified": "2026-12-30",
+      "races": [
+        {
+          "id": "corsica-coast-trail-2027-160k",
+          "name": "6 étapes, parcours long 160 km",
+          "distanceKm": 160,
+          "elevationGain": null,
+          "date": "2027-10-24",
+          "gpx": null
+        },
+        {
+          "id": "corsica-coast-trail-2027-80k",
+          "name": "6 étapes, parcours court 80 km",
+          "distanceKm": 80,
+          "elevationGain": null,
+          "date": "2027-10-24",
+          "gpx": null
+        },
+        {
+          "id": "corsica-coast-trail-2027-nord-81k",
+          "name": "CCT Nord, 3 étapes, parcours long 81 km",
+          "distanceKm": 81,
+          "elevationGain": null,
+          "date": "2027-10-24",
+          "gpx": null
+        },
+        {
+          "id": "corsica-coast-trail-2027-nord-39k",
+          "name": "CCT Nord, 3 étapes, parcours court 39 km",
+          "distanceKm": 39,
+          "elevationGain": null,
+          "date": "2027-10-24",
+          "gpx": null
+        },
+        {
+          "id": "corsica-coast-trail-2027-sud-77k",
+          "name": "CCT Sud, 3 étapes, parcours long 77 km",
+          "distanceKm": 77,
+          "elevationGain": null,
+          "date": "2027-10-28",
+          "gpx": null
+        },
+        {
+          "id": "corsica-coast-trail-2027-sud-40k",
+          "name": "CCT Sud, 3 étapes, parcours court 40 km",
+          "distanceKm": 40,
+          "elevationGain": null,
+          "date": "2027-10-28",
+          "gpx": null
         }
       ]
     },

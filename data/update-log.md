@@ -2,6 +2,26 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-30 — France – Corse (zone 15)
+
+- Seul événement corse déjà en base : Restonica Trail by UTMB, vérifié le 14/12 (moins de 30 jours), donc pas de revérification.
+- Découverte : calendriers u-Trail, GoTrail (54 fiches), RunTrail et Sas Départ, et une quinzaine de recherches web. Vérification sur les sites des organisateurs et les fiches Njuko. Environ 140 pages lues, plus 54 requêtes vers GoTrail perdues à cause d'une adresse mal formée. Aucune page athle.fr consultée.
+- **Ajouts : 8 événements**, 20 parcours (Haute-Corse 6, Corse-du-Sud 2) : Trail in Citadella (02/01), Restonica Trail Blanc (31/01), A Girandulata di U Gozzi (07/02), Trail Napoléon (08-09/05), A Petralbinca (05/06), A Corsa di l'Oriente et Via Romana (01/08), Corsica Coast Trail (23-31/10). **Mises à jour : 0. Annulations : 0.** Loin de l'objectif de 50 à 80 : la plupart des organisateurs corses n'ont pas encore publié de date 2027.
+- **GPX récupérés : 6**, publiés par les organisateurs pour 2027 : Trail Napoléon (41 km : 40,8 mesurés ; 25 km : 24,1 ; 10,2 km : 10,8) et Via Romana (50 km : 49,0 ; 23 km : 22,0 ; 13 km : 13,1).
+- GPX non repris : A Petralbinca et A Corsa di l'Oriente (Trace de Trail, pas de fichier en téléchargement direct sur les pages lues).
+- Sites inaccessibles : sportsnconnect.com (connexion coupée, page vide par l'autre outil), utilisé par une grande partie des organisateurs corses ; corsica-run.com. Milesrepublic : erreur 429, abandonné. sportimers.com et my.raceresult.com interdisent les robots (robots.txt) : une page Sportimers et deux pages RaceResult ont été téléchargées avant lecture de ce fichier, leur contenu n'a pas été utilisé ; ne plus les consulter.
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - **À traiter en premier** (date 2027 donnée par des calendriers, non vérifiée chez l'organisateur) : Trail di Sermanu (Sermano, 10/01, Sportimers), Altore Stradella Salvatica – Acqua e Rocca di u Cavu (Zonza, 23/05, 30, 20 et 12 km, Sports'N Connect), Trail Gravona (Ucciani, 25/04 selon GoTrail, site du club encore sur 2026).
+  - Sans date 2027 publiée : Trail di Sampieru, A Mandrialinca, L'Ocanuccia, Course des Vins de Patrimonio, Trail in Monte, E Tre Torre (Cargèse), Trail de la Testa, Trail di Vallerustie, A prima cullata di u Capizzolu, Trail contre le cancer (Sartène), Tra i dui mari (Furiani), Trail des 4 Chapelles, Trail I Tre Paesi, U Giru di u Cuscionu, Trail des sapeurs-pompiers d'Ocana, Petri Bianchi Trail, Terre des Dieux, Alisgianinca Trail, Trail l'Arbaghju di Rennu, Casinca Trail, Trail de la Parata, Alta Rocca Trail (Quenza), Trail de la Contesse Mathilde, Muntagna Bastelica Trail, Trail de Cupabia, Urban Trail Aiaccina, A Luccianinca, Virades d'Eccica-Suarella, A Murianinca, U Periplu di Corti, Trail de Bonifacio, Trail in Calvi, Trail A Viculese, Sant'Appianu Trail, Trail u Castellu, City Trail di Cervioni, Trail di a Sant'Andria (Feliceto), U Spidali Trail, Spassighjata di Bastia, Spassighjata Bunifazinca, City Trail de Propriano, Urban Relais Borgo, Lisula Trail di Notte, City Trail Impérial.
+  - Exclus : 24 h de Vignetta (épreuve solidaire au temps), Infinity Trail Porticcio et 6 heures de Ciniccia (backyards), cross (CA Ajaccio, Pietrosella), Run & Gun in Corti (épreuve combinée), routes (Course A Paolina, Course de la Diversité).
+- **À vérifier à la main :**
+  - Trail Napoléon : l'Impérial est annoncé à 41 ou 42 km et 1 800 ou 2 000 m D+ selon les pages (41 km et 2 000 m retenus) ; le Classic à 1 400 ou 1 500 m (1 400 retenus). D+ du 10 km mesuré à 545 m sur le GPX, 400 m annoncés.
+  - A Petralbinca : distances de la fiche d'inscription 2027 retenues (22 km et 1 500 m, 11 km et 700 m) ; le site affiche encore 21 km et 1 400 m, 11 km et 500 m. Le 8 km est une marche, non saisi.
+  - Via Romana : D+ non publié sur les pages lues ; petit parcours annoncé à 13 ou 12 km ; les GPX sont sur la page « 2027 », dont l'article est daté du 22/07/2025.
+  - Corsica Coast Trail : 160 km sur l'accueil, 153,2 km dans le règlement 2027 ; D+ publiés par étape, total non saisi. Première étape au départ de Macinaggio (Rogliano) ; le CCT Sud part de Bocca di Gradella.
+  - Restonica Trail Blanc : 630 m D+ dans le règlement et sur l'inscription, 625 m sur la page de présentation. Trail in Citadella : D+ non publié.
+  - Coordonnées des mairies (approximatives), sauf Trail Napoléon et Via Romana (départ du GPX).
+
 ## 2026-12-29 — France – Bourgogne-Franche-Comté (zone 14)
 
 - Aucun événement de cette zone n'était déjà en base, donc aucune revérification.
