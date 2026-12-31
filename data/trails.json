@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "events": [
     {
       "id": "christmas-run-2026",
@@ -257,6 +257,33 @@
           "distanceKm": 5,
           "elevationGain": 550,
           "date": "2027-01-08",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "atp-urban-trail-2027",
+      "name": "ATP Urban Trail",
+      "city": "La Plaine-des-Palmistes",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.135,
+      "lng": 55.6258,
+      "coordsApprox": true,
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02205-atp-urban-trail/",
+      "source": "https://www.sportpro.re/courses/02205-atp-urban-trail/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "atp-urban-trail-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-01-09",
           "gpx": null
         }
       ]
@@ -860,6 +887,41 @@
           "name": "Course nature 14 km",
           "distanceKm": 14,
           "elevationGain": 400,
+          "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "raid-du-morne-pitault-2027",
+      "name": "Raid du Morne Pitault",
+      "city": "Le François",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.6154,
+      "lng": -60.9028,
+      "coordsApprox": true,
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "status": "confirmé",
+      "website": "https://www.le-sportif.com/calendrier/232114/raid-du-morne-pitault-2027-le-francois/trail-course-nature/",
+      "source": "https://www.le-sportif.com/calendrier/232114/raid-du-morne-pitault-2027-le-francois/trail-course-nature/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "raid-du-morne-pitault-2027-20k",
+          "name": "La Pitomornaise 20 km",
+          "distanceKm": 20,
+          "elevationGain": 624,
+          "date": "2027-01-10",
+          "gpx": null
+        },
+        {
+          "id": "raid-du-morne-pitault-2027-15k",
+          "name": "Les Foulées de Toto 15 km",
+          "distanceKm": 15,
+          "elevationGain": 562,
           "date": "2027-01-10",
           "gpx": null
         }
@@ -2463,6 +2525,76 @@
       ]
     },
     {
+      "id": "ekodiscotrail-des-green-2027",
+      "name": "EkoDiscoTrail des Green",
+      "city": "Sainte-Rose",
+      "region": "Guadeloupe",
+      "department": "Guadeloupe",
+      "country": "France",
+      "lat": 16.3332,
+      "lng": -61.6984,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://gwadarungreen.fr/ekotrail",
+      "source": "https://gwadarungreen.fr/ekotrail",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "ekodiscotrail-des-green-2027-19k",
+          "name": "Parcours XL 19 km",
+          "distanceKm": 19,
+          "elevationGain": 900,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "ekodiscotrail-des-green-2027-13k",
+          "name": "Parcours L 13 km",
+          "distanceKm": 13,
+          "elevationGain": 600,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "ekodiscotrail-des-green-2027-5k",
+          "name": "Découverte 5 km",
+          "distanceKm": 5,
+          "elevationGain": 200,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foulees-cote-ouest-2027",
+      "name": "Foulées de la Côte Ouest",
+      "city": "Saint-Paul",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.0097,
+      "lng": 55.2696,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02198-foulees-de-la-cote-ouest-2027/",
+      "source": "https://www.sportpro.re/courses/02198-foulees-de-la-cote-ouest-2027/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "foulees-cote-ouest-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": null,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "l-hivernale-de-la-grande-champagne-2027",
       "name": "L'Hivernale de la Grande Champagne",
       "city": "Lignières-Ambleville",
@@ -2747,6 +2879,33 @@
       ]
     },
     {
+      "id": "trail-habitations-2027",
+      "name": "Trail Habitations",
+      "city": "Rémire-Montjoly",
+      "region": "Guyane",
+      "department": "Guyane",
+      "country": "France",
+      "lat": 4.905,
+      "lng": -52.2765,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://jungle-adventures.entre2techs.fr/",
+      "source": "https://www.klikego.com/inscription/trail-habitations-2027/running-course-a-pied/1479886996157-44",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-habitations-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 600,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-nocturne-de-graces-2027",
       "name": "Trail nocturne de Grâces",
       "city": "Grâces",
@@ -2803,6 +2962,49 @@
           "name": "5 km",
           "distanceKm": 5,
           "elevationGain": null,
+          "date": "2027-01-23",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trails-volcan-transvolcano-tangue-2027",
+      "name": "Transvolcano et Trail Tangue",
+      "city": "Le Tampon",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.2782,
+      "lng": 55.5153,
+      "coordsApprox": true,
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "status": "confirmé",
+      "website": "https://www.aajm.re/",
+      "source": "https://www.aajm.re/courses/transvolcano/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trails-volcan-transvolcano-tangue-2027-67k",
+          "name": "Transvolcano 67 km",
+          "distanceKm": 67,
+          "elevationGain": 1850,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "trails-volcan-transvolcano-tangue-2027-40k",
+          "name": "Transvolcano 40 km",
+          "distanceKm": 40,
+          "elevationGain": 1240,
+          "date": "2027-01-23",
+          "gpx": null
+        },
+        {
+          "id": "trails-volcan-transvolcano-tangue-2027-22k",
+          "name": "Trail Tangue 22 km",
+          "distanceKm": 22,
+          "elevationGain": 800,
           "date": "2027-01-23",
           "gpx": null
         }
@@ -2959,6 +3161,41 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": 240,
+          "date": "2027-01-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-martiniquaise-2027",
+      "name": "La Martiniquaise",
+      "city": "Les Anses-d'Arlet",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.4911,
+      "lng": -61.0801,
+      "coordsApprox": true,
+      "startDate": "2027-01-24",
+      "endDate": "2027-01-24",
+      "status": "confirmé",
+      "website": "https://www.le-sportif.com/calendrier/234283/la-martiniquaise-2027-les-anses-darlet/trail-course-nature/",
+      "source": "https://www.le-sportif.com/calendrier/234283/la-martiniquaise-2027-les-anses-darlet/trail-course-nature/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "la-martiniquaise-2027-21k",
+          "name": "Fanm Djok 21 km",
+          "distanceKm": 21,
+          "elevationGain": 920,
+          "date": "2027-01-24",
+          "gpx": null
+        },
+        {
+          "id": "la-martiniquaise-2027-10k",
+          "name": "Katjopin 10 km",
+          "distanceKm": 10,
+          "elevationGain": 300,
           "date": "2027-01-24",
           "gpx": null
         }
@@ -3824,6 +4061,33 @@
           "name": "Petit parcours",
           "distanceKm": 8,
           "elevationGain": 330,
+          "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "folle-aventure-des-artistes-2027",
+      "name": "La Folle Aventure des Artistes",
+      "city": "Dembéni",
+      "region": "Mayotte",
+      "department": "Mayotte",
+      "country": "France",
+      "lat": -12.8434,
+      "lng": 45.1839,
+      "coordsApprox": true,
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02197-la-folle-aventure-des-artistes-2027/",
+      "source": "https://www.sportpro.re/courses/02197-la-folle-aventure-des-artistes-2027/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "folle-aventure-des-artistes-2027-50k",
+          "name": "50 km",
+          "distanceKm": 50,
+          "elevationGain": 1824,
           "date": "2027-01-31",
           "gpx": null
         }
@@ -5028,6 +5292,33 @@
       ]
     },
     {
+      "id": "festi-trail-saint-leu-2027",
+      "name": "Festi Trail de Saint-Leu",
+      "city": "Saint-Leu",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.1662,
+      "lng": 55.2869,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02191-festi-trail-de-saint-leu/",
+      "source": "https://www.sportpro.re/courses/02191-festi-trail-de-saint-leu/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "festi-trail-saint-leu-2027-25k",
+          "name": "25 km",
+          "distanceKm": 25,
+          "elevationGain": 770,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "hendaia-trail-2027",
       "name": "Hendaia Trail",
       "city": "Hendaye",
@@ -5283,6 +5574,33 @@
           "name": "11K Lou Camin",
           "distanceKm": 11,
           "elevationGain": 600,
+          "date": "2027-02-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-crete-2027",
+      "name": "Trail de la Crête",
+      "city": "Saint-Joseph",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.3786,
+      "lng": 55.6193,
+      "coordsApprox": true,
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "status": "confirmé",
+      "website": "https://chronorun974.re/trail-de-la-crete-2027/",
+      "source": "https://chronorun974.re/trail-de-la-crete-2027/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-de-la-crete-2027-29k",
+          "name": "29 km",
+          "distanceKm": 29,
+          "elevationGain": null,
           "date": "2027-02-07",
           "gpx": null
         }
@@ -5773,6 +6091,61 @@
       ]
     },
     {
+      "id": "ultra-trace-guadeloupe-2027",
+      "name": "Ultra Trace de Guadeloupe",
+      "city": "Petit-Bourg",
+      "region": "Guadeloupe",
+      "department": "Guadeloupe",
+      "country": "France",
+      "lat": 16.19066,
+      "lng": -61.59097,
+      "coordsApprox": false,
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://www.tanbourando.org/",
+      "source": "https://www.tanbourando.org/ultra-trace-guadeloupe/ut100/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "ultra-trace-guadeloupe-2027-100k",
+          "name": "UT100 (départ Pointe-Noire)",
+          "distanceKm": 100,
+          "elevationGain": 4000,
+          "date": "2027-02-13",
+          "gpx": null,
+          "gpxSource": "https://www.tanbourando.org/app/download/10987583271/UTGD_UT100.zip"
+        },
+        {
+          "id": "ultra-trace-guadeloupe-2027-55k",
+          "name": "T55 (départ Sofaïa, Sainte-Rose)",
+          "distanceKm": 55,
+          "elevationGain": 1900,
+          "date": "2027-02-14",
+          "gpx": null,
+          "gpxSource": "https://www.tanbourando.org/app/download/10987583971/UTGD_T55km.zip"
+        },
+        {
+          "id": "ultra-trace-guadeloupe-2027-25k",
+          "name": "T25",
+          "distanceKm": 25,
+          "elevationGain": 860,
+          "date": "2027-02-12",
+          "gpx": "data/gpx/ultra-trace-guadeloupe-2027-25k.gpx",
+          "gpxSource": "https://www.tanbourando.org/app/download/10936582571/T25.gpx?t=1750079950"
+        },
+        {
+          "id": "ultra-trace-guadeloupe-2027-10k",
+          "name": "T10",
+          "distanceKm": 10,
+          "elevationGain": 170,
+          "date": "2027-02-14",
+          "gpx": null,
+          "gpxSource": "https://www.tanbourando.org/app/download/10987584771/UT_Parcours_GPX.zip"
+        }
+      ]
+    },
+    {
       "id": "aymon-trail-2027",
       "name": "Aymon Trail",
       "city": "Bogny-sur-Meuse",
@@ -6159,6 +6532,33 @@
       ]
     },
     {
+      "id": "trail-sclerose-en-plaques-avirons-2027",
+      "name": "Trail Sclérose en Plaques",
+      "city": "Les Avirons",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.2419,
+      "lng": 55.3334,
+      "coordsApprox": true,
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "status": "confirmé",
+      "website": "https://chronometrage.com/events/trailscleroseenplaques-2",
+      "source": "https://chronometrage.com/events/trailscleroseenplaques-2",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-sclerose-en-plaques-avirons-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": 1200,
+          "date": "2027-02-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "course-nature-de-la-choinette-2027",
       "name": "Course nature de la Choinette",
       "city": "Chasné-sur-Illet",
@@ -6336,6 +6736,41 @@
           "name": "Course nature 10 km",
           "distanceKm": 10,
           "elevationGain": null,
+          "date": "2027-02-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "mythik-lorrinoise-2027",
+      "name": "Mythik Lorrinoise",
+      "city": "Le Lorrain",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.8327,
+      "lng": -61.0556,
+      "coordsApprox": true,
+      "startDate": "2027-02-14",
+      "endDate": "2027-02-14",
+      "status": "confirmé",
+      "website": "https://www.le-sportif.com/calendrier/234578/mythik-lorrinoise-2027-le-lorrain/trail-course-nature/",
+      "source": "https://www.le-sportif.com/calendrier/234578/mythik-lorrinoise-2027-le-lorrain/trail-course-nature/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "mythik-lorrinoise-2027-42k",
+          "name": "Mythik Lorrinoise 42 km",
+          "distanceKm": 42,
+          "elevationGain": 1355,
+          "date": "2027-02-14",
+          "gpx": null
+        },
+        {
+          "id": "mythik-lorrinoise-2027-23k",
+          "name": "Trail de la Rivière Capot 23 km",
+          "distanceKm": 23,
+          "elevationGain": 700,
           "date": "2027-02-14",
           "gpx": null
         }
@@ -6701,6 +7136,76 @@
           "distanceKm": 10,
           "elevationGain": 350,
           "date": "2027-02-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "bois-d-olives-urban-trail-2027",
+      "name": "Bois d'Olives Urban Trail",
+      "city": "Saint-Pierre",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.3418,
+      "lng": 55.4778,
+      "coordsApprox": true,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02203-bois-dolives-urban-trail-2027-/",
+      "source": "https://www.sportpro.re/courses/02203-bois-dolives-urban-trail-2027-/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "bois-d-olives-urban-trail-2027-19k",
+          "name": "19 km",
+          "distanceKm": 19,
+          "elevationGain": null,
+          "date": "2027-02-20",
+          "gpx": null
+        },
+        {
+          "id": "bois-d-olives-urban-trail-2027-5k",
+          "name": "5 km",
+          "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-02-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "foyal-urban-trail-2027",
+      "name": "Foyal Urban Trail",
+      "city": "Fort-de-France",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.6072,
+      "lng": -61.0695,
+      "coordsApprox": true,
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "status": "confirmé",
+      "website": "https://mairiesportive972.fr/",
+      "source": "https://www.le-sportif.com/calendrier/237065/foyal-urban-trail-extreme-edition-2027-fort-de-france/trail-course-nature/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "foyal-urban-trail-2027-22k",
+          "name": "Iguane Trail 22 km",
+          "distanceKm": 22,
+          "elevationGain": 571,
+          "date": "2027-02-20",
+          "gpx": null
+        },
+        {
+          "id": "foyal-urban-trail-2027-15k",
+          "name": "Mangouss Trail 15 km",
+          "distanceKm": 15,
+          "elevationGain": 522,
+          "date": "2027-02-20",
           "gpx": null
         }
       ]
@@ -8029,6 +8534,34 @@
       ]
     },
     {
+      "id": "trail-des-anglais-2027",
+      "name": "Trail des Anglais",
+      "city": "Le Port",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -20.94942,
+      "lng": 55.29342,
+      "coordsApprox": false,
+      "startDate": "2027-02-28",
+      "endDate": "2027-02-28",
+      "status": "confirmé",
+      "website": "https://traildesanglais.re/",
+      "source": "https://traildesanglais.re/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-des-anglais-2027-30k",
+          "name": "30 km",
+          "distanceKm": 30,
+          "elevationGain": 1270,
+          "date": "2027-02-28",
+          "gpx": "data/gpx/trail-des-anglais-2027-30k.gpx",
+          "gpxSource": "https://ilop.re/storage/v1/object/public/images/1783583953850_trail-des-anglais-2026.gpx"
+        }
+      ]
+    },
+    {
       "id": "trail-du-revermont-2027",
       "name": "Trail du Revermont",
       "city": "Cuiseaux",
@@ -9203,6 +9736,33 @@
       ]
     },
     {
+      "id": "trail-kalukuli-2027",
+      "name": "Trail Kalukuli de nuit",
+      "city": "Kourou",
+      "region": "Guyane",
+      "department": "Guyane",
+      "country": "France",
+      "lat": 5.1581,
+      "lng": -52.6427,
+      "coordsApprox": true,
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "status": "confirmé",
+      "website": "https://jungle-adventures.entre2techs.fr/",
+      "source": "https://jungle-adventures.entre2techs.fr/evenements",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-kalukuli-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": null,
+          "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-sud-touraine-2027",
       "name": "Trail Sud Touraine",
       "city": "Chambon",
@@ -9241,6 +9801,33 @@
           "distanceKm": 12,
           "elevationGain": 300,
           "date": "2027-03-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "cap-volcan-2027",
+      "name": "Cap Volcan",
+      "city": "Saint-Joseph",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.3786,
+      "lng": 55.6193,
+      "coordsApprox": true,
+      "startDate": "2027-03-07",
+      "endDate": "2027-03-07",
+      "status": "annoncé",
+      "website": "https://chronorun974.re/courses-2/",
+      "source": "https://chronorun974.re/courses-2/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "cap-volcan-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-03-07",
           "gpx": null
         }
       ]
@@ -12294,6 +12881,68 @@
       ]
     },
     {
+      "id": "verticale-de-la-fenetre-2027",
+      "name": "Verticale de la Fenêtre",
+      "city": "Saint-Louis",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.2866,
+      "lng": 55.4092,
+      "coordsApprox": true,
+      "startDate": "2027-03-14",
+      "endDate": "2027-03-14",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02215-verticale-de-la-fenetre-championnat-de-montagne-/",
+      "source": "https://www.sportpro.re/courses/02215-verticale-de-la-fenetre-championnat-de-montagne-/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "verticale-de-la-fenetre-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 1300,
+          "date": "2027-03-14",
+          "gpx": null
+        },
+        {
+          "id": "verticale-de-la-fenetre-2027-8k",
+          "name": "8,5 km",
+          "distanceKm": 8.5,
+          "elevationGain": 923,
+          "date": "2027-03-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-trans-reunion-2027",
+      "name": "La Trans'Réunion",
+      "city": "Saint-Philippe",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.3594,
+      "lng": 55.7677,
+      "coordsApprox": true,
+      "startDate": "2027-03-16",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://travelconceptsport.com/produit/la-trans-reunion-course-par-etapes-15-au-22-mars-2027/",
+      "source": "https://travelconceptsport.com/produit/la-trans-reunion-course-par-etapes-15-au-22-mars-2027/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "la-trans-reunion-2027-134k",
+          "name": "134 km en 5 étapes",
+          "distanceKm": 134,
+          "elevationGain": 7700,
+          "date": "2027-03-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "chianti-ultra-trail-2027",
       "name": "Chianti Ultra Trail by UTMB",
       "city": "Radda in Chianti",
@@ -12483,6 +13132,33 @@
           "id": "nocturne-d-allauch-2027-5k",
           "name": "Nocturne d'Allauch 5 km",
           "distanceKm": 5,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "entrails-du-fort-desaix-2027",
+      "name": "Les Entrails du Fort Desaix",
+      "city": "Fort-de-France",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.6072,
+      "lng": -61.0695,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://www.le-sportif.com/calendrier/235901/le-trail-les-entrails-du-fort-desaix-2027-fort-de-france/cross/",
+      "source": "https://www.le-sportif.com/calendrier/235901/le-trail-les-entrails-du-fort-desaix-2027-fort-de-france/cross/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "entrails-du-fort-desaix-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
           "elevationGain": null,
           "date": "2027-03-20",
           "gpx": null
@@ -14328,6 +15004,57 @@
           "name": "VO2 Suc 24 km",
           "distanceKm": 24,
           "elevationGain": 1100,
+          "date": "2027-03-21",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "woulib-113-xtrem-2027",
+      "name": "Woulib 113 Xtrem",
+      "city": "Le Morne-Rouge",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.7728,
+      "lng": -61.1348,
+      "coordsApprox": true,
+      "startDate": "2027-03-21",
+      "endDate": "2027-03-21",
+      "status": "confirmé",
+      "website": "https://www.le-sportif.com/calendrier/234705/woulib-113-xtrem-2027-le-morne-rouge/trail-course-nature/",
+      "source": "https://www.le-sportif.com/calendrier/234705/woulib-113-xtrem-2027-le-morne-rouge/trail-course-nature/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "woulib-113-xtrem-2027-61k",
+          "name": "Woulib 113 Xtrem 61 km",
+          "distanceKm": 61,
+          "elevationGain": 3197,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "woulib-113-xtrem-2027-30k",
+          "name": "L'Émeraude 30 km",
+          "distanceKm": 30,
+          "elevationGain": 1450,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "woulib-113-xtrem-2027-21k",
+          "name": "Won an Bwa 21 km",
+          "distanceKm": 21,
+          "elevationGain": 740,
+          "date": "2027-03-21",
+          "gpx": null
+        },
+        {
+          "id": "woulib-113-xtrem-2027-18k",
+          "name": "Wouvê Zie'W 18 km",
+          "distanceKm": 18,
+          "elevationGain": 794,
           "date": "2027-03-21",
           "gpx": null
         }
@@ -17229,6 +17956,41 @@
       ]
     },
     {
+      "id": "trail-des-agriculteurs-2027",
+      "name": "Trail des Agriculteurs",
+      "city": "Le Tampon",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.2782,
+      "lng": 55.5153,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02210-trail-des-agriculteurs/",
+      "source": "https://www.sportpro.re/courses/02210-trail-des-agriculteurs/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-des-agriculteurs-2027-24k",
+          "name": "24 km",
+          "distanceKm": 24,
+          "elevationGain": 660,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-agriculteurs-2027-14k",
+          "name": "Trail découverte 14 km",
+          "distanceKm": 14,
+          "elevationGain": 600,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-coteaux-de-guerville-2027",
       "name": "Trail des Coteaux de Guerville",
       "city": "Guerville",
@@ -18132,6 +18894,41 @@
       ]
     },
     {
+      "id": "trail-griffe-du-diable-2027",
+      "name": "Trail Griffe du Diable",
+      "city": "Le Tampon",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.2782,
+      "lng": 55.5153,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://www.aajm.re/",
+      "source": "https://www.aajm.re/courses/griffe-du-diable/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-griffe-du-diable-2027-27k",
+          "name": "27 km",
+          "distanceKm": 27,
+          "elevationGain": 740,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-griffe-du-diable-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 360,
+          "date": "2027-04-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-des-balcons-d-azur-2027",
       "name": "XTERRA Trail des Balcons d'Azur",
       "city": "Mandelieu-la-Napoule",
@@ -18580,6 +19377,33 @@
       ]
     },
     {
+      "id": "la-ronde-de-cilaos-2027",
+      "name": "La Ronde de Cilaos",
+      "city": "Cilaos",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.1366,
+      "lng": 55.4699,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "annoncé",
+      "website": "https://www.sportpro.re/courses/02217-la-ronde-de-cilaos/",
+      "source": "https://www.sportpro.re/courses/02217-la-ronde-de-cilaos/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "la-ronde-de-cilaos-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": null,
+          "date": "2027-04-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "foulees-nature-saint-ovin-2027",
       "name": "Les Foulées Nature de Saint-Ovin",
       "city": "Saint-Ovin",
@@ -18873,6 +19697,33 @@
           "date": "2027-04-11",
           "gpx": "data/gpx/trail-de-la-ligne-rouge-2027-10k.gpx",
           "gpxSource": "https://trail-ligne-rouge.adeorun.com/parcours/clqf36k1k01h1p9z2ek1jxc7f.gpx"
+        }
+      ]
+    },
+    {
+      "id": "trail-des-ananas-2027",
+      "name": "Trail des Ananas",
+      "city": "Saint-Denis",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -20.8794,
+      "lng": 55.4478,
+      "coordsApprox": true,
+      "startDate": "2027-04-11",
+      "endDate": "2027-04-11",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02201-trail-des-ananas/",
+      "source": "https://www.sportpro.re/courses/02201-trail-des-ananas/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-des-ananas-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 1100,
+          "date": "2027-04-11",
+          "gpx": null
         }
       ]
     },
@@ -19893,6 +20744,41 @@
       ]
     },
     {
+      "id": "la-up-down-2027",
+      "name": "La Up & Down",
+      "city": "La Possession",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -20.9265,
+      "lng": 55.3359,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://www.topchrono.run/evenements/la-up-down-2027/",
+      "source": "https://www.topchrono.run/evenements/la-up-down-2027/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "la-up-down-2027-up-10k",
+          "name": "UP (montée) 10 km",
+          "distanceKm": 10,
+          "elevationGain": 1000,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "la-up-down-2027-down-10k",
+          "name": "DOWN (descente) 10 km",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "marathon-trail-perigord-pourpre-2027",
       "name": "Marathon Trail Périgord Pourpre",
       "city": "Monbazillac",
@@ -19914,6 +20800,41 @@
           "name": "42 km",
           "distanceKm": 42,
           "elevationGain": null,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "sam-horizon-trail-2027",
+      "name": "Sam Horizon Trail",
+      "city": "Saint-Esprit",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.5606,
+      "lng": -60.9372,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://www.le-sportif.com/calendrier/229960/sam-horizon-trail-2027-saint-esprit/trail-course-nature/",
+      "source": "https://www.le-sportif.com/calendrier/229960/sam-horizon-trail-2027-saint-esprit/trail-course-nature/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "sam-horizon-trail-2027-32k",
+          "name": "Sam Kraz 32 km",
+          "distanceKm": 32,
+          "elevationGain": 1022,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "sam-horizon-trail-2027-23k",
+          "name": "Dekolaj 23 km",
+          "distanceKm": 23,
+          "elevationGain": 837,
           "date": "2027-04-18",
           "gpx": null
         }
@@ -20601,6 +21522,49 @@
       ]
     },
     {
+      "id": "le-d-tour-2027",
+      "name": "Le D'Tour et Camélia Raid",
+      "city": "Saint-Denis",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -20.8794,
+      "lng": 55.4478,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02224-le-dtour-2027/",
+      "source": "https://www.sportpro.re/courses/02224-le-dtour-2027/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "le-d-tour-2027-70k",
+          "name": "Le Grand D'Tour 70 km",
+          "distanceKm": 70,
+          "elevationGain": 2453,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "le-d-tour-2027-45k",
+          "name": "Le Petit D'Tour 45 km",
+          "distanceKm": 45,
+          "elevationGain": 1510,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "le-d-tour-2027-25k",
+          "name": "Camélia Raid 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1273,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "les-lucioles-roquebrune-2027",
       "name": "Les Lucioles – Trail nocturne",
       "city": "Roquebrune-sur-Argens",
@@ -21256,6 +22220,41 @@
           "id": "trail-n-loue-2027-20k",
           "name": "Trail des Sources 20 km",
           "distanceKm": 20,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trails-cariacou-33-collines-2027",
+      "name": "Trails Cariacou et 33 Collines",
+      "city": "Kourou",
+      "region": "Guyane",
+      "department": "Guyane",
+      "country": "France",
+      "lat": 5.1581,
+      "lng": -52.6427,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-24",
+      "status": "confirmé",
+      "website": "https://jungle-adventures.entre2techs.fr/",
+      "source": "https://jungle-adventures.entre2techs.fr/evenements",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trails-cariacou-33-collines-2027-24k",
+          "name": "33 Collines 24 km",
+          "distanceKm": 24,
+          "elevationGain": null,
+          "date": "2027-04-24",
+          "gpx": null
+        },
+        {
+          "id": "trails-cariacou-33-collines-2027-11k",
+          "name": "Cariacou 11 km",
+          "distanceKm": 11,
           "elevationGain": null,
           "date": "2027-04-24",
           "gpx": null
@@ -23151,6 +24150,49 @@
       ]
     },
     {
+      "id": "la-salazienne-2027",
+      "name": "La Salazienne",
+      "city": "Salazie",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.0276,
+      "lng": 55.5391,
+      "coordsApprox": true,
+      "startDate": "2027-05-06",
+      "endDate": "2027-05-06",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02225-la-salazienne-2027/",
+      "source": "https://www.sportpro.re/courses/02225-la-salazienne-2027/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "la-salazienne-2027-55k",
+          "name": "La Méga Salazienne 55 km",
+          "distanceKm": 55,
+          "elevationGain": 3600,
+          "date": "2027-05-06",
+          "gpx": null
+        },
+        {
+          "id": "la-salazienne-2027-31k",
+          "name": "La Salazienne 31 km",
+          "distanceKm": 31,
+          "elevationGain": 1600,
+          "date": "2027-05-06",
+          "gpx": null
+        },
+        {
+          "id": "la-salazienne-2027-20k",
+          "name": "La Mini Salazienne 20 km",
+          "distanceKm": 20,
+          "elevationGain": 1000,
+          "date": "2027-05-06",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-baie-et-bocage-2027",
       "name": "Trail Baie et Bocage",
       "city": "Bacilly",
@@ -23899,6 +24941,65 @@
           "distanceKm": 18,
           "elevationGain": null,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "tchimbe-raid-2027",
+      "name": "Tchimbé Raid Ultra Trail",
+      "city": "Basse-Pointe",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.8685,
+      "lng": -61.1201,
+      "coordsApprox": true,
+      "startDate": "2027-05-08",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://www.le-sportif.com/calendrier/230315/tchimbe-raid-ultra-trail-martinique-2027-basse-pointe-shoelcher/trail-course-nature/",
+      "source": "https://www.le-sportif.com/calendrier/230315/tchimbe-raid-ultra-trail-martinique-2027-basse-pointe-shoelcher/trail-course-nature/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "tchimbe-raid-2027-104k",
+          "name": "Tchimbé Raid Ultra Trail 104 km",
+          "distanceKm": 104,
+          "elevationGain": 4900,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "tchimbe-raid-2027-55k",
+          "name": "Tchimbé de la Pelée 55 km",
+          "distanceKm": 55,
+          "elevationGain": 2523,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "tchimbe-raid-2027-52k",
+          "name": "Tchimbé Volcan 52 km (départ Morne-Rouge)",
+          "distanceKm": 52,
+          "elevationGain": 2300,
+          "date": "2027-05-08",
+          "gpx": null
+        },
+        {
+          "id": "tchimbe-raid-2027-24k",
+          "name": "Tchimbé des Mornes 24 km (départ Saint-Joseph)",
+          "distanceKm": 24,
+          "elevationGain": 1150,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "tchimbe-raid-2027-16k",
+          "name": "Tchimbé Piton 16 km",
+          "distanceKm": 16,
+          "elevationGain": 550,
+          "date": "2027-05-09",
           "gpx": null
         }
       ]
@@ -25152,6 +26253,33 @@
           "name": "11 km",
           "distanceKm": 11,
           "elevationGain": null,
+          "date": "2027-05-15",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-minuit-2027",
+      "name": "Trail de Minuit",
+      "city": "La Possession",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -20.9265,
+      "lng": 55.3359,
+      "coordsApprox": true,
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02216-trail-de-minuit-2027/",
+      "source": "https://www.sportpro.re/courses/02216-trail-de-minuit-2027/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-de-minuit-2027-60k",
+          "name": "60 km",
+          "distanceKm": 60,
+          "elevationGain": 3370,
           "date": "2027-05-15",
           "gpx": null
         }
@@ -26439,6 +27567,33 @@
           "name": "22 km",
           "distanceKm": 22,
           "elevationGain": 360,
+          "date": "2027-05-22",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-bonaventures-2027",
+      "name": "Trail Bonaventures",
+      "city": "Roura",
+      "region": "Guyane",
+      "department": "Guyane",
+      "country": "France",
+      "lat": 4.7285,
+      "lng": -52.3241,
+      "coordsApprox": true,
+      "startDate": "2027-05-22",
+      "endDate": "2027-05-22",
+      "status": "confirmé",
+      "website": "https://jungle-adventures.entre2techs.fr/",
+      "source": "https://jungle-adventures.entre2techs.fr/evenements",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-bonaventures-2027-13k",
+          "name": "13 km",
+          "distanceKm": 13,
+          "elevationGain": null,
           "date": "2027-05-22",
           "gpx": null
         }
@@ -29308,6 +30463,43 @@
       ]
     },
     {
+      "id": "austral-trail-2027",
+      "name": "L'Austral",
+      "city": "Saint-Joseph",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.38675,
+      "lng": 55.64714,
+      "coordsApprox": false,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "confirmé",
+      "website": "https://chronorun974.re/laustral/",
+      "source": "https://chronorun974.re/laustral/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "austral-trail-2027-62k",
+          "name": "L'Austral Trail 62 km",
+          "distanceKm": 62,
+          "elevationGain": 2700,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/austral-trail-2027-62k.gpx",
+          "gpxSource": "https://chronorun974.re/wp-content/uploads/gpx/l-austral-trail.gpx"
+        },
+        {
+          "id": "austral-trail-2027-13k",
+          "name": "Les Foulées Australes 13 km",
+          "distanceKm": 13,
+          "elevationGain": 300,
+          "date": "2027-06-06",
+          "gpx": "data/gpx/austral-trail-2027-13k.gpx",
+          "gpxSource": "https://chronorun974.re/wp-content/uploads/gpx/l-austral-13-km.gpx"
+        }
+      ]
+    },
+    {
       "id": "la-sarladaise-2027",
       "name": "La Sarladaise",
       "city": "Vitrac",
@@ -29970,6 +31162,49 @@
           "distanceKm": 13,
           "elevationGain": 670,
           "date": "2027-06-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "grande-traversee-de-mayotte-2027",
+      "name": "La Grande Traversée de Mayotte",
+      "city": "Mtsamboro",
+      "region": "Mayotte",
+      "department": "Mayotte",
+      "country": "France",
+      "lat": -12.6974,
+      "lng": 45.0693,
+      "coordsApprox": true,
+      "startDate": "2027-06-11",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02227-la-grande-traversee-de-mayotte-/",
+      "source": "https://www.sportpro.re/courses/02227-la-grande-traversee-de-mayotte-/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "grande-traversee-de-mayotte-2027-107k",
+          "name": "107 km",
+          "distanceKm": 107,
+          "elevationGain": 5000,
+          "date": "2027-06-11",
+          "gpx": null
+        },
+        {
+          "id": "grande-traversee-de-mayotte-2027-50k",
+          "name": "50 km (départ Chiconi)",
+          "distanceKm": 50,
+          "elevationGain": 2800,
+          "date": "2027-06-12",
+          "gpx": null
+        },
+        {
+          "id": "grande-traversee-de-mayotte-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 350,
+          "date": "2027-06-12",
           "gpx": null
         }
       ]
@@ -31139,6 +32374,69 @@
           "elevationGain": 250,
           "date": "2027-06-19",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-grand-bassin-mollaret-2027",
+      "name": "Trail Grand Bassin Mollaret",
+      "city": "Le Tampon",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.2782,
+      "lng": 55.5153,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-19",
+      "status": "confirmé",
+      "website": "https://www.aajm.re/",
+      "source": "https://www.aajm.re/courses/trail-grand-bassin/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-grand-bassin-mollaret-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 1170,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "trail-grand-bassin-mollaret-2027-10k",
+          "name": "Foulées du Grand-Bassin 10 km",
+          "distanceKm": 10,
+          "elevationGain": 750,
+          "date": "2027-06-19",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "ultra-marathon-des-cirques-2027",
+      "name": "Ultra Marathon des Cirques",
+      "city": "Cilaos",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.13599,
+      "lng": 55.47451,
+      "coordsApprox": false,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-20",
+      "status": "confirmé",
+      "website": "https://ultramarathondescirques.re/",
+      "source": "https://ultramarathondescirques.re/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "ultra-marathon-des-cirques-2027-64k",
+          "name": "64 km",
+          "distanceKm": 64,
+          "elevationGain": 5000,
+          "date": "2027-06-19",
+          "gpx": "data/gpx/ultra-marathon-des-cirques-2027-64k.gpx",
+          "gpxSource": "https://ilop.re/storage/v1/object/public/images/1783661601311_UMC_2026.gpx"
         }
       ]
     },
@@ -34223,6 +35521,51 @@
       "department": "Savoie"
     },
     {
+      "id": "leu-oxygene-trail-2027",
+      "name": "Leu Oxygène Trail",
+      "city": "Saint-Leu",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.1662,
+      "lng": 55.2869,
+      "coordsApprox": true,
+      "startDate": "2027-07-30",
+      "endDate": "2027-07-31",
+      "status": "annoncé",
+      "website": "https://www.canneenfleur.org/leuoxygenetrail",
+      "source": "https://www.canneenfleur.org/leuoxygenetrail",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "leu-oxygene-trail-2027-90k",
+          "name": "Traversée vers l'Ouest 90 km",
+          "distanceKm": 90,
+          "elevationGain": 4200,
+          "date": "2027-07-30",
+          "gpx": "data/gpx/leu-oxygene-trail-2027-90k.gpx",
+          "gpxSource": "https://f7f50e51-74e1-4304-8757-5e5511680f40.filesusr.com/ugd/3bb50a_7b47431e5a814750969da32505185d8e.gpx"
+        },
+        {
+          "id": "leu-oxygene-trail-2027-60k",
+          "name": "Ascension de l'Ouest 55 km",
+          "distanceKm": 55,
+          "elevationGain": 3100,
+          "date": "2027-07-31",
+          "gpx": "data/gpx/leu-oxygene-trail-2027-60k.gpx",
+          "gpxSource": "https://f7f50e51-74e1-4304-8757-5e5511680f40.filesusr.com/ugd/3bb50a_c02fe6c3572949e1a5ccc9897426c16f.gpx"
+        },
+        {
+          "id": "leu-oxygene-trail-2027-35k",
+          "name": "Sakikour 35 km",
+          "distanceKm": 35,
+          "elevationGain": 1500,
+          "date": "2027-07-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "pitz-alpine-glacier-trail-2027",
       "name": "Salomon Pitz Alpine Glacier Trail",
       "city": "Mandarfen (St. Leonhard im Pitztal)",
@@ -34967,6 +36310,33 @@
           "name": "7,5 km",
           "distanceKm": 7.5,
           "elevationGain": 170,
+          "date": "2027-08-22",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-photographes-2027",
+      "name": "Les Kms des Photographes",
+      "city": "Saint-Benoît",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.034,
+      "lng": 55.7126,
+      "coordsApprox": true,
+      "startDate": "2027-08-22",
+      "endDate": "2027-08-22",
+      "status": "confirmé",
+      "website": "https://www.sportpro.re/courses/02192-les-kms-des-photographes/",
+      "source": "https://www.sportpro.re/courses/02192-les-kms-des-photographes/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-des-photographes-2027-22k",
+          "name": "Trail des Photographes 22 km",
+          "distanceKm": 22,
+          "elevationGain": 415,
           "date": "2027-08-22",
           "gpx": null
         }
@@ -35822,6 +37192,34 @@
           "elevationGain": 300,
           "date": null,
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-urbain-saint-denis-2027",
+      "name": "Trail Urbain de Saint-Denis",
+      "city": "Saint-Denis",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -20.87255,
+      "lng": 55.44918,
+      "coordsApprox": false,
+      "startDate": "2027-09-18",
+      "endDate": "2027-09-18",
+      "status": "confirmé",
+      "website": "https://ilop.re/evenements/trail-urbain-saint-denis",
+      "source": "https://ilop.re/evenements/trail-urbain-saint-denis",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "trail-urbain-saint-denis-2027-11k",
+          "name": "11 km",
+          "distanceKm": 11,
+          "elevationGain": 110,
+          "date": "2027-09-18",
+          "gpx": "data/gpx/trail-urbain-saint-denis-2027-11k.gpx",
+          "gpxSource": "https://ilop.re/storage/v1/object/public/images/1785322043929_trail-urbain-de-st-denis-2026.gpx"
         }
       ]
     },
@@ -37440,6 +38838,33 @@
       ]
     },
     {
+      "id": "grand-raid-reunion-2027",
+      "name": "Grand Raid de La Réunion – Diagonale des Fous",
+      "city": "Saint-Pierre",
+      "region": "La Réunion",
+      "department": "La Réunion",
+      "country": "France",
+      "lat": -21.3418,
+      "lng": 55.4778,
+      "coordsApprox": true,
+      "startDate": "2027-10-14",
+      "endDate": "2027-10-17",
+      "status": "annoncé",
+      "website": "https://www.grandraid-reunion.com/",
+      "source": "https://ilop.re/evenements/grand-raid-reunion",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "grand-raid-reunion-2027-180k",
+          "name": "Diagonale des Fous 180 km",
+          "distanceKm": 180,
+          "elevationGain": 10200,
+          "date": "2027-10-14",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "foulees-pelissannaises-2027",
       "name": "Les Foulées Pélissannaises – Trails",
       "city": "Pélissanne",
@@ -37921,6 +39346,41 @@
           "distanceKm": 12,
           "elevationGain": 250,
           "date": "2027-10-29",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "diams-rock-2027",
+      "name": "Diams Rock",
+      "city": "Le Diamant",
+      "region": "Martinique",
+      "department": "Martinique",
+      "country": "France",
+      "lat": 14.4801,
+      "lng": -61.0254,
+      "coordsApprox": true,
+      "startDate": "2027-11-01",
+      "endDate": "2027-11-01",
+      "status": "confirmé",
+      "website": "https://www.le-sportif.com/calendrier/235734/diams-rock-2027-le-diamant/trail-course-nature/",
+      "source": "https://www.le-sportif.com/calendrier/235734/diams-rock-2027-le-diamant/trail-course-nature/",
+      "lastVerified": "2026-12-31",
+      "races": [
+        {
+          "id": "diams-rock-2027-25k",
+          "name": "Diam's Rock 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1200,
+          "date": "2027-11-01",
+          "gpx": null
+        },
+        {
+          "id": "diams-rock-2027-19k",
+          "name": "Sam Rock 19 km",
+          "distanceKm": 19,
+          "elevationGain": 950,
+          "date": "2027-11-01",
           "gpx": null
         }
       ]

@@ -2,6 +2,34 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-31 — France – Outre-mer (zone 16)
+
+- Aucun événement d'Outre-mer n'était en base, donc aucune revérification. Dernière zone de la liste : le prochain passage repart à la zone 0 (Haute-Savoie et Savoie).
+- Découverte : calendriers Runraid (La Réunion) et GoTrail (Réunion, Guadeloupe, Martinique), calendrier hors stade Guyane du Toucan Athletic Club, une quinzaine de recherches web. Vérification sur les sites des organisateurs et les plateformes d'inscription (Sport PRO, Chrono Run 974, Top Chrono, Chronometrage.com, Klikego, Le-Sportif, Sport-up). Environ 158 pages consultées, plafond de 150 légèrement dépassé, dont une cinquantaine de fiches Runraid.
+- **Ajouts : 43 événements**, 79 parcours (La Réunion 26, Martinique 9, Guyane 4, Guadeloupe 2, Mayotte 2). Dont Grand Raid, Trail des Anglais, Transvolcano, Ultra Marathon des Cirques, D'Tour, Tchimbé Raid, Ultra Trace de Guadeloupe, Grande Traversée de Mayotte. **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 8**, publiés par les organisateurs :
+  - page de l'édition 2027 : L'Austral (62 km : 61,5 mesurés ; 13 km : 13,1), Ultra Trace de Guadeloupe T25 (24,9 ; fichier de 2025 toujours proposé pour 2027) ;
+  - **tracés 2026** : Trail des Anglais (29,9 km, parcours 2027 annoncé identique), Ultra Marathon des Cirques (62,9), Trail Urbain de Saint-Denis (11,0), Leu Oxygène Trail (90 km : 92,2 ; 55 km : 57,7).
+- GPX non repris : Ultra Trace 100, 55 et 10 km (archives ZIP, URL notée dans `gpxSource`) ; Sakikour (tracé 2026 de 30,1 km pour 35 km annoncés en 2027) ; Trail de Goyave (édition 2027 sans date) ; Diagonale des Fous (tracé 2026, parcours 2027 non publié).
+- Sites inaccessibles : grandraid-reunion.com (en maintenance), alekour.re (contenu chargé par script, page vide), martinique.trails.courses et les sites calendrier.courses (certificat invalide).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - **À traiter en premier :** Ultra Trail des Géants, Ultra Terrestre, Speed Goat, Méga Trail de l'Ouest, Trail des Pétrels et Trail du Colorado (06-09/05/2027 selon Runraid ; inscriptions ouvertes : utoi.re/product-category/saison-2027/utg-2027/, page non lue faute de quota). La 0-3000 Trail (21/03, AléKour). Autres courses du Grand Raid (Bourbon, Mascareignes, Métis, Zembrocal) : distances 2027 à lire sur le site officiel. Trail RorotaRace (Rémire-Montjoly, 18/04) : distances absentes.
+  - Guadeloupe, dates données par le calendrier d'un autre club (Gwada Run Green), à vérifier chez l'organisateur : Trail des Châteaux (27/02), Trail Colibri (13-14/03), Litto Trail (11/04), Trail Manten (25/04), Nomade Trail Beautiran (16/05), Trail du Café (05-06/06, site encore sur 2026), Traces du Glouglou (20/06), Transkarukéra (25-27/06), Coulées d'Aichi (31/07).
+  - Martinique, dates d'agrégateurs seulement : Raid Bèlè (07/03), Raid Franciscain, Rèd Lanmanten, La D'Kalé, Kv-Lam du Nèg-Mawon, Trail Denisien, Zwel'a Bawoudè, Kilomètre Vertical, TransMartinique.
+  - Mayotte, sans date précise : Trail du Centre, Run des Tortues, Trail du Caméléon.
+  - La Réunion, dates Runraid non vérifiées chez l'organisateur : Trail Bleu, Boucle du Pic du Diable, Td2R, Trail des Cordistes, Trail du Glacier, Raid et Semi-Raid 974, LEU Kilomètre Vertical, Ascension du Piton des Neiges, Trail du Volcan, Course Papangue, Ronde des Goyaviers, Foulées du PMS Babet, Trail Kartyé Pésher, La Planèze, Urban Trail du Tampon, Trail de la Roche Écrite, Trail Fah Ame, 3 Salines, Cilaos Women Trail, Bassin Bœuf, Festi Trail Dionysien, Grand Trail de l'Ouest, Leu Trail la Chaloupe, Cilaos Trail Tour, Rivière des Galets, Grand Bénare, Pic Adam, Vaincre Parkinson, Sud Sauvage, Défi des Laves, Boucle Parapente, Trail des Sources, Cimasarun, et les courses de septembre à décembre.
+  - Reporté : Trail Calbanon 974 (17/01 selon Runraid).
+  - Exclus : routes (Foulées diverses, XVI'Eclair), relais (Relais du Volcan), duo sur route (Ensemb mon Zézèr), backyard (La Boucle Infernale), Risque Tout (24 h en équipe), randonnées et « rando-trails », Mamz'Elles Run (nature du parcours non précisée).
+- **À vérifier à la main :**
+  - Élection présidentielle les 11 et 25 avril 2027 (selon Runraid) : dates du 10, 11 et 24 avril susceptibles de bouger. La Up & Down est déjà passée au 18/04. La Ronde de Cilaos est au 11/04 sur Sport PRO, au 10/04 selon Runraid : statut « annoncé ».
+  - L'Austral : 2 700 m D+ annoncés, environ 4 300 à 4 500 m sur le GPX de l'organisateur.
+  - Ultra Marathon des Cirques : 19 juin sur le site de la course et Klikego (retenu), 26 juin sur ilop.re.
+  - Grand Raid : date, 180 km et 10 200 m tirés du site d'ILOP, agence partenaire de l'organisation (« annoncé ») ; le même site écrit aussi « environ 170 km ».
+  - Leu Oxygène Trail : les 30 et 31 juillet sont suivis d'un « ? » sur le site (« annoncé »). Cap Volcan : inscriptions à venir (« annoncé »).
+  - Grande Traversée de Mayotte : 107 km et 5 000 m sur la fiche, 100 km et 4 500 m dans le règlement ; départ à M'Tsahara. Transvolcano 67 km : 1 850 ou 2 000 m D+. Festi Trail de Saint-Leu : 770 m sur la fiche, 874 m dans le règlement.
+  - Martinique : distances des bulletins d'inscription retenues quand elles diffèrent de la présentation (Martiniquaise, Mythik Lorrinoise, Tchimbé Raid).
+  - Trail Habitations : Klikego écrit « vendredi 23 janvier », c'est un samedi. Coordonnées des mairies (approximatives), sauf départs tirés d'un GPX (L'Austral, Trail des Anglais, UMC, Trail Urbain de Saint-Denis, Ultra Trace). D+ non publiés laissés vides.
+
 ## 2026-12-30 — France – Corse (zone 15)
 
 - Seul événement corse déjà en base : Restonica Trail by UTMB, vérifié le 14/12 (moins de 30 jours), donc pas de revérification.
