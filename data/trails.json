@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "id": "christmas-run-2026",
@@ -1192,6 +1192,33 @@
           "distanceKm": 7,
           "elevationGain": null,
           "date": "2027-01-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "val-tho-trail-2027",
+      "name": "Val Tho Trail",
+      "city": "Les Belleville (Val Thorens)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.2972,
+      "lng": 6.5772,
+      "coordsApprox": true,
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-13",
+      "status": "confirmé",
+      "website": "https://sport.ikinoa.com/fr/evt/valtho-trail-2027",
+      "source": "https://sport.ikinoa.com/fr/evt/valtho-trail-2027",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "val-tho-trail-2027-8k",
+          "name": "Val Tho Trail nocturne",
+          "distanceKm": 8,
+          "elevationGain": 500,
+          "date": "2027-01-13",
           "gpx": null
         }
       ]
@@ -3757,6 +3784,60 @@
           "distanceKm": 12,
           "elevationGain": null,
           "date": "2027-01-31",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-blanc-du-haut-giffre-2027",
+      "name": "Trail Blanc du Haut-Giffre",
+      "city": "Verchaix (Joux Plane)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.0962,
+      "lng": 6.6756,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "status": "confirmé",
+      "website": "https://uthg-trail.com/",
+      "source": "https://explore.samoens.com/en/events/haut-giffre-white-trail",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-blanc-du-haut-giffre-2027-9k",
+          "name": "Trail Blanc de Joux Plane",
+          "distanceKm": 9,
+          "elevationGain": null,
+          "date": "2027-01-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-blanc-du-semnoz-2027",
+      "name": "Trail Blanc du Semnoz",
+      "city": "Viuz-la-Chiésaz (Le Semnoz)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.8027,
+      "lng": 6.1023,
+      "coordsApprox": true,
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "status": "confirmé",
+      "website": "https://www.trailblancdusemnoz.fr/",
+      "source": "https://www.trailblancdusemnoz.fr/index.php/la-course/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-blanc-du-semnoz-2027-11k",
+          "name": "Trail Blanc 11,5 km",
+          "distanceKm": 11.5,
+          "elevationGain": 460,
+          "date": "2027-01-30",
           "gpx": null
         }
       ]
@@ -8171,6 +8252,33 @@
       ]
     },
     {
+      "id": "trail-de-l-aigle-blanc-2027",
+      "name": "Trail de l'Aigle Blanc",
+      "city": "Manigod",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.8611,
+      "lng": 6.3692,
+      "coordsApprox": true,
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "status": "confirmé",
+      "website": "https://www.aiglemanigod.com/",
+      "source": "https://www.aiglemanigod.com/parcours/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-de-l-aigle-blanc-2027-11k",
+          "name": "Trail de l'Aigle Blanc",
+          "distanceKm": 10.7,
+          "elevationGain": 400,
+          "date": "2027-02-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-rostrenen-2027",
       "name": "Trail de Rostrenen",
       "city": "Rostrenen",
@@ -8253,6 +8361,34 @@
           "elevationGain": null,
           "date": "2027-02-28",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-la-fee-blanche-2027",
+      "name": "Trail sur Neige la Fée Blanche",
+      "city": "Les Aillons (Margériaz)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.64477,
+      "lng": 6.06214,
+      "coordsApprox": false,
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "status": "confirmé",
+      "website": "https://www.chamberymontagnes.com/agenda/tout-agenda/trail-sur-neige-la-fee-blanche-les-aillons-fr-5975962/",
+      "source": "https://www.chamberymontagnes.com/agenda/tout-agenda/trail-sur-neige-la-fee-blanche-les-aillons-fr-5975962/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-la-fee-blanche-2027-nocturne",
+          "name": "La Fée Blanche (nocturne)",
+          "distanceKm": 10,
+          "elevationGain": null,
+          "date": "2027-02-27",
+          "gpx": "data/gpx/trail-la-fee-blanche-2027-nocturne.gpx",
+          "gpxSource": "https://static.apidae-tourisme.com/filestore/objets-touristiques/plans/197/132/43746501/Cirkwi-Trail_aprs_reco.gpx"
         }
       ]
     },
@@ -10975,6 +11111,33 @@
       ]
     },
     {
+      "id": "les-arcs-star-trail-2027",
+      "name": "Les Arcs Star Trail",
+      "city": "Bourg-Saint-Maurice (Arc 1800)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.5733,
+      "lng": 6.7804,
+      "coordsApprox": true,
+      "startDate": "2027-03-12",
+      "endDate": "2027-03-12",
+      "status": "confirmé",
+      "website": "https://www.lesarcs.com/fr/rendez-vous/les-evenements-incontournables/les-arcs-star-trail",
+      "source": "https://www.lesarcs.com/fr/rendez-vous/les-evenements-incontournables/les-arcs-star-trail",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "les-arcs-star-trail-2027-11k",
+          "name": "Star Trail 11 km",
+          "distanceKm": 11,
+          "elevationGain": 480,
+          "date": "2027-03-12",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "apollo-trail-2027",
       "name": "Apollo Trail",
       "city": "Bohal",
@@ -13097,6 +13260,49 @@
           "id": "course-nature-du-valais-2027-6k",
           "name": "6 km",
           "distanceKm": 6,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "l-anthychoise-2027",
+      "name": "L'Anthychoise",
+      "city": "Anthy-sur-Léman",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.3549,
+      "lng": 6.4267,
+      "coordsApprox": true,
+      "startDate": "2027-03-20",
+      "endDate": "2027-03-20",
+      "status": "confirmé",
+      "website": "https://www.chronotop.run/lanthychoise/",
+      "source": "https://www.chronotop.run/lanthychoise/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "l-anthychoise-2027-21k",
+          "name": "21 km (3 boucles)",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "l-anthychoise-2027-14k",
+          "name": "14 km (2 boucles)",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-03-20",
+          "gpx": null
+        },
+        {
+          "id": "l-anthychoise-2027-7k",
+          "name": "7 km (1 boucle)",
+          "distanceKm": 7,
           "elevationGain": null,
           "date": "2027-03-20",
           "gpx": null
@@ -15770,6 +15976,41 @@
       ]
     },
     {
+      "id": "lyaud-trail-2027",
+      "name": "Lyaud Trail",
+      "city": "Le Lyaud",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.337,
+      "lng": 6.5207,
+      "coordsApprox": true,
+      "startDate": "2027-03-28",
+      "endDate": "2027-03-28",
+      "status": "confirmé",
+      "website": "https://www.lyaudtrail.com/",
+      "source": "https://www.lyaudtrail.com/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "lyaud-trail-2027-22k",
+          "name": "Grand Lyaud",
+          "distanceKm": 22,
+          "elevationGain": 1300,
+          "date": "2027-03-28",
+          "gpx": null
+        },
+        {
+          "id": "lyaud-trail-2027-10k",
+          "name": "Petit Lyaud",
+          "distanceKm": 10,
+          "elevationGain": 320,
+          "date": "2027-03-28",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "marathon-trail-perigord-blanc-2027",
       "name": "Marathon Trail Périgord Blanc",
       "city": "Lisle",
@@ -17117,6 +17358,65 @@
       ]
     },
     {
+      "id": "entrelacs-run-and-trail-2027",
+      "name": "Entrelacs Run and Trail",
+      "city": "Entrelacs",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.7856,
+      "lng": 5.9439,
+      "coordsApprox": true,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.entrelacsrunandtrail.com/",
+      "source": "https://www.entrelacsrunandtrail.com/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "entrelacs-run-and-trail-2027-60k",
+          "name": "L'Entre-Lac et Cimes",
+          "distanceKm": 60,
+          "elevationGain": 2800,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "entrelacs-run-and-trail-2027-42k",
+          "name": "Maratrail des Hauts du Lac (solo ou relais)",
+          "distanceKm": 42,
+          "elevationGain": 1900,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "entrelacs-run-and-trail-2027-23k",
+          "name": "Le Trail Perché",
+          "distanceKm": 23,
+          "elevationGain": 850,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "entrelacs-run-and-trail-2027-13k",
+          "name": "Le Thy'Trail",
+          "distanceKm": 13,
+          "elevationGain": 450,
+          "date": "2027-04-04",
+          "gpx": null
+        },
+        {
+          "id": "entrelacs-run-and-trail-2027-10k",
+          "name": "Ça trail ou bien ?",
+          "distanceKm": 10,
+          "elevationGain": 230,
+          "date": "2027-04-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "foulees-fontenay-le-marmion-2027",
       "name": "Foulées de Fontenay-le-Marmion",
       "city": "Fontenay-le-Marmion",
@@ -17296,6 +17596,43 @@
           "elevationGain": null,
           "date": "2027-04-04",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "la-capecone-2027",
+      "name": "La Capéçone",
+      "city": "Publier",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.39625,
+      "lng": 6.52872,
+      "coordsApprox": false,
+      "startDate": "2027-04-04",
+      "endDate": "2027-04-04",
+      "status": "confirmé",
+      "website": "https://www.capecone.fr/",
+      "source": "https://www.capecone.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "la-capecone-2027-13k",
+          "name": "Grand parcours",
+          "distanceKm": 13,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": "data/gpx/la-capecone-2027-13k.gpx",
+          "gpxSource": "https://www.capecone.fr/wp-content/uploads/2026/12/capecone_grand_parcours_old-25742686-1796248129-997.gpx"
+        },
+        {
+          "id": "la-capecone-2027-8k",
+          "name": "Petit parcours",
+          "distanceKm": 8,
+          "elevationGain": null,
+          "date": "2027-04-04",
+          "gpx": "data/gpx/la-capecone-2027-8k.gpx",
+          "gpxSource": "https://www.capecone.fr/wp-content/uploads/2026/12/capecone_petit_parcours_old-25741859-1796236519-723.gpx"
         }
       ]
     },
@@ -18627,6 +18964,41 @@
           "date": "2027-04-10",
           "gpx": "data/gpx/rosalia-trail-challenge-2027-22k.gpx",
           "gpxSource": "https://www.rosaliatrailchallenge.at/downloads/rosalia-sprint-22km.gpx"
+        }
+      ]
+    },
+    {
+      "id": "trail-de-bonneville-2027",
+      "name": "Trail de Bonneville",
+      "city": "Bonneville",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.0778,
+      "lng": 6.409,
+      "coordsApprox": true,
+      "startDate": "2027-04-10",
+      "endDate": "2027-04-10",
+      "status": "confirmé",
+      "website": "https://www.bonneville.fr/1127-trail-de-bonneville.htm",
+      "source": "https://www.bonneville.fr/1127-trail-de-bonneville.htm",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-de-bonneville-2027-21k",
+          "name": "21 km",
+          "distanceKm": 21,
+          "elevationGain": 1000,
+          "date": "2027-04-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-bonneville-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 600,
+          "date": "2027-04-10",
+          "gpx": null
         }
       ]
     },
@@ -21005,6 +21377,49 @@
       ]
     },
     {
+      "id": "trail-de-reyv-2027",
+      "name": "Trail de Reyv'",
+      "city": "Reyvroz",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.3247,
+      "lng": 6.5652,
+      "coordsApprox": true,
+      "startDate": "2027-04-18",
+      "endDate": "2027-04-18",
+      "status": "confirmé",
+      "website": "https://comitedesfetes-reyvroz.fr/le-trail-de-reyv-2027",
+      "source": "https://comitedesfetes-reyvroz.fr/les-parcours",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-de-reyv-2027-23k",
+          "name": "Le Grand Reyv'",
+          "distanceKm": 23.5,
+          "elevationGain": 1560,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-reyv-2027-10k",
+          "name": "10 km",
+          "distanceKm": 10,
+          "elevationGain": 600,
+          "date": "2027-04-18",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-reyv-2027-6k",
+          "name": "6 km",
+          "distanceKm": 6,
+          "elevationGain": 400,
+          "date": "2027-04-18",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-granit-2027",
       "name": "Trail du Granit",
       "city": "Bécon-les-Granits",
@@ -22058,6 +22473,46 @@
           "distanceKm": 23,
           "elevationGain": 1100,
           "date": "2027-04-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-dahus-sallanchards-2027",
+      "name": "Trail des Dahus Sallanchards",
+      "city": "Sallanches",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.9366,
+      "lng": 6.6305,
+      "coordsApprox": true,
+      "startDate": "2027-04-24",
+      "endDate": "2027-04-25",
+      "status": "confirmé",
+      "website": "https://traildahussallanchards.com/",
+      "source": "https://traildahussallanchards.com/les-courses/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-des-dahus-sallanchards-2027-26k",
+          "name": "Les Dahus Courtisans (duo, semi-nocturne)",
+          "distanceKm": 26,
+          "elevationGain": 1500,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-dahus-sallanchards-2027-15k",
+          "name": "Les Dahus Affolés",
+          "distanceKm": 15,
+          "elevationGain": 900,
+          "gpx": null
+        },
+        {
+          "id": "trail-des-dahus-sallanchards-2027-7k",
+          "name": "Les Dahus Égarés",
+          "distanceKm": 7.5,
+          "elevationGain": 200,
           "gpx": null
         }
       ]
@@ -23155,6 +23610,46 @@
           "distanceKm": 10,
           "elevationGain": null,
           "date": "2027-04-30",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-laudon-2027",
+      "name": "Trail du Laudon",
+      "city": "Saint-Jorioz",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.8334,
+      "lng": 6.1643,
+      "coordsApprox": true,
+      "startDate": "2027-04-30",
+      "endDate": "2027-05-01",
+      "status": "confirmé",
+      "website": "https://www.traildulaudon.fr/",
+      "source": "https://www.traildulaudon.fr/parcours/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-du-laudon-2027-42k",
+          "name": "Trail de la Cochette",
+          "distanceKm": 42,
+          "elevationGain": 2250,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-laudon-2027-26k",
+          "name": "Trail de la Bauche",
+          "distanceKm": 26,
+          "elevationGain": 1100,
+          "gpx": null
+        },
+        {
+          "id": "trail-du-laudon-2027-14k",
+          "name": "Trail des Charmettes",
+          "distanceKm": 14,
+          "elevationGain": 400,
           "gpx": null
         }
       ]
@@ -25394,6 +25889,49 @@
       ]
     },
     {
+      "id": "l-allingeoise-2027",
+      "name": "L'Allingeoise",
+      "city": "Allinges",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.3364,
+      "lng": 6.464,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://www.lallingeoise.fr/",
+      "source": "https://www.lallingeoise.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "l-allingeoise-2027-39k",
+          "name": "Trail des Belvédères",
+          "distanceKm": 39,
+          "elevationGain": 1800,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "l-allingeoise-2027-21k",
+          "name": "Trail L'Allingeoise",
+          "distanceKm": 21,
+          "elevationGain": 700,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "l-allingeoise-2027-9k",
+          "name": "La Ronde des Châteaux",
+          "distanceKm": 9,
+          "elevationGain": 415,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "la-mosnacotoise-2027",
       "name": "La Mosnacotoise",
       "city": "Mosnac-Saint-Simeux",
@@ -25587,6 +26125,57 @@
           "name": "La Carolus 5 km",
           "distanceKm": 5,
           "elevationGain": null,
+          "date": "2027-05-09",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-nivolet-revard-2027",
+      "name": "Trail Nivolet-Revard",
+      "city": "Voglans",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.6319,
+      "lng": 5.8966,
+      "coordsApprox": true,
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-09",
+      "status": "confirmé",
+      "website": "https://www.nivoletrevard.fr/",
+      "source": "https://www.nivoletrevard.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-nivolet-revard-2027-55k",
+          "name": "Nivolet Revard",
+          "distanceKm": 55,
+          "elevationGain": 3050,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-nivolet-revard-2027-28k",
+          "name": "Le Malpassant",
+          "distanceKm": 28,
+          "elevationGain": 1260,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-nivolet-revard-2027-15k",
+          "name": "La Voglanaise",
+          "distanceKm": 15,
+          "elevationGain": 450,
+          "date": "2027-05-09",
+          "gpx": null
+        },
+        {
+          "id": "trail-nivolet-revard-2027-7k",
+          "name": "L'Éclair Voglanais",
+          "distanceKm": 7,
+          "elevationGain": 220,
           "date": "2027-05-09",
           "gpx": null
         }
@@ -26547,6 +27136,41 @@
       ]
     },
     {
+      "id": "foulees-de-gruffy-2027",
+      "name": "Foulées de Gruffy",
+      "city": "Gruffy",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.7882,
+      "lng": 6.0546,
+      "coordsApprox": true,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://fouleesdegruffy.fr/",
+      "source": "https://fouleesdegruffy.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "foulees-de-gruffy-2027-31k",
+          "name": "Trail Chéran Semnoz",
+          "distanceKm": 31,
+          "elevationGain": 1990,
+          "date": "2027-05-16",
+          "gpx": null
+        },
+        {
+          "id": "foulees-de-gruffy-2027-14k",
+          "name": "Trail Gruff'à l'eau",
+          "distanceKm": 14.5,
+          "elevationGain": 790,
+          "date": "2027-05-16",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "grand-trail-de-la-folle-blanche-2027",
       "name": "Grand Trail de la Folle Blanche",
       "city": "Val-de-Cognac",
@@ -26993,6 +27617,52 @@
           "elevationGain": null,
           "date": "2027-05-16",
           "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-fort-de-tamie-2027",
+      "name": "Trail du Fort de Tamié",
+      "city": "Mercury",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.67201,
+      "lng": 6.31218,
+      "coordsApprox": false,
+      "startDate": "2027-05-16",
+      "endDate": "2027-05-16",
+      "status": "confirmé",
+      "website": "https://www.trailfortdetamie.com/",
+      "source": "https://www.trailfortdetamie.com/les-parcours",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-du-fort-de-tamie-2027-28k",
+          "name": "Les 2 Savoies",
+          "distanceKm": 28,
+          "elevationGain": 2050,
+          "date": "2027-05-16",
+          "gpx": "data/gpx/trail-du-fort-de-tamie-2027-28k.gpx",
+          "gpxSource": "https://www.trailfortdetamie.com/web/content/2737?unique=a78847931843e2a2aa009d1c1905bf0c8264dc35&download=true"
+        },
+        {
+          "id": "trail-du-fort-de-tamie-2027-15k",
+          "name": "La Belle Étoile",
+          "distanceKm": 15,
+          "elevationGain": 1100,
+          "date": "2027-05-16",
+          "gpx": "data/gpx/trail-du-fort-de-tamie-2027-15k.gpx",
+          "gpxSource": "https://www.trailfortdetamie.com/web/content/2736?unique=0f72474755b65fee5a63f5923b4d9fc4450582bd&download=true"
+        },
+        {
+          "id": "trail-du-fort-de-tamie-2027-11k",
+          "name": "L'Abbaye",
+          "distanceKm": 11,
+          "elevationGain": 500,
+          "date": "2027-05-16",
+          "gpx": "data/gpx/trail-du-fort-de-tamie-2027-11k.gpx",
+          "gpxSource": "https://www.trailfortdetamie.com/web/content/1264?unique=08c180c1d3331e5a74a6e0dc7c6623db63b04519&download=true"
         }
       ]
     },
@@ -30198,6 +30868,52 @@
       ]
     },
     {
+      "id": "nano-trail-2027",
+      "name": "Nano Trail",
+      "city": "Coise-Saint-Jean-Pied-Gauthier",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.52575,
+      "lng": 6.1432,
+      "coordsApprox": false,
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-05",
+      "status": "confirmé",
+      "website": "https://nanotrail.fr/",
+      "source": "https://nanotrail.fr/les-courses/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "nano-trail-2027-28k",
+          "name": "28 km (solo ou duo/relais)",
+          "distanceKm": 28,
+          "elevationGain": 1100,
+          "date": "2027-06-05",
+          "gpx": "data/gpx/nano-trail-2027-28k.gpx",
+          "gpxSource": "https://nanotrail.fr/wp-content/uploads/2026/12/Nano-Trail-28-km.gpx"
+        },
+        {
+          "id": "nano-trail-2027-16k",
+          "name": "16 km",
+          "distanceKm": 16,
+          "elevationGain": 600,
+          "date": "2027-06-05",
+          "gpx": "data/gpx/nano-trail-2027-16k.gpx",
+          "gpxSource": "https://nanotrail.fr/wp-content/uploads/2026/12/Nano-Trail-16-km.gpx"
+        },
+        {
+          "id": "nano-trail-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 375,
+          "date": "2027-06-05",
+          "gpx": "data/gpx/nano-trail-2027-12k.gpx",
+          "gpxSource": "https://nanotrail.fr/wp-content/uploads/2026/12/Nano-Trail-12-km.gpx"
+        }
+      ]
+    },
+    {
       "id": "run-in-night-trail-2027",
       "name": "Run'in Night Trail",
       "city": "Wettolsheim",
@@ -30496,6 +31212,50 @@
           "date": "2027-06-06",
           "gpx": "data/gpx/austral-trail-2027-13k.gpx",
           "gpxSource": "https://chronorun974.re/wp-content/uploads/gpx/l-austral-13-km.gpx"
+        }
+      ]
+    },
+    {
+      "id": "cusy-hard-2027",
+      "name": "La Cusy'Hard",
+      "city": "Cusy",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.7673,
+      "lng": 6.0275,
+      "coordsApprox": true,
+      "startDate": "2027-06-06",
+      "endDate": "2027-06-06",
+      "status": "annoncé",
+      "distancesEdition": 2026,
+      "website": "https://cusyhard.fr/decouvrez-nos-parcours/",
+      "source": "https://www.l-chrono.com/calendrier/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "cusy-hard-2027-23k",
+          "name": "Trail 23 km",
+          "distanceKm": 23,
+          "elevationGain": 1500,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "cusy-hard-2027-13k",
+          "name": "Trail découverte 13 km",
+          "distanceKm": 13,
+          "elevationGain": 600,
+          "date": "2027-06-06",
+          "gpx": null
+        },
+        {
+          "id": "cusy-hard-2027-7k",
+          "name": "Course nature 7 km",
+          "distanceKm": 7,
+          "elevationGain": 270,
+          "date": "2027-06-06",
+          "gpx": null
         }
       ]
     },
@@ -31787,6 +32547,49 @@
       ]
     },
     {
+      "id": "trails-de-bozel-mont-jovet-2027",
+      "name": "Trails de Bozel Mont-Jovet",
+      "city": "Bozel",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.4425,
+      "lng": 6.6469,
+      "coordsApprox": true,
+      "startDate": "2027-06-13",
+      "endDate": "2027-06-13",
+      "status": "confirmé",
+      "website": "https://inscriptions.as2pic.org/trail-de-bozel-mont-jovet",
+      "source": "https://inscriptions.as2pic.org/trail-de-bozel-mont-jovet",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trails-de-bozel-mont-jovet-2027-30k",
+          "name": "Trail des Crêtes du Mont-Jovet",
+          "distanceKm": 30,
+          "elevationGain": 2200,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trails-de-bozel-mont-jovet-2027-22k",
+          "name": "Trail des Bois",
+          "distanceKm": 22,
+          "elevationGain": 1350,
+          "date": "2027-06-13",
+          "gpx": null
+        },
+        {
+          "id": "trails-de-bozel-mont-jovet-2027-9k",
+          "name": "Trail des Hameaux de Bozel",
+          "distanceKm": 9,
+          "elevationGain": 450,
+          "date": "2027-06-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "villepa-trail-2027",
       "name": "Villepa'Trail",
       "city": "Villeparisis",
@@ -31911,6 +32714,63 @@
           "distanceKm": 28,
           "elevationGain": 750,
           "date": "2027-06-20",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "bernex-trail-challenge-2027",
+      "name": "Bernex Trail Challenge",
+      "city": "Bernex",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.3603,
+      "lng": 6.6755,
+      "coordsApprox": true,
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-20",
+      "status": "confirmé",
+      "website": "https://www.bernextrailchallenge.fr/",
+      "source": "https://www.bernextrailchallenge.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "bernex-trail-challenge-2027-70k",
+          "name": "Bernex Trail Expérience (duo, 2 jours)",
+          "distanceKm": 70,
+          "elevationGain": 5000,
+          "date": "2027-06-19",
+          "gpx": null
+        },
+        {
+          "id": "bernex-trail-challenge-2027-62k",
+          "name": "La Balade Chablaisienne (solo ou relais)",
+          "distanceKm": 62,
+          "elevationGain": 4300,
+          "date": "2027-06-20",
+          "gpx": null
+        },
+        {
+          "id": "bernex-trail-challenge-2027-30k",
+          "name": "Trail du Chalet d'Oche",
+          "distanceKm": 30,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "bernex-trail-challenge-2027-21k",
+          "name": "Le semi de la Dent d'Oche",
+          "distanceKm": 21,
+          "elevationGain": null,
+          "gpx": null
+        },
+        {
+          "id": "bernex-trail-challenge-2027-8k",
+          "name": "Trail de la Station (nocturne)",
+          "distanceKm": 8,
+          "elevationGain": 350,
+          "date": "2027-06-19",
           "gpx": null
         }
       ]
@@ -33002,6 +33862,41 @@
       ]
     },
     {
+      "id": "utr-ugine-trail-running-2027",
+      "name": "UTR Ugine Trail Running",
+      "city": "Ugine",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.7528,
+      "lng": 6.42,
+      "coordsApprox": true,
+      "startDate": "2027-06-26",
+      "endDate": "2027-06-26",
+      "status": "confirmé",
+      "website": "https://utr-event.fr/",
+      "source": "https://utr-event.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "utr-ugine-trail-running-2027-20k",
+          "name": "La Batt'trail",
+          "distanceKm": 20,
+          "elevationGain": 1000,
+          "date": "2027-06-26",
+          "gpx": null
+        },
+        {
+          "id": "utr-ugine-trail-running-2027-10k",
+          "name": "L'Estal'express",
+          "distanceKm": 10,
+          "elevationGain": 450,
+          "date": "2027-06-26",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-du-grand-duc-2027",
       "name": "Grand Duc - Trail de Chartreuse",
       "city": "Entremont-le-Vieux",
@@ -33220,6 +34115,49 @@
           "name": "14 km",
           "distanceKm": 14,
           "elevationGain": null,
+          "date": "2027-06-27",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-saleve-2027",
+      "name": "Trail du Salève",
+      "city": "Saint-Blaise",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.0653,
+      "lng": 6.0887,
+      "coordsApprox": true,
+      "startDate": "2027-06-27",
+      "endDate": "2027-06-27",
+      "status": "confirmé",
+      "website": "https://www.traildusaleve.fr/",
+      "source": "https://www.traildusaleve.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-du-saleve-2027-38k",
+          "name": "La Croisette",
+          "distanceKm": 37.8,
+          "elevationGain": 1500,
+          "date": "2027-06-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-saleve-2027-25k",
+          "name": "Les Pitons",
+          "distanceKm": 24.8,
+          "elevationGain": 840,
+          "date": "2027-06-27",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-saleve-2027-18k",
+          "name": "La Thuile",
+          "distanceKm": 17.8,
+          "elevationGain": 670,
           "date": "2027-06-27",
           "gpx": null
         }
@@ -34042,6 +34980,92 @@
       ]
     },
     {
+      "id": "mesy-trail-2027",
+      "name": "Mésy'Trail",
+      "city": "Mésigny",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.9875,
+      "lng": 6.0048,
+      "coordsApprox": true,
+      "startDate": "2027-07-04",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://www.cfmesigny.com/",
+      "source": "https://www.cfmesigny.com/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "mesy-trail-2027-27k",
+          "name": "Trail de Chamaloup",
+          "distanceKm": 27,
+          "elevationGain": 1000,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "mesy-trail-2027-17k",
+          "name": "Trail de Vengeur",
+          "distanceKm": 17,
+          "elevationGain": 540,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "mesy-trail-2027-11k",
+          "name": "Trail de Chamarande",
+          "distanceKm": 11,
+          "elevationGain": 330,
+          "date": "2027-07-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-de-la-rosiere-2027",
+      "name": "Trail de La Rosière",
+      "city": "Montvalezan (La Rosière)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.627,
+      "lng": 6.8491,
+      "coordsApprox": true,
+      "startDate": "2027-07-04",
+      "endDate": "2027-07-04",
+      "status": "confirmé",
+      "website": "https://www.traildelarosiere.com/",
+      "source": "https://www.traildelarosiere.com/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-de-la-rosiere-2027-40k",
+          "name": "40 km",
+          "distanceKm": 40,
+          "elevationGain": 3000,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-rosiere-2027-22k",
+          "name": "22 km",
+          "distanceKm": 22,
+          "elevationGain": 1500,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-de-la-rosiere-2027-15k",
+          "name": "15 km",
+          "distanceKm": 15,
+          "elevationGain": 800,
+          "date": "2027-07-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-de-la-vallee-baumoise-2027",
       "name": "Trail de la Vallée Baumoise",
       "city": "Baume-les-Dames",
@@ -34087,6 +35111,49 @@
           "name": "8 km",
           "distanceKm": 8,
           "elevationGain": 200,
+          "date": "2027-07-04",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-des-bauges-2027",
+      "name": "Trail des Bauges",
+      "city": "Le Châtelard",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.6812,
+      "lng": 6.1383,
+      "coordsApprox": true,
+      "startDate": "2027-07-04",
+      "endDate": "2027-07-04",
+      "status": "annoncé",
+      "website": "https://traildesbauges.wixsite.com/traildesbauges",
+      "source": "https://www.l-chrono.com/calendrier/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-des-bauges-2027-47k",
+          "name": "47 km",
+          "distanceKm": 47,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-bauges-2027-23k",
+          "name": "23 km",
+          "distanceKm": 23,
+          "elevationGain": null,
+          "date": "2027-07-04",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-bauges-2027-8k",
+          "name": "8 km",
+          "distanceKm": 8,
+          "elevationGain": null,
           "date": "2027-07-04",
           "gpx": null
         }
@@ -34479,6 +35546,49 @@
           "name": "10 km",
           "distanceKm": 10,
           "elevationGain": 440,
+          "date": "2027-07-10",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trail-du-tour-des-fiz-2027",
+      "name": "Trail du Tour des Fiz",
+      "city": "Passy (Plaine-Joux)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.9506,
+      "lng": 6.7405,
+      "coordsApprox": true,
+      "startDate": "2027-07-10",
+      "endDate": "2027-07-10",
+      "status": "confirmé",
+      "website": "https://www.passy-mont-blanc.com/agenda/les-temps-forts/trail-du-tour-des-fiz/",
+      "source": "https://www.passy-mont-blanc.com/agenda/les-temps-forts/trail-du-tour-des-fiz/les-courses/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-du-tour-des-fiz-2027-37k",
+          "name": "Le Tour des 5 Refuges",
+          "distanceKm": 37,
+          "elevationGain": 2600,
+          "date": "2027-07-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-tour-des-fiz-2027-25k",
+          "name": "Le Duo des Fiz (binôme)",
+          "distanceKm": 25,
+          "elevationGain": 1460,
+          "date": "2027-07-10",
+          "gpx": null
+        },
+        {
+          "id": "trail-du-tour-des-fiz-2027-15k",
+          "name": "Le Balcon des Fiz",
+          "distanceKm": 15.5,
+          "elevationGain": 810,
           "date": "2027-07-10",
           "gpx": null
         }
@@ -35393,6 +36503,41 @@
       ]
     },
     {
+      "id": "argentrail-2027",
+      "name": "Argentrail – Trail des Grands Montets",
+      "city": "Chamonix-Mont-Blanc (Argentière)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.984,
+      "lng": 6.9269,
+      "coordsApprox": true,
+      "startDate": "2027-07-25",
+      "endDate": "2027-07-25",
+      "status": "confirmé",
+      "website": "https://www.argentrail.com/",
+      "source": "https://www.argentrail.com/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "argentrail-2027-27k",
+          "name": "Argentrail (solo ou relais)",
+          "distanceKm": 27,
+          "elevationGain": null,
+          "date": "2027-07-25",
+          "gpx": null
+        },
+        {
+          "id": "argentrail-2027-14k",
+          "name": "Trail des Grands Montets",
+          "distanceKm": 14,
+          "elevationGain": null,
+          "date": "2027-07-25",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "millet-xtrail-courchevel-2027",
       "name": "Millet XTrail Courchevel",
       "city": "Courchevel",
@@ -35640,6 +36785,67 @@
       ]
     },
     {
+      "id": "trail-edf-val-cenis-2027",
+      "name": "Trail EDF Val Cenis",
+      "city": "Val-Cenis",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.277,
+      "lng": 6.8169,
+      "coordsApprox": true,
+      "startDate": "2027-07-31",
+      "endDate": "2027-08-01",
+      "status": "confirmé",
+      "website": "https://www.trail-edf-valcenis.com/",
+      "source": "https://www.trail-edf-valcenis.com/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-edf-val-cenis-2027-73k",
+          "name": "Trail Noir (solo ou relais à 2)",
+          "distanceKm": 73,
+          "elevationGain": 4300,
+          "gpx": null
+        },
+        {
+          "id": "trail-edf-val-cenis-2027-58k",
+          "name": "Trail Rouge",
+          "distanceKm": 58,
+          "elevationGain": 3440,
+          "gpx": null
+        },
+        {
+          "id": "trail-edf-val-cenis-2027-43k",
+          "name": "Trail Bleu",
+          "distanceKm": 43,
+          "elevationGain": 2500,
+          "gpx": null
+        },
+        {
+          "id": "trail-edf-val-cenis-2027-29k",
+          "name": "Trail Vert",
+          "distanceKm": 29,
+          "elevationGain": 1700,
+          "gpx": null
+        },
+        {
+          "id": "trail-edf-val-cenis-2027-15k",
+          "name": "Trail Jaune",
+          "distanceKm": 15,
+          "elevationGain": 820,
+          "gpx": null
+        },
+        {
+          "id": "trail-edf-val-cenis-2027-10k",
+          "name": "Trail Rose",
+          "distanceKm": 10,
+          "elevationGain": 500,
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "a-corsa-di-l-oriente-2027",
       "name": "A Corsa di l'Oriente",
       "city": "Ghisoni",
@@ -35807,6 +37013,57 @@
           "id": "kat100-by-utmb-2027-8k",
           "name": "Easy Trail",
           "distanceKm": 8,
+          "elevationGain": 250,
+          "date": "2027-08-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "meribel-trail-2027",
+      "name": "Asics Méribel Trail",
+      "city": "Les Allues (Méribel-Mottaret)",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.3731,
+      "lng": 6.5773,
+      "coordsApprox": true,
+      "startDate": "2027-08-06",
+      "endDate": "2027-08-08",
+      "status": "confirmé",
+      "website": "https://www.meribel-sport-montagne.com/meribel-trail/",
+      "source": "https://www.meribel-sport-montagne.com/meribel-trail/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "meribel-trail-2027-42k",
+          "name": "Trail 42 km",
+          "distanceKm": 42,
+          "elevationGain": 3300,
+          "date": "2027-08-08",
+          "gpx": null
+        },
+        {
+          "id": "meribel-trail-2027-25k",
+          "name": "Trail 25 km",
+          "distanceKm": 25,
+          "elevationGain": 1700,
+          "date": "2027-08-08",
+          "gpx": null
+        },
+        {
+          "id": "meribel-trail-2027-10k",
+          "name": "Trail 10 km",
+          "distanceKm": 11,
+          "elevationGain": 650,
+          "date": "2027-08-08",
+          "gpx": null
+        },
+        {
+          "id": "meribel-trail-2027-5k",
+          "name": "Trail 5 km",
+          "distanceKm": 5,
           "elevationGain": 250,
           "date": "2027-08-07",
           "gpx": null
@@ -35986,6 +37243,49 @@
       ]
     },
     {
+      "id": "trail-des-hauts-forts-2027",
+      "name": "Trail des Hauts Forts",
+      "city": "Morzine",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.1792,
+      "lng": 6.7089,
+      "coordsApprox": true,
+      "startDate": "2027-08-07",
+      "endDate": "2027-08-07",
+      "status": "confirmé",
+      "website": "https://www.traildeshautsforts.com/",
+      "source": "https://www.traildeshautsforts.com/courses/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-des-hauts-forts-2027-52k",
+          "name": "Trail des Hauts Forts (solo ou relais)",
+          "distanceKm": 52,
+          "elevationGain": 3850,
+          "date": "2027-08-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-hauts-forts-2027-36k",
+          "name": "Trail du Fornet",
+          "distanceKm": 36,
+          "elevationGain": 2820,
+          "date": "2027-08-07",
+          "gpx": null
+        },
+        {
+          "id": "trail-des-hauts-forts-2027-23k",
+          "name": "Trail des Mines d'Or",
+          "distanceKm": 23,
+          "elevationGain": 1820,
+          "date": "2027-08-07",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "klewenalp-trail-2027",
       "name": "Klewenalp-Trail",
       "city": "Beckenried (Klewenalp)",
@@ -36119,6 +37419,49 @@
           "distanceKm": 7,
           "elevationGain": 106,
           "date": "2027-08-13",
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "trails-alpins-du-grand-bec-2027",
+      "name": "Trails Alpins du Grand Bec",
+      "city": "Champagny-en-Vanoise",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.4548,
+      "lng": 6.693,
+      "coordsApprox": true,
+      "startDate": "2027-08-15",
+      "endDate": "2027-08-15",
+      "status": "confirmé",
+      "website": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/trails-alpins-du-grand-bec",
+      "source": "https://www.la-plagne.com/vos-rendez-vous-a-la-plagne/rendez-vous/trails-alpins-du-grand-bec",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trails-alpins-du-grand-bec-2027-41k",
+          "name": "Trail de la Vallaisonnay",
+          "distanceKm": 41.45,
+          "elevationGain": 3019,
+          "date": "2027-08-15",
+          "gpx": null
+        },
+        {
+          "id": "trails-alpins-du-grand-bec-2027-30k",
+          "name": "Trail de la Vélière",
+          "distanceKm": 30,
+          "elevationGain": 2000,
+          "date": "2027-08-15",
+          "gpx": null
+        },
+        {
+          "id": "trails-alpins-du-grand-bec-2027-16k",
+          "name": "Trail du Mont de la Guerre",
+          "distanceKm": 15.8,
+          "elevationGain": 1033,
+          "date": "2027-08-15",
           "gpx": null
         }
       ]
@@ -36263,6 +37606,81 @@
         }
       ],
       "department": "Isère"
+    },
+    {
+      "id": "trail-galibier-thabor-2027",
+      "name": "Trail Galibier-Thabor",
+      "city": "Valloire",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.165,
+      "lng": 6.4297,
+      "coordsApprox": true,
+      "startDate": "2027-08-21",
+      "endDate": "2027-08-22",
+      "status": "confirmé",
+      "website": "https://www.trailgalibierthabor.com/fr",
+      "source": "https://www.trailgalibierthabor.com/fr/trail-ete-valloire-valmeinier",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "trail-galibier-thabor-2027-77k",
+          "name": "Trail du Galibier-Thabor (duo)",
+          "distanceKm": 77,
+          "elevationGain": 4095,
+          "date": "2027-08-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-galibier-thabor-2027-56k",
+          "name": "Trail du Galibier",
+          "distanceKm": 56,
+          "elevationGain": 3315,
+          "date": "2027-08-22",
+          "gpx": null
+        },
+        {
+          "id": "trail-galibier-thabor-2027-33k",
+          "name": "Trail du Thabor",
+          "distanceKm": 33,
+          "elevationGain": 1970,
+          "date": "2027-08-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-galibier-thabor-2027-22k",
+          "name": "Trail des Aiguilles",
+          "distanceKm": 22,
+          "elevationGain": 1246,
+          "date": "2027-08-22",
+          "gpx": null
+        },
+        {
+          "id": "trail-galibier-thabor-2027-12k",
+          "name": "Trail du Lac Vert",
+          "distanceKm": 12,
+          "elevationGain": 600,
+          "date": "2027-08-21",
+          "gpx": null
+        },
+        {
+          "id": "trail-galibier-thabor-2027-10k",
+          "name": "Trail Pom Pom",
+          "distanceKm": 10,
+          "elevationGain": 613,
+          "date": "2027-08-22",
+          "gpx": null
+        },
+        {
+          "id": "trail-galibier-thabor-2027-5k",
+          "name": "Trail du Rocher",
+          "distanceKm": 5,
+          "elevationGain": 167,
+          "date": "2027-08-22",
+          "gpx": null
+        }
+      ]
     },
     {
       "id": "cretes-vosgiennes-2027",
@@ -36881,6 +38299,111 @@
       ]
     },
     {
+      "id": "manigod-trail-challenge-2027",
+      "name": "Millet Manigod Trail Challenge",
+      "city": "Manigod",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 45.8611,
+      "lng": 6.3692,
+      "coordsApprox": true,
+      "startDate": "2027-09-11",
+      "endDate": "2027-09-12",
+      "status": "confirmé",
+      "website": "https://manigodtrail.com/",
+      "source": "https://manigodtrail.com/les-courses/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "manigod-trail-challenge-2027-30k",
+          "name": "Skyrace du Charvin",
+          "distanceKm": 30,
+          "elevationGain": 2300,
+          "gpx": null
+        },
+        {
+          "id": "manigod-trail-challenge-2027-18k",
+          "name": "La Manigodine",
+          "distanceKm": 18,
+          "elevationGain": 1450,
+          "gpx": null
+        },
+        {
+          "id": "manigod-trail-challenge-2027-10k",
+          "name": "Trail du Dahu",
+          "distanceKm": 10,
+          "elevationGain": 370,
+          "gpx": null
+        },
+        {
+          "id": "manigod-trail-challenge-2027-10k-nuit",
+          "name": "Go'Lum Night Experience",
+          "distanceKm": 10,
+          "elevationGain": 370,
+          "gpx": null
+        },
+        {
+          "id": "manigod-trail-challenge-2027-kv",
+          "name": "Kilomètre Vertical",
+          "distanceKm": 2.9,
+          "elevationGain": 1000,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "saint-jeoire-trail-festival-2027",
+      "name": "Saint-Jeoire Trail Festival",
+      "city": "Saint-Jeoire",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Savoie",
+      "country": "France",
+      "lat": 46.1379,
+      "lng": 6.4586,
+      "coordsApprox": true,
+      "startDate": "2027-09-11",
+      "endDate": "2027-09-11",
+      "status": "confirmé",
+      "website": "https://www.saint-jeoire-trail-festival.fr/",
+      "source": "https://www.saint-jeoire-trail-festival.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "saint-jeoire-trail-festival-2027-66k",
+          "name": "Trail de Saint-Jeoire",
+          "distanceKm": 66,
+          "elevationGain": 4800,
+          "date": "2027-09-11",
+          "gpx": null
+        },
+        {
+          "id": "saint-jeoire-trail-festival-2027-40k",
+          "name": "Trail des 2 Massifs",
+          "distanceKm": 40,
+          "elevationGain": 2900,
+          "date": "2027-09-11",
+          "gpx": null
+        },
+        {
+          "id": "saint-jeoire-trail-festival-2027-26k",
+          "name": "26 km",
+          "distanceKm": 26,
+          "elevationGain": 1500,
+          "date": "2027-09-11",
+          "gpx": null
+        },
+        {
+          "id": "saint-jeoire-trail-festival-2027-14k",
+          "name": "14 km",
+          "distanceKm": 14,
+          "elevationGain": 1000,
+          "date": "2027-09-11",
+          "gpx": null
+        }
+      ]
+    },
+    {
       "id": "trail-margeride-2027",
       "name": "Trail Margeride",
       "city": "Le Malzieu-Ville",
@@ -37262,6 +38785,49 @@
           "distanceKm": 13,
           "elevationGain": 530,
           "date": null,
+          "gpx": null
+        }
+      ]
+    },
+    {
+      "id": "aix-to-peak-trail-2027",
+      "name": "Aix to Peak Trail",
+      "city": "Aix-les-Bains",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "country": "France",
+      "lat": 45.6886,
+      "lng": 5.9147,
+      "coordsApprox": true,
+      "startDate": "2027-09-19",
+      "endDate": "2027-09-19",
+      "status": "confirmé",
+      "website": "https://www.aixtopeaktrail.fr/",
+      "source": "https://www.aixtopeaktrail.fr/",
+      "lastVerified": "2027-01-01",
+      "races": [
+        {
+          "id": "aix-to-peak-trail-2027-36k",
+          "name": "36 km",
+          "distanceKm": 36,
+          "elevationGain": 1700,
+          "date": "2027-09-19",
+          "gpx": null
+        },
+        {
+          "id": "aix-to-peak-trail-2027-18k",
+          "name": "18 km",
+          "distanceKm": 18,
+          "elevationGain": 750,
+          "date": "2027-09-19",
+          "gpx": null
+        },
+        {
+          "id": "aix-to-peak-trail-2027-12k",
+          "name": "12 km",
+          "distanceKm": 12,
+          "elevationGain": 300,
+          "date": "2027-09-19",
           "gpx": null
         }
       ]

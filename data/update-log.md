@@ -2,6 +2,31 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2027-01-01 — France – Haute-Savoie et Savoie (zone 0, 2e passage)
+
+- Passage du vendredi (phase d'amorçage) : passage France seulement. Événements de la zone déjà en base tous vérifiés les 14 et 15/12 (moins de 30 jours) : pas de revérification.
+- Découverte : agendas u-Trail (73 et 74) et GoTrail, calendriers des chronométreurs L-Chrono et AS2Pic. Vérification sur les sites des organisateurs. Environ 150 pages consultées (plafond atteint).
+- **Ajouts : 37 événements**, 109 parcours (Haute-Savoie 21, Savoie 16). Dont Trail Galibier-Thabor, Méribel Trail, Trail EDF Val Cenis, Trail des Hauts Forts, Nivolet-Revard, Entrelacs, Saint-Jeoire Trail Festival, Trail du Tour des Fiz. **Mises à jour : 0. Annulations en base : 0.**
+- **GPX récupérés : 9**, publiés par les organisateurs : La Capéçone (13 km : 13,2 mesurés ; 8 km : 8,1), Nano Trail (28 km : 28,5 ; 16 km : 15,3 ; 12 km : 12,2), Trail du Fort de Tamié (28 km : 27,5 ; 15 km : 15,4 ; 11 km : 10,9), La Fée Blanche (10,0).
+- Statut « annoncé » : La Cusy'Hard (date du chronométreur L-Chrono, distances 2026), Trail des Bauges (date de L-Chrono, distances du site).
+- Pas d'édition 2027, annoncé par l'organisateur : Trail du Granier (annulé à cause des élections), Ultra-Trail du Haut-Giffre (pause).
+- **robots.txt de la FFA :** athle.fr interdit aux robots `/competitions/`. Une fiche a été ouverte ce jour lors d'un test, avant lecture du fichier ; ces pages n'ont pas été utilisées ensuite. Les passages précédents s'en sont servis : 35 événements de la base citent encore une de ces fiches comme source, surtout en zone 2. Sources à remplacer par les sites des organisateurs.
+- Sites inaccessibles : ville-evian.fr et HelloAsso (403), pages njuko (JavaScript), unautresport.com (contenu chargé par script).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 publiée, distances à lire : Chavanna' Trail Blanc (16/01), Trail Blanc Col de la Madeleine (30/01, HelloAsso), Trail Galibier-Thabor Blanc (15/02), Les Princes en Foulées (27/03), Montée du Funi (24/04), Evian Urban Trail (24/04), Aravistrail (19/06), Verti Grand Bo (26/06), Mad'Trail Doucy (04/07), Mad'Trail (10-11/07), Trail des Moises (22/08). Dates L-Chrono, sauf les deux premières (mairie de Chavannaz ; GoTrail seulement pour la Madeleine).
+  - Date d'agrégateur seulement : Trail du Printemps de Saint-Pierre-d'Albigny (21/03), Remy Trail (25/04), Ultra Tour du Môle (16/05), Trail de l'Aigle d'été (25/07), Trail des Aiguilles Rouges (26/09).
+  - Site encore sur 2026 ou sans date : Tignes Trail, Trail de la Bambée, Grand Trail du Lac, Saint-Fé Trail Solidaire.
+  - Non consultés faute de budget : Trail de l'Épine, Trail du Lac Noir, Trail des Crêtes du Chablais, Trail des Belleville, Frison-Roche, Aiguilles d'Arves, Tour de la Grande Casse, Trail à 4 Feuilles, Croix des Têtes, Montagnole, Saint Off en Trail, Trail des Glières, Faverges-Seythenex, Panoramic de l'Albanais, et d'autres petits trails.
+  - Exclus : formats en durée (Ultra Montée Thollon, Mad'Yard, Ultime Dahu), 10,5 km sur route de Gruffy.
+- **À vérifier à la main :**
+  - Méribel Trail : KV et nocturnes (06/08) non ajoutés, distance non lue ; certains textes de la page datent encore de 2026.
+  - Trail des Dahus Sallanchards : 24 et 25 avril 2027, mais programme détaillé encore en 2026 ; distances peut-être de 2026, jour de chaque course laissé vide.
+  - Distances sur page non datée, peut-être de 2026 : Manigod, Argentrail, Trail de Reyv' (nouveaux parcours à venir).
+  - Bernex : 30 ou 33 km pour le Chalet d'Oche. Entrelacs : 60 ou 61 km. Saint-Jeoire : 65 ou 66 km. Nivolet-Revard : La Voglanaise à 14 ou 15 km (15 retenu).
+  - L'Anthychoise : parcours mixte routes, chemins et prairies. Trail Blanc du Haut-Giffre : distance tirée de la page de l'office de tourisme. Trail de l'Aigle Blanc : l'organisateur écrit « 27 février » sans année, 2027 confirmé par L-Chrono.
+  - La Capéçone : fichiers GPX nommés « old », mais affichés sous « Tracés 2027 ». La Fée Blanche : 10 km mesurés sur le GPX, distance non écrite sur la page.
+  - Nano Trail : départ tiré du GPX, comme Capéçone, Fort de Tamié et Fée Blanche ; les autres coordonnées sont approximatives (mairie ou station). D+ non publiés laissés vides.
+
 ## 2026-12-31 — France – Outre-mer (zone 16)
 
 - Aucun événement d'Outre-mer n'était en base, donc aucune revérification. Dernière zone de la liste : le prochain passage repart à la zone 0 (Haute-Savoie et Savoie).
