@@ -66,8 +66,8 @@
     }
   ],
   "france": {
-    "lastRun": "2027-01-01",
-    "nextZone": 1,
+    "lastRun": "2027-01-02",
+    "nextZone": 2,
     "zones": [
       {
         "name": "Haute-Savoie et Savoie",

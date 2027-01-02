@@ -2,6 +2,29 @@
 
 Les entrées les plus récentes sont en haut.
 
+## 2027-01-02 — France – Isère, Drôme et Ardèche (zone 1, 2e passage)
+
+- Passage du samedi (phase d'amorçage) : passage France seulement. Les 41 événements de la zone déjà en base ont été vérifiés entre le 14 et le 16/12 (moins de 30 jours) : pas de revérification.
+- Découverte : agendas u-Trail et GoTrail (départements 38, 26 et 07), calendrier du chronométreur L-Chrono. Vérification sur les sites des organisateurs et leurs pages d'inscription (Le-Sportif, Sports'N Connect, Njuko). **Plafond de 150 pages dépassé** : environ 190 pages, dont près de 90 pages d'agendas.
+- **Ajouts : 35 événements**, 88 parcours (Isère 15, Ardèche 12, Drôme 8). Dont RaidLight WinterTrail, Ultra-Trail du Vercors, Trail des 3 Brasseries de Chartreuse, Trail Oisans-Matheysine, Trail du Grésivaudan, Trail de Juliau, Trail du Suc des Vents, Trail de Dieulefit. **Mises à jour : 0. Annulations : 0.**
+- **GPX récupérés : 6**, publiés par les organisateurs sur leur page Sports'N Connect 2027 : Lo San Farcio (29 km : 28,9 mesurés ; 15 km : 15,6 ; 12 km : 12,2), Trail Muzolais (17 km : 18,1 ; 10 km : 10,0 ; 9 km : 9,0). Les fichiers 17 et 10 km du Muzolais n'ont pas d'altitude.
+- GPX non repris : La Bouvessarde (envoyé par e-mail seulement), Trail du Grésivaudan (liens Trace de Trail, non ouverts).
+- Statut « annoncé » : Ultra-Trail du Vercors (date 2027 de L-Chrono, distances 2026), Trail Oisans-Matheysine (page de l'office de tourisme de l'Oisans, pas de site de l'organisateur trouvé).
+- Sites inaccessibles : traildutetraslyre.e-monsite.com (403), alpizancon.fr (interdit par robots.txt : Les Chemins de Chatu, 21/03), trail-des-moines.fr et vaulxtourtrail.fr (adresses supposées, sans réponse), asmontjoyerreauvil.wixsite.com (404).
+- Non ajoutés, à revoir au prochain passage sur cette zone :
+  - Date 2027 publiée, distance ou nature du parcours à préciser : Défi Yayos (01/05, distance absente), Cross des Sources à Varces (14/03, 5 et 10 km, nature du sol non précisée).
+  - Site encore sur 2026 ou sans date : Trail de Revel, Course des Balcons (Morestel), Trail des Débutantes, Trail des 7 Laux, Trail de l'Étendard, Trail du Buis, Trail des Chioures, Trail du Grand Veymont, Trail du Contrebandier, Megavalanche Trail, Trail de la Raye, Trail de la Tour, Trail des Balcons de la Drôme, Glandass'Trail.
+  - Date d'agrégateur seulement : La Run Givrée (07/02), Champos Festilac Trail (05-06/06).
+  - Non consultés faute de budget : Oisans Trail Tour, Uriage Trail Belledonne, Trail des moines, Vaulx Tour Trail, Trail du Maquis du Vercors, All'en Trail, Trail des Babets, Trail des 36 000, Trail des Violettes, Trail de Ribes, Trail des Sapins, et d'autres petits trails.
+  - Exclus : Montées de Venosc (3 km à répéter), Le Dernier des Chartreux et BeaulieuRun (formats en durée), La Vivaroise (5 et 10 km, page non ouverte, sans doute sur route), 5 km de la Foulée Tricastine (surtout route), 7 km plat du Grésivaudan, 10, 5 et 3 km de plaine à Voreppe.
+- **Trail des Dolmens (Joyeuse) :** le 11/01/2027 donné par u-Trail est la date de l'assemblée générale de l'association, pas celle de la course. Aucune date de course 2027 publiée.
+- **À vérifier à la main :**
+  - La Jarri'Hard, La Foulée Nature de Crossey et Run'Cugnot citent encore une fiche athle.fr. Aucune source de remplacement trouvée pour 2027 ; le site de Run'Cugnot est encore sur 2026.
+  - Oisans-Matheysine : 10 ou 12 km selon les pages de l'office de tourisme (12 retenu). RaidLight WinterTrail : Le Chamois à 18 ou 19 km (19 retenu), jour de chaque course non précisé. Trail des Roses : 20 ou 21 km, 500 ou 550 m D+ (règlement retenu).
+  - Trail des 3 Brasseries : répartition des courses entre samedi et dimanche non publiée. Val'Oween : 999 ou 1 060 m D+ sur le 30 km. Trail Hivernal du Vercors : 500 ou 550 m D+. Trail des Grenouilles : 8 ou 8,9 km.
+  - Suc des Vents : D+ tirés de la page des parcours, non datée. Monts du Matin : distances tirées du nom des courses (50, 20, 10), D+ non publié.
+  - Coordonnées des mairies (approximatives), sauf Lo San Farcio et Muzolais (départ tiré du GPX). D+ non publiés laissés vides.
+
 ## 2027-01-01 — France – Haute-Savoie et Savoie (zone 0, 2e passage)
 
 - Passage du vendredi (phase d'amorçage) : passage France seulement. Événements de la zone déjà en base tous vérifiés les 14 et 15/12 (moins de 30 jours) : pas de revérification.
